@@ -1,0 +1,736 @@
+{
+  "title": "Was the Trojan Horse Real? What Historians Actually Found",
+  "hook": "According to the ancient tale, an army besieges your city for ten years, then vanishes overnight, leaving one giant wooden horse.",
+  "style": "ancient",
+  "era": "Bronze Age Troy, about 1180 BC",
+  "thumbnail_text": "NO HORSE FOUND",
+  "thumbnail_picture": "A huge wooden horse on a sandy beach at dawn, big and close on the right side of the frame, with a wide-eyed Bronze Age Trojan guard in a bronze helmet on the left-center staring up at it in shock, left third of the frame empty sky.",
+  "description": "Was the Trojan Horse real? We walk through the night Troy fell, then check what Homer, Virgil and the archaeologists at Troy actually tell us, and what the horse could really have been.\n\nTrojan Horse explained: the ancient sources, the burned city of Troy, and three big theories (a siege engine, a ship, an earthquake).\n\nSources: Homer, Odyssey (Books 4, 8 and 11); Virgil, Aeneid (Book 2); Pausanias, Description of Greece (Book 1); Eric H. Cline, The Trojan War: A Very Short Introduction (Oxford University Press, 2013); the Troy excavations at Hisarlik led by Carl Blegen (University of Cincinnati) and Manfred Korfmann (University of Tübingen).",
+  "tags": [
+    "was the trojan horse real",
+    "trojan horse explained",
+    "trojan horse true story",
+    "trojan horse history",
+    "was troy real",
+    "troy archaeology",
+    "fall of troy",
+    "trojan war history",
+    "trojan war real or myth",
+    "homer odyssey trojan horse",
+    "virgil aeneid trojan horse",
+    "hisarlik troy",
+    "schliemann troy",
+    "trojan horse theories",
+    "trojan horse earthquake",
+    "ancient greece",
+    "bronze age collapse",
+    "history",
+    "history facts",
+    "ancient history",
+    "documentary",
+    "explained",
+    "did you know"
+  ],
+  "hashtags": [
+    "#TrojanHorse",
+    "#Troy",
+    "#AncientHistory",
+    "#History",
+    "#HistoryFacts"
+  ],
+  "scenes": [
+    {
+      "type": "illustration",
+      "narration": "Ten years of siege, then overnight the army is gone. All it left behind is one giant wooden horse.",
+      "delivery": "hushed, intriguing, slow",
+      "caption": "TROY, DAWN",
+      "icon": "🐴",
+      "picture": "A giant wooden horse of rough pine planks stands alone on an empty sandy beach at dawn, in front of a walled Bronze Age city on a hill, pink sky, calm sea, no people.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "That's how the legend tells it. You're the watchman on Troy's wall at dawn, and the beach below is empty.",
+      "delivery": "low and tense, building",
+      "caption": "ON THE WALL",
+      "icon": "🏰",
+      "picture": "A young Trojan watchman with short black hair, sunburnt skin, bronze helmet and linen tunic stands on a stone city wall at sunrise, staring down at an empty beach, worried face, medium shot.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "No tents. No smoke. No black ships. Just the horse, alone in the sand. But did any of this really happen?",
+      "delivery": "quiet, then a pointed question",
+      "caption": "NO TENTS",
+      "icon": "🌫️",
+      "picture": "Wide view of a flat empty beach with smoothed sand where tents once stood, a few cold campfire rings, and the giant wooden pine horse standing small in the distance, grey morning light.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Your hands shake on the stone. After ten years of war, the sea is suddenly quiet.",
+      "delivery": "tense, whispered",
+      "caption": "TEN YEARS",
+      "icon": "😨",
+      "picture": "Close-up of a sunburnt young man's hands gripping a rough stone parapet, a bronze spear leaning beside them, calm blue sea blurred behind, early morning.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "You can't hold the city back. The great gates groan open, and everyone pours out behind you.",
+      "delivery": "quickening, hopeful",
+      "caption": "GATES OPEN",
+      "icon": "🚪",
+      "picture": "Huge wooden city gates with bronze fittings swinging open as Trojan men, women and children in linen tunics stream out toward the beach into bright morning light, seen from inside the walls.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "The storytellers walk you through the abandoned camp. Ashes still warm, and deep grooves in the sand where ships were dragged away.",
+      "delivery": "slow, observant",
+      "caption": "EMPTY CAMP",
+      "icon": "🔥",
+      "picture": "Long deep grooves in wet beach sand leading into the sea, smoldering ash piles and broken pottery beside them, a Trojan man in a linen tunic kneeling to touch the warm ashes.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "And there, in the middle of it all, stands the horse. Pine planks, taller than your gate.",
+      "delivery": "awed, rising",
+      "caption": "THE HORSE",
+      "icon": "🐎",
+      "picture": "Low-angle view looking up at an enormous wooden horse made of rough pine planks with a long neck and carved eyes, towering over tiny Trojans in linen tunics, blue morning sky.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Children slap its wooden legs. Old men whisper. Nobody can say why it's here.",
+      "delivery": "uneasy, curious",
+      "caption": "CROWD GATHERS",
+      "icon": "👀",
+      "picture": "Trojan children in linen tunics laughing and slapping the huge wooden legs of the pine horse, while two bearded old men in robes stand back whispering with worried faces.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So is it a gift, or a trap? Your city has to decide before sunset.",
+      "delivery": "urgent, worried",
+      "caption": "GIFT OR TRAP?",
+      "icon": "❓",
+      "picture": "A Trojan woman with a braided bun and a Trojan man with a short black beard stand in front of the giant pine horse, torn expressions, she points at it, he shakes his head, late afternoon light.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Soldiers shout to burn it. Priests shout to bring it in. Everyone shouts, and no one agrees.",
+      "delivery": "loud, chaotic energy",
+      "caption": "CITY DIVIDED",
+      "icon": "🗣️",
+      "picture": "In a stone square, an angry Trojan soldier in a bronze helmet holds a burning torch toward the pine horse while a priest in a long robe pushes his arm back, shouting faces, a blurred crowd behind.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then a priest named Laocoön runs forward and hurls his spear straight into the horse's side.",
+      "delivery": "sudden, dramatic",
+      "caption": "LAOCOÖN",
+      "icon": "🗡️",
+      "picture": "Laocoön, a Trojan priest of about fifty with a grey beard and a long white robe, arm thrown back, hurls a long spear that strikes the side of the giant pine horse, blurred crowd gasping behind him.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "The wood shudders. Something inside seems to rattle, like a hollow drum.",
+      "delivery": "hushed, ominous",
+      "caption": "HOLLOW",
+      "icon": "🥁",
+      "picture": "Close-up of a spear stuck in the dark pine planks of the horse's side, the wood shivering, dust drifting down, a faint shadow visible inside a crack between the planks.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Laocoön shouts that he fears the Greeks, even when they bring gifts.",
+      "delivery": "fierce, warning",
+      "caption": "WARNING",
+      "icon": "⚠️",
+      "picture": "Laocoön, a Trojan priest of about fifty with a grey beard and a long white robe, raises one hand with wild eyes and shouts, the giant pine horse looming behind him, blurred Trojans listening in silence.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "But before anyone can answer, shepherds drag a prisoner from the reeds, bound and shaking. A Greek man named Sinon.",
+      "delivery": "quickening, surprised",
+      "caption": "SINON",
+      "icon": "⛓️",
+      "picture": "Two Trojan shepherds in rough wool tunics drag Sinon, a thin young Greek man with messy brown hair and a torn tan tunic and tied wrists, out of tall river reeds at early light, he looks terrified.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "He swears the Greeks meant to sacrifice him, so he escaped. Now he begs for mercy.",
+      "delivery": "pleading, then suspicious",
+      "caption": "THE PRISONER",
+      "icon": "🙏",
+      "picture": "Sinon, a thin young Greek man with messy brown hair and a torn tan tunic and tied wrists, kneels with teary eyes looking up at a grey-bearded Trojan king in a purple-trimmed robe on palace steps.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The horse, he says, is an offering to Athena. And it's huge on purpose, so you can't fit it through your gates.",
+      "delivery": "smooth, persuasive",
+      "caption": "OFFERING TO ATHENA",
+      "icon": "🦉",
+      "picture": "A small carved statue of the goddess Athena with helmet and spear glows on a stone altar inside a temple, while the long dark shadow of a huge horse falls across it.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "But here's the trick hiding in the lie. If Troy takes the horse, he says, Athena's protection moves to Troy.",
+      "delivery": "slow, knowing, sly",
+      "caption": "THE LIE",
+      "icon": "🎭",
+      "picture": "Close-up of the face of Sinon, a thin young Greek man with messy brown hair, lit by torchlight, calm with a faint smile while his eyes glance sideways, dark background.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "And while his story is still sinking in, the sea boils. Two giant serpents glide up the beach, straight toward Laocoön.",
+      "delivery": "alarmed, fast",
+      "caption": "SEA SERPENTS",
+      "icon": "🐍",
+      "picture": "Two enormous sea serpents with raised heads slide out of foaming waves and across a sandy beach, dramatic dusk sky, a small group of tiny Trojans on the sand in the distance.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Everyone screams and runs. The snakes wrap the priest and his sons, and in seconds it's over.",
+      "delivery": "shocked, hushed after",
+      "caption": "CRUSHED",
+      "icon": "😱",
+      "picture": "Terrified Trojans in linen tunics run up the beach away from the water, while far behind them two huge serpents coil around Laocoön, a grey-bearded priest in a white robe, and two boys, windswept sand.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "That settles it. The crowd decides Athena has just punished the man who struck her horse.",
+      "delivery": "grim, resigned",
+      "caption": "DECIDED",
+      "icon": "⚖️",
+      "picture": "Trojan citizens in linen tunics stand in a hushed, frightened group near the giant pine horse, all looking toward the distant beach, golden evening light on their faces, medium shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Only one woman keeps pleading. Cassandra, a princess cursed never to be believed. Nobody listens.",
+      "delivery": "sad, desperate",
+      "caption": "CASSANDRA",
+      "icon": "👸",
+      "picture": "Cassandra, a young Trojan princess with long dark hair and a pale linen dress, grabs the arm of a turning-away Trojan man, tears on her face, narrow stone street, other men walking past.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "So ropes go around its neck. Wheels go under its hooves. Hundreds of hands pull.",
+      "delivery": "rhythmic, building",
+      "caption": "DRAGGING IT IN",
+      "icon": "🪢",
+      "picture": "Dozens of sweating Trojan men in linen kilts haul thick ropes tied around the neck of the giant pine horse, wooden log rollers under its hooves, dust rising, wide shot.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "It's too tall for the gate, so your neighbours tear down part of your own wall.",
+      "delivery": "incredulous, ominous",
+      "caption": "WALL TORN DOWN",
+      "icon": "🧱",
+      "picture": "Trojan workers with iron-free bronze tools pry big stones from the top of a city wall beside the gate, while the giant horse's wooden head looms over them, dust clouds.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "That night, Troy celebrates. Music, wine, the first peaceful sleep in a decade.",
+      "delivery": "warm, bittersweet",
+      "caption": "CELEBRATION",
+      "icon": "🍷",
+      "picture": "Night in a Trojan street: people laughing around big clay wine jars, a musician playing a lyre, warm firelight on happy faces, the giant pine horse glowing dimly in the background.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "But the streets go quiet. A single torch flickers beside the horse.",
+      "delivery": "hushed, creeping",
+      "caption": "MIDNIGHT",
+      "icon": "🌙",
+      "picture": "A dark empty stone square at night with a single burning torch on a pole beside the giant wooden horse, moonlight, long shadows, nobody in sight.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "A hidden hatch opens in its belly. A rope drops, and armed men slide into the dark.",
+      "delivery": "whispered, tense",
+      "caption": "THE HATCH",
+      "icon": "🕳️",
+      "picture": "A square wooden hatch swings open in the belly of the giant horse at night, a rope dangling down, a Greek soldier in bronze armor and plumed helmet sliding down it with a sword in hand.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "A signal fire goes up, and the fleet, hiding behind the island of Tenedos, sails back.",
+      "delivery": "quickening, ominous",
+      "caption": "THE SIGNAL",
+      "icon": "🚢",
+      "picture": "Many dark Bronze Age ships with square sails turn toward the Trojan shore under a moonlit sea, a bright beacon fire burning on a small rocky island just off the coast.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Soldiers swing your gates open from the inside. The army pours in.",
+      "delivery": "fast, dire",
+      "caption": "GATES BREACHED",
+      "icon": "⚔️",
+      "picture": "Greek soldiers with round shields and spears haul open the huge wooden city gates from inside, a flood of warriors rushing through in torchlight, seen at the gate from the street.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "You wake to the smell of smoke. Towers burn, and the whole sky glows orange.",
+      "delivery": "panicked, vivid",
+      "caption": "TROY BURNS",
+      "icon": "🔥",
+      "picture": "A Bronze Age walled city burns at night, towers in flames, the orange sky full of sparks, silhouettes of fleeing people running through the streets, wide view.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "By morning, Troy is ash. That's the legend, the way the poets told it. But how much of it can we actually prove?",
+      "delivery": "sombre, then curious and open",
+      "caption": "THE REAL QUESTION",
+      "icon": "🤔",
+      "picture": "A smoking, blackened city ruin on a hill at grey dawn, ash drifting in the air, a lone Trojan survivor in a linen tunic sitting on broken stones, looking at the ground.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Start with a surprise. Homer's Iliad, the famous war poem, never mentions the horse. It ends before Troy falls.",
+      "delivery": "intrigued, a little amused",
+      "caption": "HOMER'S ILIAD",
+      "icon": "📜",
+      "era": "Ancient Greece, about 700 BC",
+      "picture": "An ancient Greek poet with a white beard sits by a fire in a stone hall, singing to a few listeners, a lyre on his lap, warm firelight, about 700 BC.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So where does the horse first show up? In the Odyssey, and the best-known mention is a bard's song at a feast.",
+      "delivery": "curious, storytelling",
+      "caption": "THE ODYSSEY",
+      "icon": "🎶",
+      "era": "Ancient Greece, about 700 BC",
+      "picture": "A blind Greek singer with a lyre performs for feasting nobles at long tables in a hall with painted columns, torches glowing on the walls, about 700 BC.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Odysseus, who in the story was hiding inside it, listens and hides his tears in his cloak.",
+      "delivery": "soft, moving",
+      "caption": "ODYSSEUS WEEPS",
+      "icon": "😢",
+      "era": "Ancient Greece, about 700 BC",
+      "picture": "Odysseus, a Greek hero with a curly dark beard, pulls a purple cloak over his face to hide his tears while seated at a feast table, lamplight, close shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Homer says a craftsman named Epeius built it, with Athena's help. He gives a few scraps, like Helen circling it and copying the voices of the wives, but no full story.",
+      "delivery": "measured, wry",
+      "caption": "EPEIUS",
+      "icon": "🔨",
+      "era": "Ancient Greece, about 1200 BC",
+      "picture": "A Greek carpenter with strong arms saws a huge pine log in a shipyard beside the sea, wood shavings flying, the half-built frame of a giant horse behind him, Bronze Age.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So where does the version we all know come from? Sinon's lie, the snakes, the warning about gifts: that's Virgil, a Roman poet, drawing on older poems now lost.",
+      "delivery": "thoughtful, revealing",
+      "caption": "VIRGIL",
+      "icon": "🖋️",
+      "era": "Rome, about 20 BC",
+      "picture": "A Roman poet in a white toga writes with a reed pen on a scroll at a marble desk in a sunlit villa, olive trees visible through an arched window, about 20 BC.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "And Virgil wrote about 1,150 years after the war would have happened.",
+      "delivery": "flat, letting it land",
+      "caption": "1,150 YEARS LATER",
+      "icon": "⏳",
+      "era": "Rome, about 20 BC",
+      "picture": "A long dusty road stretches from a tiny Bronze Age city on a far hill to a grand marble Roman city on the horizon, golden sunset, no people.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Other poems told the whole fall of Troy, but they survive only as summaries and a few fragments.",
+      "delivery": "regretful, quiet",
+      "caption": "LOST POEMS",
+      "icon": "🔥",
+      "era": "Ancient Greece, about 650-550 BC",
+      "picture": "A dusty ancient Greek library room with shelves of scrolls, a scholar holding one half-burnt, crumbling scroll in his hands, dim light, close shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Even the number of men inside changes depending on who's telling it. A handful in one version, dozens in another.",
+      "delivery": "wry and amused",
+      "caption": "STORIES DISAGREE",
+      "icon": "🧮",
+      "picture": "The open belly of the wooden horse seen from below: a cramped dark space with a few crouching Greek soldiers in bronze helmets, shadows and sweat on their faces.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So here's the bigger question. Was there ever a real Troy to burn?",
+      "delivery": "dramatic pause, hooking",
+      "caption": "WAS TROY REAL?",
+      "icon": "🏛️",
+      "picture": "A grassy hill under dramatic clouds with the stumps of old stone walls poking out of the earth, golden light, no people, wide shot.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "In the 1870s, a rich German named Heinrich Schliemann went looking, and dug into a hill in Turkey called Hisarlik.",
+      "delivery": "excited, adventurous",
+      "caption": "SCHLIEMANN, 1870s",
+      "icon": "⛏️",
+      "era": "Turkey, 1870s",
+      "picture": "Heinrich Schliemann, a clean-shaven 1870s European man in a dusty dark suit and wide hat, points his arm to direct workers with shovels and wheelbarrows in a huge trench on a hill in Turkey.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "He dug fast and deep, and in his rush he sliced straight through layers he should have saved.",
+      "delivery": "rueful, wincing",
+      "caption": "TOO FAST",
+      "icon": "💥",
+      "era": "Turkey, 1870s",
+      "picture": "A deep steep-sided trench cut through a hill, workers swinging pickaxes and carrying baskets of rubble up the slope, clouds of dust, broken stones tumbling.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Because the hill isn't one city. Archaeologists would later count nine, built on top of each other like a stack of pancakes.",
+      "delivery": "amazed, lighter",
+      "caption": "NINE CITIES",
+      "icon": "🥞",
+      "era": "Turkey, 1930s",
+      "picture": "A cutaway view of a hillside showing nine stacked layers of stone walls, pottery and ash, each layer a different colour, bright daylight, no people.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So later archaeologists, working slowly with brushes, sorted the layers apart.",
+      "delivery": "calm, patient",
+      "caption": "SLOW WORK",
+      "icon": "🖌️",
+      "era": "Turkey, 1930s",
+      "picture": "A careful archaeologist in a wide hat kneels in a trench and gently brushes soil from an ancient pottery shard with a small brush, string squares marking the ground, close view.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "One city, called Troy Six, had huge limestone walls and towers. Rich, proud, built to last.",
+      "delivery": "admiring, strong",
+      "caption": "TROY VI",
+      "icon": "🏯",
+      "era": "Bronze Age Troy, about 1300 BC",
+      "picture": "A proud Bronze Age hilltop city with tall sloping limestone walls and square towers, chariots on a paved ramp, bright sunlight, about 1300 BC.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "But around 1300 BC, its walls collapsed. Some archaeologists, including Carl Blegen, blamed an earthquake rather than an army.",
+      "delivery": "dramatic, then a twist",
+      "caption": "WALLS FALL",
+      "icon": "🌋",
+      "era": "Bronze Age Troy, about 1300 BC",
+      "picture": "Huge limestone city walls split and tumble in a cloud of dust as the ground shakes, panicked people in Bronze Age clothes running in the street below.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "So the city was rebuilt. Then the next one, called Troy Seven A, burned, around 1180 BC.",
+      "delivery": "steady, ominous",
+      "caption": "1180 BC",
+      "icon": "🔥",
+      "era": "Bronze Age Troy, about 1180 BC",
+      "picture": "A rebuilt Bronze Age town of crowded small stone houses begins to burn at night, flames climbing the roofs, dark sky full of sparks, no crowd.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "The ruins hold burnt houses, arrowheads and some skeletons. So something violent happened here, but not necessarily the war of the legend.",
+      "delivery": "sober, careful",
+      "caption": "BURNED LAYER",
+      "icon": "🏹",
+      "era": "Turkey, 1930s",
+      "picture": "Archaeologists in a trench uncover a thick black layer of ash with bronze arrowheads lying in it and a skull, lantern light, close-up, 1930s.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Even better, Hittite tablets from the same age name a place called Wilusa. Many scholars think that's Troy.",
+      "delivery": "excited, discovering",
+      "caption": "WILUSA",
+      "icon": "🏺",
+      "era": "Hittite Empire, about 1250 BC",
+      "picture": "A Hittite scribe in a long robe presses a stylus into a wet clay tablet inside a mud-brick archive room, shelves of clay tablets behind him, about 1250 BC.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "So a real, walled city burned at about the right time. But nobody has found a horse.",
+      "delivery": "pause, then deflating",
+      "caption": "NO HORSE",
+      "icon": "🚫",
+      "era": "today",
+      "picture": "Excavated ruins of ancient stone walls on a hill in Turkey at sunset, empty grass in the middle, no people, no horse, long shadows.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So what could the horse have been? Some say a machine.",
+      "delivery": "curious, leaning in",
+      "caption": "A SIEGE ENGINE?",
+      "icon": "⚙️",
+      "picture": "A simple Late Bronze Age wooden siege frame on log rollers with a roof of wet animal hides, pushed toward a city gate by a few men, a horse head carved on its front.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The Greek traveler Pausanias, writing around AD 170, argued it was really a device for smashing walls.",
+      "delivery": "matter-of-fact, intrigued",
+      "caption": "PAUSANIAS",
+      "icon": "🏛️",
+      "era": "Greece, about AD 170",
+      "picture": "A Greek traveler in a dusty cloak with a walking staff stands in front of ancient ruined walls, writing on a scroll, golden afternoon light, about AD 170.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "The trouble is, the earliest clear battering rams we know come from Assyria, centuries later.",
+      "delivery": "skeptical, wry",
+      "caption": "LATER ASSYRIAN RAM",
+      "icon": "🤨",
+      "era": "Assyria, about 800s BC",
+      "picture": "An ancient Assyrian carved stone wall panel showing a wheeled battering ram attacking a city wall, lit by lamplight in a quiet palace hall, close shot.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Others point to ships. Later Phoenician ships, called hippoi, which means horses, carried horse-head prows.",
+      "delivery": "bright, clever",
+      "caption": "A SHIP?",
+      "icon": "⛵",
+      "era": "Phoenicia, about 800 BC",
+      "picture": "A Phoenician wooden ship with a carved horse's head on its curved bow sails on bright blue water under a full sail, side view.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So some writers have guessed the horse was a ship that carried soldiers into the harbor under cover of night. But that's only a guess.",
+      "delivery": "cautious, hushed",
+      "caption": "NIGHT LANDING",
+      "icon": "🌊",
+      "picture": "A dark ship with a horse-head prow glides into a moonlit harbor, silent armed men crouched on its deck, black water, a few harbor lights.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The third idea is the strangest, and the most speculative. Poseidon was the god of horses, and also of earthquakes.",
+      "delivery": "mysterious, slow",
+      "caption": "POSEIDON",
+      "icon": "🔱",
+      "picture": "A mighty sea god with a white beard and a trident rises from stormy waves, white horses made of sea foam racing beside him, dark sky.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So maybe the horse stands for him. Troy's walls fell to a quake, and later storytellers turned the god's quake into a horse.",
+      "delivery": "dreamy, thoughtful",
+      "caption": "AN EARTHQUAKE?",
+      "icon": "🌍",
+      "picture": "A cracked ancient city wall crumbles at the top as dust billows upward, the dust cloud shaped like a rearing horse above the ruins.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Nobody knows which, if any, is right. And wood rots, so we'd be very unlikely ever to find one.",
+      "delivery": "gentle, resigned",
+      "caption": "WOOD ROTS",
+      "icon": "🪵",
+      "picture": "A rotten old wooden beam crumbling into soil in a dig trench, brown dust, a small green sprout growing from it, close-up.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Here's what we can say. A real, fortified city stood at Hisarlik, and a later version of it burned. Whether the Trojan War happened as told is still debated.",
+      "delivery": "clear, grounded",
+      "caption": "WHAT'S KNOWN",
+      "icon": "✅",
+      "era": "today",
+      "picture": "Wide golden-hour view of the real ruins of Troy on its hill in Turkey, tall grey stone walls and a stone ramp, peaceful, empty of people.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "What's legend? The hollow belly, lying Sinon, the snakes. And whether the ten-year war happened the way the poets tell it, nobody knows.",
+      "delivery": "honest, quiet",
+      "caption": "WHAT'S LEGEND",
+      "icon": "📖",
+      "picture": "A ghostly dreamlike scene of a wooden horse, a pair of serpents and one lone figure, all fading like smoke over a Bronze Age shoreline, soft light.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Yet three thousand years later, we still call any gift hiding a trick by its name.",
+      "delivery": "warm, reflective",
+      "caption": "STILL HERE",
+      "icon": "🎁",
+      "era": "today",
+      "picture": "A small wooden toy horse sits on a modern kitchen table beside a wrapped gift box with a ribbon, morning window light, nobody in the frame.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "A ruin is a fact. A horse is a story. And the story is the part that refuses to burn.",
+      "delivery": "slow, resonant, final",
+      "caption": "FACT VS STORY",
+      "icon": "🕯️",
+      "picture": "A single wooden horse silhouette stands on a hill against a huge glowing sunset, the dark ruined walls of Troy small below it.",
+      "camera": "push"
+    }
+  ],
+  "format": "you_are_there",
+  "narrator": "Immersive cinematic narrator, vivid and present-tense, tense and fast in the action, hushed in awe.",
+  "visuals": "pictures",
+  "short": {
+    "title": "Was the Trojan Horse Real? The Truth",
+    "description": "Around 1180 BC, Troy burned, and legend blames a giant wooden horse. Was it real? Here's what historians actually found.",
+    "hashtags": [
+      "#Shorts",
+      "#TrojanHorse",
+      "#History",
+      "#AncientHistory",
+      "#DidYouKnow"
+    ],
+    "scenes": [
+      {
+        "type": "illustration",
+        "narration": "Did a giant wooden horse really bring down the city of Troy?",
+        "delivery": "dramatic, hooking",
+        "caption": "TROY, 1180 BC",
+        "icon": "🐴",
+        "picture": "A giant wooden horse built of rough pine planks stands huge and central before the tall mud-brick and stone walls of Bronze Age Troy, which burn with orange flames and drifting sparks under a dark night sky, wide view.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "Legend says Greeks besieged Troy for ten years, then vanished overnight.",
+        "delivery": "hushed, intriguing",
+        "caption": "TEN YEARS",
+        "icon": "⚔️",
+        "picture": "A Trojan watchman, a lean man with short black beard in a bronze helmet and linen tunic, grips the stone parapet of a Bronze Age city wall at dawn, staring in worry at a long empty sandy beach below.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "Only a giant wooden horse stood on the beach.",
+        "delivery": "awed, slow",
+        "caption": "THE HORSE",
+        "icon": "🐎",
+        "picture": "An enormous wooden horse of rough pine planks stands alone on a sandy beach at dawn, seen from a low angle, with two tiny Trojan men in tunics looking up at its legs, calm pale sky, empty sea behind.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "A captured Greek named Sinon lied that it was a gift for the goddess Athena.",
+        "delivery": "smooth, sly",
+        "caption": "SINON'S LIE",
+        "icon": "🎭",
+        "picture": "A young Greek prisoner with short curly hair, a thin face, and a sly pleading look, wrists tied with rope, kneels in torchlight in a Bronze Age hall, an older Trojan king in a bronze crown stands blurred behind him.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "So the Trojans tore down part of their wall and dragged it in.",
+        "delivery": "incredulous, ominous",
+        "caption": "DRAGGED IN",
+        "icon": "🧱",
+        "picture": "Three sweating Trojan men in short tunics haul thick ropes on a huge wooden horse on wooden rollers in a dusty gateway, while workers high above pry stones loose from the Bronze Age city wall, afternoon light.",
+        "camera": "flyover"
+      },
+      {
+        "type": "illustration",
+        "narration": "That night, Greek soldiers crept out of its belly.",
+        "delivery": "whispered, tense",
+        "caption": "THE HATCH",
+        "icon": "🕳️",
+        "picture": "A hidden wooden hatch hangs open in the belly of a huge wooden horse at night, and a Greek soldier in bronze breastplate and crested helmet slides down a rope into torchlight, shadowy street below, close view.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "They opened the gates, and Troy burned.",
+        "delivery": "fast, dire",
+        "caption": "TROY BURNS",
+        "icon": "🔥",
+        "picture": "Greek soldiers with round bronze-trimmed shields and spears rush through the opened wooden gates of a Bronze Age walled city, while stone towers burn behind them against a glowing orange night sky, medium shot.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "But that tale comes from Virgil, a Roman poet writing 1,150 years later.",
+        "delivery": "revealing, thoughtful",
+        "caption": "VIRGIL",
+        "icon": "🖋️",
+        "era": "Rome, about 20 BC",
+        "picture": "A Roman poet, a thin middle-aged man with short dark hair in a cream toga, writes with a reed pen on a scroll at a marble desk in a sunlit villa room with columns, warm light, close-up of face and hands.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "In the 1870s, archaeologist Heinrich Schliemann dug up a real walled city in Turkey.",
+        "delivery": "excited, adventurous",
+        "caption": "SCHLIEMANN, 1870s",
+        "icon": "⛏️",
+        "era": "Turkey, 1870s",
+        "picture": "Heinrich Schliemann, a clean-shaven 1870s European man with a receding hairline in a dusty dark suit and a wide hat, points into a deep trench cut in a Turkish hill, two workers with shovels beside him, hot sunny day.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "Archaeologists found nine cities stacked there, and one burned around 1180 BC.",
+        "delivery": "amazed, then ominous",
+        "caption": "NINE CITIES",
+        "icon": "🥞",
+        "era": "Turkey, 1930s",
+        "picture": "Close view of a cut in a hillside showing stacked layers of ancient stone walls, with one thick black layer of ash and burnt rubble containing several bronze arrowheads in the dirt, sunlit excavation wall, no people.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "So Troy was real and burned, but nobody has found the horse.",
+        "delivery": "honest, quiet, final",
+        "caption": "NO HORSE",
+        "icon": "🚫",
+        "era": "today",
+        "picture": "Ancient weathered stone wall ruins of Troy on a grassy hill at golden sunset, a wide empty patch of grass in the foreground where nothing stands, soft pink sky, peaceful, no people.",
+        "camera": "flyover"
+      }
+    ],
+    "art_style": "cel"
+  },
+  "art_style": "cel",
+  "approved": false
+}

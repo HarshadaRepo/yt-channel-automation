@@ -1,0 +1,170 @@
+[
+  {
+    "claim": "Opening and dramatised scenes: a ten-year siege, the Greeks vanish overnight, a giant pine horse stands on the beach, and Trojans decide to take it in.",
+    "verdict": "needs_hedge",
+    "note": "This is the Virgil/epic-cycle legend, not documented history. Details like children slapping the legs, warm ashes, deep grooves from dragged ships, soldiers shouting to burn it, and the 'dawn on the wall' view are invented dramatisation. The narration labels it 'the legend', but the ten-year war and the abandoned camp are not historically attested.",
+    "fix": "Keep it, but open with something like 'According to the ancient tale...' or make sure the 'That's the legend' beat is clearly marked as storytelling. Don't present the camp details as sourced."
+  },
+  {
+    "claim": "Sinon, a Greek prisoner dragged from the reeds by shepherds, says the Greeks meant to sacrifice him and he escaped. The horse is an offering to Athena, made huge so it can't pass the gates, and if Troy takes it Athena's protection moves to Troy.",
+    "verdict": "solid",
+    "note": "This matches Virgil, Aeneid 2. Shepherds do drag Sinon in, he claims Odysseus and Calchas chose him for sacrifice, and the horse is an offering to Minerva/Athena. In his story it is made huge so it can't enter the city, because if it did the city would be protected and Asia would one day invade Greece. The narration's wording is a fair simplification.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "Order of events: Sinon is brought in first, then Laocoön hurls his spear and warns the crowd, then the serpents kill him.",
+    "verdict": "wrong_or_myth",
+    "note": "In Virgil, Laocoön's speech ('I fear the Greeks even when they bring gifts') and his spear-throw come before Sinon appears (Aeneid 2.40-56). The shepherds then bring in Sinon, and the serpents strike only after Sinon's tale. The narration moves the spear throw after Sinon.",
+    "fix": "Reorder to match Virgil: Laocoön warns and hurls the spear, then Sinon is dragged in, then the serpents come after Sinon's story. Or say 'in one telling' and accept the reordering."
+  },
+  {
+    "claim": "The spear makes the horse sound hollow, Laocoön says he fears the Greeks even when they bring gifts, and two serpents kill him and his sons.",
+    "verdict": "solid",
+    "note": "This is in Virgil. The hollow groan, the line 'timeo Danaos et dona ferentis', and the two serpents killing Laocoön and his two sons are all there. The narration quotes the line correctly. The popular paraphrase 'beware of Greeks bearing gifts' is looser. In Virgil the snakes come from the sea near Tenedos while Laocoön is sacrificing at an altar, so the beach staging is a fair simplification. Virgil's Laocoön is a priest of Neptune/Poseidon.",
+    "fix": "Optional: say 'priest of Poseidon'. The crowd reading the deaths as Athena's punishment is also Virgil's wording (Pallas)."
+  },
+  {
+    "claim": "Cassandra, a princess cursed never to be believed, pleads in vain.",
+    "verdict": "solid",
+    "note": "Virgil mentions Cassandra's unheeded prophecy (Aeneid 2.246-247). The curse from Apollo is told in later sources such as Aeschylus's Agamemnon. Her pleading at this exact moment is a later embellishment.",
+    "fix": "No change needed. It could say 'in the legend'."
+  },
+  {
+    "claim": "Trojans tear down part of their own wall to get the horse in, then the Greeks emerge by a rope from a hidden hatch, signal the fleet with a fire on Tenedos, and open the gates.",
+    "verdict": "needs_hedge",
+    "note": "The horse being too tall for the gate, so the wall is breached, is Virgil. The signal differs between versions. In Virgil the signal is a flame from the Greek flagship, the fleet comes back from Tenedos under the moon, and Sinon opens the horse. In other sources (the lost Little Iliad) Sinon lights a beacon, and in some it is lit from Troy. A 'fire flares on Tenedos' is one of several versions.",
+    "fix": "Say: 'A signal fire goes up, and the fleet, hiding behind the island of Tenedos, sails back.' The screen caption 'beacon on a small island' is fine."
+  },
+  {
+    "claim": "Homer's Iliad never mentions the horse, and it ends before Troy falls.",
+    "verdict": "solid",
+    "note": "The Iliad ends with Hector's funeral. Achilles's death, the horse, and the sack are all outside it.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "The horse shows up later in the Odyssey, as a song sung at a feast, where Odysseus (supposedly inside it) listens and weeps into his cloak.",
+    "verdict": "needs_hedge",
+    "note": "Odyssey 8 has Demodocus singing the horse at the Phaeacian feast, and Odysseus weeps with his purple cloak over his face. But the horse is also mentioned in Book 4, where Helen and Menelaus tell of it, and in Book 11. 'As a song sung at a feast' is the best-known appearance but not the only one.",
+    "fix": "'The horse shows up in the Odyssey. The best-known mention is a bard's song at a feast, where Odysseus hides his tears in his cloak.'"
+  },
+  {
+    "claim": "Homer says a craftsman named Epeius built it with Athena's help, and 'that's about all he gives us.'",
+    "verdict": "needs_hedge",
+    "note": "Epeius and Athena are in Odyssey 8.492-493. But Homer gives more than that. Helen walks round the horse imitating the wives' voices, Odysseus stops Anticlus from answering (Book 4), the best Greeks sit inside, and Neoptolemus does not tremble (Book 11). 'About all' is an overstatement.",
+    "fix": "'Homer says Epeius built it with Athena's help and gives a few scraps, such as Helen circling it and imitating the wives' voices, but no full story.'"
+  },
+  {
+    "claim": "The famous parts (Sinon's lie, the snakes, the warning about gifts) come from Virgil.",
+    "verdict": "needs_hedge",
+    "note": "Virgil's version is the one we know, and the 'gifts' line is his. But Sinon and the Laocoön snakes are older. The lost Little Iliad and Iliou Persis (Epic Cycle) had Sinon, and the Laocoön story was told by Arctinus and Sophocles. Virgil built on them and made them famous.",
+    "fix": "'The version we all know, with Sinon's lie, the snakes and the warning about gifts, comes from Virgil, though he drew on older, lost poems.'"
+  },
+  {
+    "claim": "Virgil wrote about 1,100 years after the war would have happened.",
+    "verdict": "needs_hedge",
+    "note": "The traditional date for Troy's fall is about 1184-1180 BC, and the Aeneid was written about 29-19 BC. That is about 1,150 years, so 1,100 is slightly low but acceptable as 'about'. The screen caption '1,100 YEARS LATER' matches the narration, and the era tag 'Rome, about 20 BC' is fine.",
+    "fix": "'More than eleven hundred years after' or 'about 1,150 years'. Update the caption to '1,150 YEARS LATER' if you change it."
+  },
+  {
+    "claim": "Other poems once told the whole fall of Troy, but they are lost. Only short summaries survive.",
+    "verdict": "needs_hedge",
+    "note": "The Epic Cycle (Cypria, Little Iliad, Sack of Troy and others) is lost. Our main source is Proclus's summary, but some fragments and quotations also survive, so 'only summaries' is not strictly true. The poems date to roughly the 7th-6th century BC (the screen says about 500 BC, which is slightly late).",
+    "fix": "'Other poems told the whole story, but they survive only as summaries and a few fragments.' Set the screen era to 'about 650-550 BC'."
+  },
+  {
+    "claim": "The number of men inside the horse varies between sources, from a handful to dozens.",
+    "verdict": "solid",
+    "note": "Ancient sources give from about nine named men (Hyginus) to 23 (Tzetzes), 30 (Quintus) and 50 (Apollodorus), and some sources say 100 or more. 'Dozens' is accurate. The picture of 'a few crouching soldiers' is only one version.",
+    "fix": "Optional: 'from about a dozen to fifty in the best-known versions, and even more in a few'."
+  },
+  {
+    "claim": "In the 1870s a rich German, Heinrich Schliemann, dug into the hill of Hisarlik in Turkey, fast and deep, slicing through layers he should have saved.",
+    "verdict": "solid",
+    "note": "Schliemann dug at Hisarlik from 1870, with major seasons in 1871-73 and 1878-79. His giant trench cut through and destroyed upper (later) Trojan layers, and he is criticised for it. One caution: Frank Calvert had identified Hisarlik first and owned part of it. Also, his 'Priam's Treasure' is from Troy II, about 2400 BC, about 1,200 years too early for the war. On screen, the picture says 'bearded' but Schliemann was clean-shaven and balding. That is a visual error but only matters if the character is meant to be him.",
+    "fix": "Optional: add 'a site first spotted by Frank Calvert'. Change the picture to 'clean-shaven, balding European man in a dusty suit'."
+  },
+  {
+    "claim": "The hill isn't one city. It is nine, stacked like pancakes.",
+    "verdict": "solid",
+    "note": "Hisarlik has nine main settlement layers, Troy I-IX, with dozens of sub-phases. The nine-layer scheme was refined by Dörpfeld and Blegen, not Schliemann, so the screen era tag 'Turkey, 1870s' for this shot is slightly off.",
+    "fix": "Optional: 'nine main layers'. Change the era tag to 'Turkey, 1890s-1930s'."
+  },
+  {
+    "claim": "Troy VI has huge limestone walls and towers, and the city is rich, proud and built to last.",
+    "verdict": "solid",
+    "note": "Troy VI (about 1750-1300 BC) had massive sloping limestone walls and towers, and the horse bones found there show the city kept horses. 'Rich and proud' is interpretation but reasonable.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "Around 1300 BC Troy VI's walls collapsed, and many experts think an earthquake, not an army, did it.",
+    "verdict": "needs_hedge",
+    "note": "Blegen proposed an earthquake for the end of Troy VI (about 1300 BC), and some later scholars agree. The cause is still debated, and 'many experts' overstates the agreement.",
+    "fix": "'Around 1300 BC its walls collapsed. Some archaeologists, including Carl Blegen, blamed an earthquake rather than an army.'"
+  },
+  {
+    "claim": "The city was rebuilt, and about 1180 BC the next Troy burned. Diggers found scorched buildings, arrowheads and bones.",
+    "verdict": "needs_hedge",
+    "note": "Troy VIIa was destroyed by fire about 1180 BC, and Blegen found burnt houses, sling stones, a few arrowheads and some skeletons. That is evidence of a violent destruction, but it doesn't show who did it. The Greeks of the legend are unproven, and a raid, war or other attack is possible. The screen picture of 'a thick ash layer with a skull and arrowheads' is a fair illustration.",
+    "fix": "'The next city, Troy VIIa, burned about 1180 BC. The ruins held burnt houses, arrowheads and some skeletons, so something violent happened, but not necessarily the war of the legend.'"
+  },
+  {
+    "claim": "Hittite tablets from the same age name a place called Wilusa, which many scholars think is Troy.",
+    "verdict": "solid",
+    "note": "Hittite texts of the 13th century BC (the Alaksandu treaty, the Tawagalawa letter and others) mention Wilusa, which most scholars link to Greek Wilios/Ilios. A Luwian seal found at Troy in 1995 supports a Late Bronze Age city of some importance. The identification is widely but not universally accepted. 'Many scholars' is safe.",
+    "fix": "Optional: 'most scholars'."
+  },
+  {
+    "claim": "Nobody has found a horse.",
+    "verdict": "solid",
+    "note": "No archaeological trace of a horse structure exists.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "Pausanias, a Greek traveller, wrote that the horse may have been a war machine for smashing walls.",
+    "verdict": "needs_hedge",
+    "note": "Pausanias (2nd century AD, Description of Greece 1.23.8) states firmly that the horse was a siege device for breaching the wall, and says only a fool thinks otherwise. He did not say 'may have been'. The idea that Epeius invented the battering ram is also in Pliny.",
+    "fix": "'The Greek traveller Pausanias, writing around AD 170, argued it was really a device for smashing walls.'"
+  },
+  {
+    "claim": "We have found little proof of battering rams that early.",
+    "verdict": "needs_hedge",
+    "note": "Clear pictures of battering rams are Assyrian, 9th century BC, centuries after 1180 BC. There is no clear Late Bronze Age Aegean evidence, though some scholars read earlier Egyptian pictures as rams. The screen picture of a wheeled ram with wet hides looks Assyrian, not Bronze Age Greek.",
+    "fix": "'The earliest clear battering rams we know come from Assyria, centuries later.' Change the picture to a simple Late Bronze Age style or label it 'later Assyrian ram'."
+  },
+  {
+    "claim": "Some ancient Mediterranean ships had a horse's head on the bow, so maybe the horse was a ship carrying soldiers into the harbour.",
+    "verdict": "needs_hedge",
+    "note": "Phoenician ships called 'hippoi' (horses), with horse-head prows, are attested in the 1st millennium BC, centuries after the supposed war. The ship idea is speculation by modern writers, not evidence. No ancient source says it was a ship.",
+    "fix": "'Later Phoenician ships called hippoi, or horses, carried horse-head prows. Some writers have speculated the horse was a ship, but that is only a guess.'"
+  },
+  {
+    "claim": "Poseidon was the god of horses and also of earthquakes, so maybe Troy's walls fell to a quake and storytellers turned it into a horse.",
+    "verdict": "needs_hedge",
+    "note": "Poseidon Hippios (of horses) and 'Earth-Shaker' are both well attested. That the horse is a symbol of an earthquake is a speculative scholarly idea and is not proven. In myth Poseidon also built Troy's walls.",
+    "fix": "'One speculative idea: the horse stands for Poseidon, god of horses and earthquakes.'"
+  },
+  {
+    "claim": "Wood rots, so no horse will ever turn up in a dig.",
+    "verdict": "needs_hedge",
+    "note": "Wood can survive in waterlogged or very dry conditions. In any case, a horse made of wood and burnt or dismantled 3,000 years ago would almost certainly leave nothing recognisable. 'Never' is too absolute.",
+    "fix": "'Wood rots, so we'd be very unlikely ever to find one.'"
+  },
+  {
+    "claim": "Troy was real, a great city that burned. The legend probably includes the hollow belly, Sinon, the snakes, and maybe even the ten-year war.",
+    "verdict": "needs_hedge",
+    "note": "Hisarlik was a real, fortified Bronze Age city (probably Wilusa) that was burned about 1180 BC. 'Great' is a stretch, as it was a regional power. Whether any war like the legend's took place, and with Greeks, is still open.",
+    "fix": "'A real, fortified city stood at Hisarlik, and a later version of it burned. Whether the Trojan War happened as told is still debated.'"
+  },
+  {
+    "claim": "Three thousand years later, we still call any gift hiding a trick by its name.",
+    "verdict": "solid",
+    "note": "'Trojan horse' is an established idiom, and the computing sense dates from the 1970s. 'Three thousand years later' is a fair round figure, as the war would be about 3,200 years ago.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "On-screen data check: dates and eras (Schliemann 1870s, Troy VI about 1300 BC, 1180 BC, Wilusa about 1250 BC, Virgil about 20 BC, Pausanias about AD 170, Homer about 700 BC), plus any coordinates or numbers.",
+    "verdict": "needs_hedge",
+    "note": "No map coordinates appear on screen. Dates match the narration, except for small tolerances: '1,100 YEARS LATER' (about 1,150 in fact), 'lost poems about 500 BC' (more like 650-550 BC), and 'nine cities, 1870s' (the nine-layer scheme is later). The 'THE PROBLEM' and 'A SIEGE ENGINE?' pictures use a ram that doesn't fit the Bronze Age, and the Schliemann picture gives him a beard he never had. Also, the 'ONE WOMAN... CASSANDRA' and the 'DECIDED' picture show the crowd bowing to the horse, which is a loose invention. And in the picture for 'TENEDOS', the 'island' should be recognisably near Troy.",
+    "fix": "Edit the captions and picture prompts as noted: '1,150 YEARS LATER', 'LOST POEMS' era about 650-550 BC, a clean-shaven Schliemann, and an Assyrian-labelled or era-neutral ram."
+  }
+]
