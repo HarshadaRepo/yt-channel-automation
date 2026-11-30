@@ -1,0 +1,260 @@
+[
+  {
+    "claim": "A Roman soldier was crowned king for 30 days, could do whatever he wanted, then was killed. Soldiers on the frontier did this every December before Saturnalia.",
+    "verdict": "needs_hedge",
+    "note": "The only source is the Passio of St Dasius, a Christian martyr text from Durostorum on the Danube (set around 300 AD). It says a soldier chosen by lot lived in luxury for 30 days and was then sacrificed. Cumont published it in 1897. The text is late and unverified, and no pagan writer mentions it. 'Every December' and 'soldiers on the frontier' overstate it.",
+    "fix": "One late Christian martyr text from a Danube garrison says a soldier was chosen as a mock king for 30 days and then killed. Whether that really happened is unproven."
+  },
+  {
+    "claim": "'Start with what we know for sure. Rome, around the year 100.' Then the slave Felix, his master Marcus and the wife Livia.",
+    "verdict": "needs_hedge",
+    "note": "Felix, Marcus and Livia are invented. They are a composite, not evidence, yet the script says 'what we know for sure'. The details are drawn from different authors who wrote between AD 60 and AD 430, so 'around 100' blends them. The on-screen 'ROME, AROUND 100 AD' is fine only as a loose setting.",
+    "fix": "Imagine a household in Rome around the year 100. These people are made up, but the customs come from real writers."
+  },
+  {
+    "claim": "Saturnalia began on December 17th.",
+    "verdict": "solid",
+    "note": "The festival started on 17 December. It grew from one day to about seven (to 23 December). The length varied by period.",
+    "fix": "Keep it. If the script says 'a week', add 'later grew to about a week'."
+  },
+  {
+    "claim": "The table had bread, roast pork, sausages, figs and lots of wine.",
+    "verdict": "needs_hedge",
+    "note": "This is plausible Roman festive food. Pork and sausages are linked to Saturnalia in Martial and Macrobius, but no source lists this exact menu.",
+    "fix": "Typical festive foods included pork, sausages, figs, nuts and plenty of wine."
+  },
+  {
+    "claim": "Our witnesses are Seneca, Martial and Macrobius. Macrobius is a 'late scholar'.",
+    "verdict": "solid",
+    "note": "Seneca (died AD 65), Martial (late 1st century) and Macrobius (about AD 430) all describe Saturnalia. Macrobius is rightly called late. Pliny the Younger, Lucian, Horace and Tacitus are also sources.",
+    "fix": "Optionally add Pliny and Lucian."
+  },
+  {
+    "claim": "Romans swapped heavy formal togas for loose, bright dinner robes.",
+    "verdict": "solid",
+    "note": "Martial describes the synthesis, a light dinner garment, worn at Saturnalia in place of the toga. Colour is a reasonable reading.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "They wore a soft felt cap, the same cap a slave got on the day he was freed.",
+    "verdict": "solid",
+    "note": "The pilleus is attested for Saturnalia (Martial, Seneca). It was given to freed slaves at manumission (Livy). The 'pretended to be free' reading is an interpretation, and the script already hedges it with 'historians think'.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "At the Temple of Saturn a statue of the old farming god had its feet bound in wool all year, and the wool was cut away on the first day.",
+    "verdict": "needs_hedge",
+    "note": "Macrobius says the statue's feet were bound in wool and 'loosed' at Saturnalia. He doesn't say 'cut', and he doesn't say it was stone or that the wool was white. The picture shows a stone statue and white wool strips cut by a priest. The temple stood at the foot of the Capitoline Hill at the Forum, not on a hill above the Forum.",
+    "fix": "Say the statue's wool bonds were untied. Show an old statue with wool-bound feet, with the temple at the foot of the Capitoline."
+  },
+  {
+    "claim": "People shouted 'Io Saturnalia!' in the streets.",
+    "verdict": "solid",
+    "note": "The greeting is attested (Martial, Macrobius).",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Courts and schools closed, nobody was supposed to start a war, and for a week even Roman business stopped.",
+    "verdict": "needs_hedge",
+    "note": "The ban on declaring war and punishing people, and the school holiday, are attested (Macrobius, Martial). 'Business just stopped' is too strong, because the Sigillaria gift market was busy. The festival's length also varied.",
+    "fix": "Courts and schools closed, no wars were declared, and most ordinary work paused for several days."
+  },
+  {
+    "claim": "The master served the slaves at dinner, and slaves could speak freely and mock their owners.",
+    "verdict": "needs_hedge",
+    "note": "Sources differ. Macrobius and Seneca describe masters and slaves dining together, with slaves eating first or being served. Horace shows a slave speaking freely (December liberty). Full 'master waits on slave' service is the weaker claim. The script says 'some writers say', which is acceptable.",
+    "fix": "Some writers say masters served their slaves, or dined with them. Slaves were allowed unusual freedom of speech."
+  },
+  {
+    "claim": "Many historians suspect the role reversal was a pressure valve to keep the other fifty-one weeks quiet.",
+    "verdict": "needs_hedge",
+    "note": "This is a common interpretation, not proof, and the script already hedges it. 'Fifty-one weeks' is rhetorical.",
+    "fix": "Keep the 'many historians suspect' wording. Replace 'fifty-one quiet' with 'the rest of the year'."
+  },
+  {
+    "claim": "Seneca hated the noise and wrote that he hid in a quiet little room while the whole city shouted.",
+    "verdict": "wrong_or_myth",
+    "note": "This is Pliny the Younger (Letters 2.17), who retreats to a quiet part of his villa while his household celebrates. Seneca (Ep. 18) notes the city is in an uproar and uses the festival for a lesson on austerity. He doesn't say he hid. The on-screen 'SENECA HIDES' is wrong.",
+    "fix": "Seneca complained that all of Rome was in a frenzy. Pliny the Younger wrote that he shut himself in a quiet room while his household partied. Change the caption to 'PLINY HIDES' or show Seneca grumbling."
+  },
+  {
+    "claim": "When the festival ended, everything went back, and Felix was still a slave.",
+    "verdict": "solid",
+    "note": "The reversal was temporary and legally changed nothing.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Gambling was against Roman law most of the year, but allowed during Saturnalia, even for slaves.",
+    "verdict": "needs_hedge",
+    "note": "Martial (4.14, 5.84) and others say dice were allowed in December. Gambling restrictions were loosely enforced the rest of the year. Slaves rolling is a plausible extension of the freedom.",
+    "fix": "Dice gambling was officially restricted for most of the year but tolerated at Saturnalia."
+  },
+  {
+    "claim": "Poor Romans played for nuts, rich ones for a lot more and sometimes lost it all.",
+    "verdict": "needs_hedge",
+    "note": "Nuts as stakes are attested. The rest is a general claim, not tied to a source.",
+    "fix": "Players staked nuts, and sometimes much more."
+  },
+  {
+    "claim": "Small clay figurines were sold at a crowded market near the Forum.",
+    "verdict": "needs_hedge",
+    "note": "The Sigillaria market sold little figurines (sigilla). Its location is not certain. The area near the Forum is a likely location but not exact.",
+    "fix": "At the Sigillaria market in central Rome, people bought little clay figurines."
+  },
+  {
+    "claim": "Gifts included candles, writing tablets, spoons and a toothpick. Martial wrote a whole book of jokes to go with them.",
+    "verdict": "needs_hedge",
+    "note": "Martial's Apophoreta (Book 14) lists these gifts with joke couplets, and Book 13, the Xenia, covers food gifts. So it is two books, not one.",
+    "fix": "Martial wrote two books of gift-tag couplets, the Xenia and the Apophoreta."
+  },
+  {
+    "claim": "A poor man gave a candle, a rich man gave silver, and everybody gave something.",
+    "verdict": "needs_hedge",
+    "note": "Candles are attested as gifts, and the poor often gave small gifts to patrons. The neat poor/rich pairing is a generalization.",
+    "fix": "Gifts ranged from candles to silver, depending on who you were."
+  },
+  {
+    "claim": "Households picked a mock king to give everyone silly orders.",
+    "verdict": "needs_hedge",
+    "note": "The Saturnalicius princeps appears in Tacitus, Lucian and Arrian. It was probably not universal in every household.",
+    "fix": "Some households chose a mock king by lot to give silly orders."
+  },
+  {
+    "claim": "Tacitus says young Nero played the king game at a Saturnalia dinner and made his stepbrother Britannicus stand and sing, about losing his father's throne.",
+    "verdict": "solid",
+    "note": "Tacitus, Annals 13.15. Britannicus was Claudius's son and Nero's adoptive brother (stepbrother). Nero was about 17 and Britannicus 13.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Weeks later, Britannicus was dead. Many Romans thought he was poisoned.",
+    "verdict": "needs_hedge",
+    "note": "He died in February 55, about two months after the December 54 Saturnalia. Tacitus, Suetonius and Dio say poison. Josephus suggests natural causes (epilepsy).",
+    "fix": "About two months later he was dead. Roman writers said Nero poisoned him, though not everyone agreed."
+  },
+  {
+    "claim": "The Dasius text is our only source, it is a Christian text written later, and it says Dasius refused to play king and was executed.",
+    "verdict": "needs_hedge",
+    "note": "The Passio of Dasius is a martyrdom account. It says Dasius refused to take part in the mock-king rite, which ended in the king's sacrifice. He was beheaded rather than the 'king' he refused to be. It exists in several versions, and its date and reliability are debated. The text also sets the 30 days as before Saturnalia. 'Nobody knows' is the right conclusion.",
+    "fix": "Keep the skepticism. Mention that Dasius was executed for refusing the role, and that the text is a late martyrdom story."
+  },
+  {
+    "claim": "The Saturnalia we can prove is gifts, dice and dinner, not death.",
+    "verdict": "solid",
+    "note": "Fair summary of the evidence.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Saturnalia ended around December 23rd, and Christmas falls on the 25th.",
+    "verdict": "solid",
+    "note": "In the Julian calendar the festival ran about 17 to 23 December. Other festivals nearby (Sol Invictus on the 25th) are separate.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "The earliest record of Christmas on December 25th is a Roman calendar made in the year 354.",
+    "verdict": "needs_hedge",
+    "note": "The Chronography of 354 (a codex) is the earliest surviving record. It includes a list probably dating to about 336, so Rome likely celebrated Christmas by then. Some argue for an earlier date (Hippolytus, about 204), but that passage is disputed.",
+    "fix": "The earliest surviving record is the Chronography of 354, which probably reflects Roman practice by about 336."
+  },
+  {
+    "claim": "Before that, Christians hadn't agreed when Jesus was born, and writers guessed different months.",
+    "verdict": "solid",
+    "note": "Clement of Alexandria (about AD 200) mentions several proposed dates, including in spring.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Theory one: Romans already honored the Unconquered Sun on December 25th, so church leaders may have borrowed the date.",
+    "verdict": "needs_hedge",
+    "note": "Aurelian founded a Sol Invictus cult in 274. But the 25 December festival is first attested in the same 354 calendar, so it may not predate Christmas. Hedged with 'may', but 'already' is too strong.",
+    "fix": "Romans honored the Unconquered Sun, and a 25 December feast for him is attested in 354. Which came first is unclear."
+  },
+  {
+    "claim": "Theory two: early Christians believed Jesus was conceived on March 25th, so nine months ahead lands on December 25th.",
+    "verdict": "solid",
+    "note": "This is the 'calculation' theory. Tertullian dates the crucifixion to 25 March, and the idea is that Jesus was conceived and died on the same date.",
+    "fix": "Keep it. Optionally add that the idea was that great figures died on the day they were conceived."
+  },
+  {
+    "claim": "Historians still argue. There may be no Roman takeover at all.",
+    "verdict": "solid",
+    "note": "Fair summary.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Tertullian complained about believers hanging lamps and laurel on their doors.",
+    "verdict": "solid",
+    "note": "On Idolatry 14 (about AD 200, Carthage). The era tag 'Roman North Africa, about 200 AD' is right.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Romans swapped gifts in December and on January 1st. Later Christians swapped gifts at Christmas.",
+    "verdict": "needs_hedge",
+    "note": "Roman New Year gifts (strenae) are attested. Medieval gift-giving was more often on St Nicholas Day or Epiphany. Christmas Day gifts became widespread much later, in the early modern and 19th-century period. The picture of peasants exchanging wrapped bundles about 900 AD is anachronistic.",
+    "fix": "Gift-giving at Christmas grew gradually, mostly after the Middle Ages. Show a different scene (Roman New Year gifts, or a later date)."
+  },
+  {
+    "claim": "In medieval England a Lord of Misrule ran Christmas and gave his household silly orders.",
+    "verdict": "needs_hedge",
+    "note": "The Lord of Misrule is best documented in the late 15th and 16th centuries (Tudor courts, colleges, great houses). Calling it 'medieval England' is loose. The on-screen 'about 1400' is too early to be safe.",
+    "fix": "In late medieval and Tudor England, great households and courts appointed a Lord of Misrule for the Christmas season. Change the era to about 1500."
+  },
+  {
+    "claim": "In some French churches, junior priests held a Feast of Fools, electing a mock bishop and teasing their bosses.",
+    "verdict": "needs_hedge",
+    "note": "The Feast of Fools is attested from the 12th to 15th centuries (condemned at Basel in 1435). The celebrants were usually lower clergy (subdeacons), and it was held around New Year, not Christmas Day itself.",
+    "fix": "Around New Year, lower clergy in some French cathedrals held a Feast of Fools, electing a mock bishop."
+  },
+  {
+    "claim": "There's no paper trail linking those customs to Saturnalia, and many peoples flip the rules in midwinter.",
+    "verdict": "solid",
+    "note": "Correct and well hedged.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "In 1890, Scottish scholar James Frazer made the claim famous that Christmas was Saturnalia in disguise, with Dasius as his star witness.",
+    "verdict": "wrong_or_myth",
+    "note": "Frazer was Scottish and published The Golden Bough in 1890. But the Dasius text was published by Cumont in 1897, so Frazer used it in the 1900 edition, not 1890. The 'Christmas is pagan' claim also existed long before Frazer (Protestant polemics, 17th to 19th centuries). The on-screen 'FRAZER, 1890' mismatches the Dasius point.",
+    "fix": "In The Golden Bough (1890, expanded in 1900 with the Dasius text Cumont published in 1897), James Frazer helped popularize the idea. Change the caption to 'FRAZER, 1900'."
+  },
+  {
+    "claim": "Later scholars grew wary because the single source was written so late.",
+    "verdict": "solid",
+    "note": "Fair summary.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "Today most historians say the date and party spirit came from a world full of winter feasts, not Saturnalia alone.",
+    "verdict": "needs_hedge",
+    "note": "This is a reasonable summary, though 'most' is a generalization.",
+    "fix": "Many historians now say..."
+  },
+  {
+    "claim": "Popular myth: Christmas simply took over Saturnalia, and December 25th was chosen to wipe it out.",
+    "verdict": "wrong_or_myth",
+    "note": "The script handles this well. The earliest explanations of the date (calculation theory, symbolism) don't mention replacing a pagan feast. That idea appears much later (for example the 12th-century Syriac writer Bar Salibi).",
+    "fix": "Keep it. Optionally name Bar Salibi as the earliest source for the 'replacement' claim."
+  },
+  {
+    "claim": "Trees, stockings and Santa don't come from Rome. They came much later, mostly from northern Europe.",
+    "verdict": "needs_hedge",
+    "note": "Christmas trees are documented in Germany and the Baltic from the 15th and 16th centuries. Santa derives from St Nicholas of Myra (Asia Minor), reshaped by the Dutch Sinterklaas and 19th-century America. The stocking story is a St Nicholas legend. 'Mostly northern Europe' leaves out Myra. The on-screen picture of a 1600 German tree with candles is slightly early, because candles on trees are documented from about 1700.",
+    "fix": "None of these come from Roman Saturnalia. The tree is German (from the 1500s), and Santa grew from St Nicholas of Myra via the Dutch and America. Show a tree with apples and paper roses, or move the picture to about 1700."
+  },
+  {
+    "claim": "The Roman candle at Saturnalia and candles at Christmas may be linked, or may be a response to winter dark.",
+    "verdict": "solid",
+    "note": "Properly hedged.",
+    "fix": "Keep it."
+  },
+  {
+    "claim": "It's December 23rd. Felix raises his cup and a small clay figurine is given as a gift, 'maybe a bribe'.",
+    "verdict": "needs_hedge",
+    "note": "Fictional ending. Figurines (sigillaria) were typical gifts, particularly on the last days. Fine as an illustration, but the script should flag it as imagined.",
+    "fix": "Imagine Felix on the last night..."
+  },
+  {
+    "claim": "Visuals: the Dasius scenes on screen are placed on the Danube, about 300 AD; the Saturnalia scenes in Rome around 100 AD; the Christmas-date scenes in Rome about 350 AD. A library with scrolls shows the 354 calendar.",
+    "verdict": "needs_hedge",
+    "note": "The dates are consistent with the facts. The 354 Chronography is a codex (bound book), not a scroll, so scroll pictures are slightly off. The 'THE YEAR 354' picture is tagged 'about 350 AD', which is fine.",
+    "fix": "Show a bound book (codex) for the 354 calendar."
+  }
+]
