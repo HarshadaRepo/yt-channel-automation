@@ -1,0 +1,719 @@
+{
+  "title": "Did the Romans Invent Christmas? The Saturnalia Story",
+  "hook": "One old text says a Roman soldier was crowned king for thirty days. He could eat, drink and do whatever he wanted. Then he was killed.",
+  "style": "ancient",
+  "era": "Rome, about 100 AD",
+  "thumbnail_text": "KING OR VICTIM",
+  "thumbnail_picture": "Close and big on the right: a young Roman soldier in a bronze helmet and red cloak wearing a crooked golden paper crown, staring wide-eyed in shock at a stone altar with a burning flame in front of him, night, torchlight, left third empty dark sky",
+  "scenes": [
+    {
+      "type": "illustration",
+      "narration": "One old text says a Roman soldier was crowned king for thirty days. He could eat, drink and do whatever he wanted. Then he was killed.",
+      "delivery": "hushed, ominous, slow",
+      "caption": "THE MOCK KING",
+      "icon": "👑",
+      "era": "Roman army camp on the Danube, about 300 AD",
+      "picture": "A young Roman soldier with short brown hair, leather armour and a red cloak sits stiffly on a rough wooden throne wearing a crude gold crown, uneasy face, soldiers kneeling in a torch-lit winter camp at dusk.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The story comes from a late Christian martyr tale, set in a Danube garrison around the year 300, just before Saturnalia. Did it really happen? Nobody can prove it.",
+      "delivery": "low and grave, then a doubtful lift",
+      "caption": "ONE OLD TEXT",
+      "icon": "📜",
+      "era": "Roman army camp on the Danube, about 300 AD",
+      "picture": "Roman soldiers in leather and bronze armour stand around a roaring bonfire in a frozen riverside camp on the Danube, snow falling in the winter night, serious faces lit orange, dark river behind.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "So was it true? And did that strange party, with its mock kings, gifts and gambling, turn into Christmas? Let's follow the clues.",
+      "delivery": "curious, leaning in, building",
+      "caption": "THE QUESTION",
+      "icon": "🕵️",
+      "picture": "A Roman man in a plain toga holds up a glowing oil lamp in a dark stone hallway, squinting curiously at a small clay figurine on a wooden shelf, long shadows on the walls.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "To see the party up close, imagine a household in Rome around the year 100. These people are made up, but the customs are real. Felix, a slave, wakes before dawn.",
+      "delivery": "warm, storytelling, quiet",
+      "caption": "ROME, AROUND 100 AD",
+      "icon": "🏛️",
+      "picture": "Felix, a thin Roman slave in his thirties with short dark hair and a plain undyed tunic, sits up on a straw mattress in a tiny stone room, pale dawn light from a small window, tired face.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "His master, Marcus, is an ordinary merchant. But today, December 17th, the rules of his house are about to flip.",
+      "delivery": "intriguing, a teasing hint",
+      "caption": "DECEMBER 17",
+      "icon": "🏠",
+      "picture": "Marcus, a stocky middle-aged Roman merchant with short graying hair and a white toga, stands with arms crossed in the courtyard of a modest Roman townhouse at sunrise, small fountain and columns behind him.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Marcus's wife, Livia, sets the table for the feast. Typical festive foods were pork, sausages, figs, nuts and plenty of wine.",
+      "delivery": "warm and cheerful",
+      "caption": "THE FEAST",
+      "icon": "🍷",
+      "picture": "Livia, a Roman woman in her thirties with dark hair pinned up and a long green stola, smiling as she sets a platter of roast pork and figs on a wooden table, wine jugs and a bowl of nuts beside it.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "How do we know any of this? Romans wrote it down over several centuries: Seneca the philosopher, Martial the poet, Pliny the letter writer, and a late scholar, Macrobius.",
+      "delivery": "brisk, matter-of-fact with a spark",
+      "caption": "THE WITNESSES",
+      "icon": "✍️",
+      "picture": "A Roman scribe in a plain tunic bends over a wooden desk writing on a wax tablet with a stylus, rolled scrolls stacked beside him, warm oil-lamp light, shown from the side.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The first clue is in the clothes. Men swapped their heavy formal togas for loose, bright dinner robes.",
+      "delivery": "light, amused",
+      "caption": "CLUE: CLOTHES",
+      "icon": "👘",
+      "picture": "Three laughing Roman men in loose bright red, yellow and blue dinner tunics walk down a sunny stone street, one carrying a heavy folded white toga over his arm.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then they put on a soft felt cap. It was the same cap a slave was given on the day he was set free.",
+      "delivery": "slower, surprised",
+      "caption": "THE FREEDOM CAP",
+      "icon": "🧢",
+      "picture": "Close-up of a Roman man's two hands holding a small soft felt cap shaped like a rounded cone, against a plain stone wall, warm lamplight, no other objects.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So why would free men wear it? Historians think that, for a few days, the whole city pretended to be free.",
+      "delivery": "wondering, then warm",
+      "caption": "EVERYONE FREE",
+      "icon": "🎭",
+      "picture": "Two cheerful Roman men and one woman in soft felt caps walk together down a sunlit Roman street raising clay cups, blurred crowd of capped people behind them.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "It all began at the Temple of Saturn, at the foot of the Capitoline Hill. There, an old statue of the farming god had its feet bound in wool all year.",
+      "delivery": "measured, atmospheric",
+      "caption": "TEMPLE OF SATURN",
+      "icon": "🏛️",
+      "picture": "The tall stone columns of the Temple of Saturn at the foot of a steep hill beside the Roman Forum at dawn, a priest standing inside beside an old statue whose feet are wrapped in strips of wool.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "On the first day, the wool bonds were untied. Saturn was free, so the party could begin.",
+      "delivery": "building, then triumphant",
+      "caption": "THE WOOL UNTIED",
+      "icon": "🧶",
+      "picture": "A Roman priest in a white robe unties the wool strips binding the feet of an old stone statue of a farming god, a small group of eager onlookers on the temple steps behind him.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "People poured into the streets shouting 'Io Saturnalia!' The whole city smelled of roast pork and spilled wine.",
+      "delivery": "excited, quickening pace",
+      "caption": "IO SATURNALIA!",
+      "icon": "🎉",
+      "picture": "A joyful crowd in a Roman street at dusk shouting, raising cups and dancing, glowing iron braziers, stone houses with open shutters, roast meat smoke drifting in the air.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Courts closed. Schools closed. No wars were declared. For several days, most ordinary work simply paused.",
+      "delivery": "punchy, amused",
+      "caption": "EVERYTHING STOPS",
+      "icon": "🚫",
+      "picture": "A closed heavy wooden courthouse door in a Roman forum, a bored guard in a tunic sitting on marble steps beside it, two children running past with a ball in the distance.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "But back at Marcus's house, the strangest clue appears. Some writers say masters served their slaves at dinner, or at least sat down and ate with them.",
+      "delivery": "astonished, playful",
+      "caption": "MASTER SERVES",
+      "icon": "🍽️",
+      "picture": "Marcus, a stocky middle-aged Roman merchant with short graying hair and a loose tunic, carries a bowl of food to Felix, a thin slave with short dark hair, who reclines smiling at a dining couch, lamplit room.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Slaves even got unusual freedom of speech. The poet Horace shows one telling his master off to his face, something he'd never dare in any other month.",
+      "delivery": "wry and amused",
+      "caption": "SPEAK FREELY",
+      "icon": "🗣️",
+      "picture": "Felix, a thin Roman slave with short dark hair, grins cheekily and waves a cup at a dining table while Marcus, a stocky graying merchant, throws up his hands in mock horror, laughing.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Was that kindness? Many historians suspect it was a pressure valve: one loud week to keep everyone quiet the rest of the year.",
+      "delivery": "thoughtful, a little cynical",
+      "caption": "KINDNESS OR CONTROL?",
+      "icon": "🤔",
+      "picture": "Marcus, a stocky middle-aged Roman merchant with short graying hair, watches from a shadowed doorway with a calculating, thoughtful face as slaves laugh and feast in the courtyard below, evening light.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Not everyone loved it. Seneca complained that all of Rome was in a frenzy, and Pliny the Younger shut himself in a quiet room while his household partied.",
+      "delivery": "dry, grumbling humor",
+      "caption": "PLINY HIDES",
+      "icon": "🙉",
+      "picture": "An older Roman gentleman with white hair in a plain tunic sits alone in a tiny quiet study, one hand pressed over his ear, a warm party glow and shadows of dancers in the window behind him.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "But don't cheer yet. When the festival ended, everything went back. Felix was still a slave.",
+      "delivery": "sobering, quiet",
+      "caption": "BACK TO NORMAL",
+      "icon": "⛓️",
+      "picture": "Felix, a thin Roman slave with short dark hair and a plain undyed tunic, sweeps the stone courtyard floor with a straw broom in gray morning light, spilled cups and food scraps all around, heavy mood.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Next clue: dice. Gambling was officially restricted for most of the year, but during Saturnalia it was tolerated, and Martial says the dice came out.",
+      "delivery": "lively, conspiratorial",
+      "caption": "CLUE: DICE",
+      "icon": "🎲",
+      "picture": "Close-up of ivory dice tumbling across a wooden table beside a small pile of bronze coins, several hands reaching in from the edges, warm lamplight.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Players staked nuts, and sometimes much more.",
+      "delivery": "short, teasing",
+      "caption": "HIGH STAKES",
+      "icon": "🌰",
+      "picture": "A Roman man in a fine tunic slumps with his head in his hands at a gaming table while a smiling neighbour in a plain tunic scoops up a heap of walnuts and coins.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then came the gifts, and they were odd. At the Sigillaria market in central Rome, people bought little clay figurines.",
+      "delivery": "curious, upbeat",
+      "caption": "CLUE: GIFTS",
+      "icon": "🎁",
+      "picture": "A busy Roman market stall covered in rows of tiny clay figurines, a vendor in a tunic holding one up to a customer, sunny winter day, blurred shoppers behind.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Others gave candles, writing tablets, spoons, even a toothpick. Martial wrote two books of joke gift-tag couplets to go with them, the Xenia and the Apophoreta.",
+      "delivery": "playful, amused",
+      "caption": "JOKE GIFTS",
+      "icon": "🕯️",
+      "picture": "A wooden table laid with Roman gifts: tall wax candles, a wooden writing tablet, a bronze spoon and a small toothpick, while a smiling Roman girl in a tunic reaches for the spoon.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Gifts ranged from candles to silver, depending on who you were. But plenty of people gave something.",
+      "delivery": "warm, easy",
+      "caption": "EVERYONE GIVES",
+      "icon": "🤝",
+      "picture": "Two Roman men, one in simple wool and one in fine embroidered robes, exchange small wrapped gifts in a sunny doorway of a stone house, both smiling warmly, medium shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Now comes the clue that leads back to our soldier. Some households chose a mock king by lot, and he gave everyone silly orders.",
+      "delivery": "building, intrigued",
+      "caption": "THE MOCK KING",
+      "icon": "👑",
+      "picture": "A laughing Roman teenager in a cheap laurel crown sits on a dining couch dramatically pointing at a startled guest, a Roman family cheering around a table of food.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Tacitus tells how young Nero played that king game at a Saturnalia dinner. He made his stepbrother, Britannicus, stand and sing.",
+      "delivery": "tense, a chill creeping in",
+      "caption": "NERO'S GAME",
+      "icon": "🎤",
+      "picture": "A teenage Roman prince in a fine tunic with a purple edge stands alone in the middle of a palace dining hall, nervous and pale, while richly dressed guests stare, torchlight.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Britannicus sang about losing his father's throne. About two months later, he was dead. Roman writers said Nero poisoned him, though not everyone agreed.",
+      "delivery": "dark, hushed",
+      "caption": "BRITANNICUS",
+      "icon": "☠️",
+      "picture": "A pale teenage Roman prince in a purple-edged tunic clutches a gold cup at a palace table, sickly face, while a smirking young Nero with curly hair watches coldly from across the room, dim light.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "So the king game was real. But did a king ever die? That takes us back to a soldier named Dasius.",
+      "delivery": "ominous, returning to the opening",
+      "caption": "BACK TO DASIUS",
+      "icon": "🔎",
+      "era": "Roman army camp on the Danube, about 300 AD",
+      "picture": "Dasius, a young Roman soldier with short brown hair, leather armour and a red cloak, stands straight and stern in a winter camp at dusk while jeering soldiers circle him.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Our only source is a late Christian martyrdom story. It says Dasius refused to play the king, and was executed for refusing.",
+      "delivery": "solemn, deliberate",
+      "caption": "THE DASIUS TEXT",
+      "icon": "📜",
+      "era": "Roman army camp on the Danube, about 300 AD",
+      "picture": "A Roman officer in a crested helmet points sternly at Dasius, a young soldier with short brown hair and a red cloak, who shakes his head and refuses a crude crown held out to him, torch-lit tent.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "The text says the mock king was killed at the end. Some historians call that a real memory. Others call it a legend.",
+      "delivery": "grave, uncertain",
+      "caption": "MEMORY OR LEGEND?",
+      "icon": "⚖️",
+      "era": "Roman army camp on the Danube, about 300 AD",
+      "picture": "A stone altar with a dark smoking flame at the edge of a frozen Roman camp at night, soldiers in a silent circle standing far back, snow on the ground, ominous mood.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Honestly, nobody knows. The Saturnalia we can prove is gifts, dice and dinner. Not death.",
+      "delivery": "calm, honest, relieved",
+      "caption": "NOBODY KNOWS",
+      "icon": "❓",
+      "picture": "A Roman family laughs around a dinner table full of food and small gifts, children rolling dice on the floor, warm candlelight, cosy interior, wide shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "So if the killing is shaky, what about the big claim? That Christmas simply took over this Roman party?",
+      "delivery": "questioning, re-hooking",
+      "caption": "THE BIG CLAIM",
+      "icon": "🎄",
+      "era": "Rome, about 350 AD",
+      "picture": "A thoughtful early Christian man in a plain tunic and cloak stands on a Roman street lined with oil lamps and green branches, watching a noisy festival pass by, dusk.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Imagine being a Christian in Rome in the year 350. The biggest party of the year isn't yours.",
+      "delivery": "quiet, empathetic",
+      "caption": "A DIFFERENT PARTY",
+      "icon": "🕊️",
+      "era": "Rome, about 350 AD",
+      "picture": "A small group of early Christians in plain cloaks pray with bowed heads in a candlelit stone room while a loud festival glows orange in the street outside the window.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Look at the calendar. Saturnalia ended around December 23rd. Christmas falls on the 25th. Close, but not the same.",
+      "delivery": "sharp, detective-like",
+      "caption": "DEC 23 VS DEC 25",
+      "icon": "📅",
+      "era": "Rome, about 350 AD",
+      "picture": "A Roman scribe in a plain tunic dips a reed pen at a sloped desk, copying onto a long sheet while a small oil lamp glows, wooden shelves of rolled scrolls behind him, late afternoon.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "The earliest surviving record of Christmas on December 25th is a Roman calendar book from the year 354. Its list probably reflects Roman practice by about 336.",
+      "delivery": "measured, precise",
+      "caption": "THE YEAR 354",
+      "icon": "📖",
+      "era": "Rome, about 350 AD",
+      "picture": "An elderly scribe with white hair in a stone-walled Roman library carefully turns a large leather-bound book with its pages facing away, lamplight, dust floating in the air.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Before that, Christians hadn't agreed when Jesus was born. Different writers guessed different months, and nobody could prove it.",
+      "delivery": "wry, shrugging",
+      "caption": "NO AGREEMENT",
+      "icon": "🤷",
+      "era": "Rome, about 300 AD",
+      "picture": "Several early Christian men in plain cloaks argue around a wooden table, one shrugging, one pointing upward, one scratching his head, lamp-lit room, Rome about 300 AD.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "One theory: Romans honored the Unconquered Sun, and a December 25th feast for him shows up in that same 354 calendar. So church leaders may have borrowed the date. But which came first is unclear.",
+      "delivery": "intrigued, then cautious",
+      "caption": "THEORY 1: THE SUN",
+      "icon": "☀️",
+      "era": "Rome, about 300 AD",
+      "picture": "A golden sun rising behind a Roman temple with a tall statue of a sun god wearing a radiant crown, worshippers in white raising their hands at dawn, wide shot.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Another theory: early Christians believed Jesus was conceived on March 25th. Count nine months ahead, and you land on December 25th.",
+      "delivery": "bright, surprised",
+      "caption": "THEORY 2: COUNTING",
+      "icon": "🧮",
+      "era": "Rome, about 300 AD",
+      "picture": "A Christian scholar in a plain robe counts on his fingers beside a wooden table holding a spring flower in a clay cup, thinking hard, soft window light, Rome about 300 AD.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Which is right? Historians still argue. Maybe both. Maybe neither. There may be no Roman takeover at all.",
+      "delivery": "open, thoughtful",
+      "caption": "STILL DEBATED",
+      "icon": "⚖️",
+      "era": "Rome, about 350 AD",
+      "picture": "Two Roman scholars in robes stand on opposite sides of a wooden table, each holding a rolled scroll and shaking their heads, disagreeing politely, soft light.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "But one thing is clear: Christians kept joining the party. A writer named Tertullian complained about believers hanging lamps and laurel on their doors.",
+      "delivery": "amused, scolding tone",
+      "caption": "CHURCH COMPLAINTS",
+      "icon": "🌿",
+      "era": "Roman North Africa, about 200 AD",
+      "picture": "A Roman townhouse doorway in North Africa decorated with green laurel branches and small oil lamps, a stern bearded man in a plain cloak frowning at it from the street.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "For centuries, church leaders kept complaining. But when people won't give up a party, it doesn't vanish. It gets a new name.",
+      "delivery": "knowing, warm",
+      "caption": "A NEW NAME",
+      "icon": "🔁",
+      "era": "Rome, about 400 AD",
+      "picture": "A bishop in plain dark robes shakes his head at a street full of celebrating people holding green garlands, snow-dusted tiled rooftops behind them, Rome about 400 AD.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Roman candles at Saturnalia, candles at Christmas. A link, or just two peoples fighting the winter dark? Historians can't say.",
+      "delivery": "soft, wondering",
+      "caption": "CANDLES",
+      "icon": "🕯️",
+      "picture": "Rows of glowing candles in clay holders lined along a stone window ledge on a snowy night, warm yellow flames against a deep blue dark sky.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Gift giving is trickier. Romans swapped New Year's gifts on January 1st. Christmas gifts grew only gradually, mostly after the Middle Ages, when presents came more often on St Nicholas Day or Epiphany.",
+      "delivery": "clear, explanatory with a twist",
+      "caption": "GIFT TRAIL",
+      "icon": "🎁",
+      "era": "Rome, about 100 AD",
+      "picture": "A Roman family in wool tunics exchange small gifts of dates, figs and honey cakes in a sunlit courtyard on New Year's morning, smiling faces, medium shot.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Fast-forward over a thousand years. In late medieval and Tudor England, great households and royal courts picked a Lord of Misrule to run the Christmas season, giving everyone silly orders.",
+      "delivery": "lively, playful",
+      "caption": "LORD OF MISRULE",
+      "icon": "🤪",
+      "era": "Tudor England, about 1500",
+      "picture": "A cheerful Tudor English man in a paper crown and bright jester-like coat leads a noisy dinner in a candlelit stone hall, guests in Tudor clothes laughing at long tables.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Around New Year, lower clergy in some French cathedrals held a Feast of Fools. They elected a mock bishop and teased their bosses.",
+      "delivery": "gleeful, amused",
+      "caption": "FEAST OF FOOLS",
+      "icon": "🃏",
+      "era": "medieval France, about 1300",
+      "picture": "Young priests in dark robes laugh inside a Gothic stone cathedral, one wearing a too-large bishop's hat tilted sideways, candles glowing between tall pillars, medieval France.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Is that an echo of Saturnalia's upside-down rules? Maybe. There's no paper trail, and many peoples flip the rules in midwinter.",
+      "delivery": "cautious, thoughtful",
+      "caption": "AN ECHO?",
+      "icon": "🔊",
+      "era": "Tudor England, about 1500",
+      "picture": "A snowy English village square at dusk, villagers in wool cloaks dancing around a bonfire, a small child wearing a paper crown in the front, timber houses behind.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So who made the claim famous? In The Golden Bough, first published in 1890 and expanded in 1900, Scottish scholar James Frazer said Christmas was Saturnalia in disguise.",
+      "delivery": "measured, building to a reveal",
+      "caption": "FRAZER, 1900",
+      "icon": "📚",
+      "era": "Victorian Britain, 1900",
+      "picture": "A Victorian Scottish scholar in a dark coat writes at a heavy desk piled with closed books, a gas lamp glowing, rainy window behind him, 1890s study.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "For the 1900 edition, his star witness was our soldier, Dasius, whose story had only been published in 1897. Later scholars grew wary, because that single source was written so late.",
+      "delivery": "dry, a knowing twist",
+      "caption": "ONE WITNESS",
+      "icon": "👤",
+      "era": "Victorian Britain, 1900",
+      "picture": "A Victorian scholar in a dark coat holds up an old brown manuscript toward a lamp, while a doubtful younger colleague leans over his shoulder, wood-panelled study room.",
+      "camera": "orbit"
+    },
+    {
+      "type": "illustration",
+      "narration": "Today, many historians say the date and the party spirit came from a world full of winter feasts, not Saturnalia alone.",
+      "delivery": "clear, settled",
+      "caption": "TODAY'S VIEW",
+      "icon": "🌍",
+      "era": "Europe, about 400 AD",
+      "picture": "A wide winter landscape at dusk with many separate glowing bonfires on snowy hills, Roman villas on one side and northern timber villages on the other, long view.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "So what's solid? Saturnalia was real, huge, and full of gifts, dice, feasting and flipped roles.",
+      "delivery": "confident, warm",
+      "caption": "SOLID",
+      "icon": "✅",
+      "picture": "A big lively Roman household dinner, slaves and masters sitting together laughing over food, dice and small gifts on the table, warm candlelight, wide shot.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "Also solid: Christians lived beside it, and church writers grumbled about the winter parties for centuries.",
+      "delivery": "light, wry",
+      "caption": "ALSO SOLID",
+      "icon": "✅",
+      "era": "Rome, about 350 AD",
+      "picture": "A Christian family in plain cloaks walks past a street of festive Roman decorations, the mother glancing back with curiosity, winter dusk, Rome about 350 AD.",
+      "camera": "flyover"
+    },
+    {
+      "type": "illustration",
+      "narration": "Now a popular myth: that December 25th was picked to wipe Saturnalia out. The earliest explanations of the date don't say that. It only shows up much later, with a twelfth-century Syriac writer named Bar Salibi.",
+      "delivery": "myth-busting, crisp",
+      "caption": "THE MYTH",
+      "icon": "❌",
+      "era": "Rome, about 350 AD",
+      "picture": "A fork in a snowy Roman road at dusk with two lamp-lit paths, one leading toward a columned temple and the other toward a small plain chapel, empty and quiet.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Another myth: that trees, stockings and Santa come from Saturnalia. None of them do. The tree is German, from the 1500s. Stockings come from a legend about St Nicholas. Santa grew from St Nicholas of Myra, reshaped by the Dutch and then America.",
+      "delivery": "brisk, factual, a little playful",
+      "caption": "NOT ROMAN",
+      "icon": "🎅",
+      "era": "Germany, about 1550",
+      "picture": "A small fir tree decorated with apples and paper roses in a cosy timber-framed German home, a family of four gathered around it, snow outside the window, 1550s.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Now back to our made-up Roman house, and Felix on the last night. It's December 23rd. He raises his cup one last time, knowing tomorrow he's back to work.",
+      "delivery": "tender, wistful",
+      "caption": "LAST NIGHT",
+      "icon": "🍷",
+      "picture": "Felix, a thin Roman slave with short dark hair and a plain undyed tunic, raises a clay cup beside a flickering fire in the quiet courtyard at night, a sad but warm smile.",
+      "camera": "push"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then Marcus hands him a small clay figurine. A gift? Maybe. Maybe it's a bribe to work harder.",
+      "delivery": "quiet, wry",
+      "caption": "THE FIGURINE",
+      "icon": "🗿",
+      "picture": "Close-up of Marcus, a stocky Roman merchant's hand with a ring, placing a tiny clay figurine into the open palm of Felix, a thin slave, warm lamplight.",
+      "camera": "dolly"
+    },
+    {
+      "type": "illustration",
+      "narration": "That little figure may be the most honest clue of all. People have always needed one week to turn the world upside down.",
+      "delivery": "reflective, warm, slow finish",
+      "caption": "THE REAL CLUE",
+      "icon": "🔎",
+      "picture": "A wide winter dusk over Rome, rooftops and marble columns glowing with hundreds of tiny lamp lights, smoke rising into a deep blue sky, quiet and beautiful.",
+      "camera": "push"
+    }
+  ],
+  "description": "Saturnalia explained: what the Roman midwinter festival really was, and how much of Christmas it actually shaped. Follow one imagined Roman household, a mock king, and the evidence historians still argue about.\n\nWe separate what is solid (gifts, gambling, role reversal, Christian complaints) from what is only a guess or a myth (the Dasius story, a deliberate Christmas takeover, trees and Santa).\n\nSources: Macrobius, Saturnalia (c. 430 AD); Tacitus, Annals, Book 13; the Chronography of 354; Ronald Hutton, The Stations of the Sun (1996).",
+  "tags": [
+    "saturnalia",
+    "what was saturnalia",
+    "saturnalia explained",
+    "did the romans invent christmas",
+    "roman christmas",
+    "saturnalia and christmas",
+    "saturnalia roman festival",
+    "roman festival december",
+    "origins of christmas",
+    "why is christmas on december 25",
+    "lord of misrule",
+    "roman slaves saturnalia",
+    "ancient rome",
+    "ancient rome facts",
+    "roman empire",
+    "history",
+    "history facts",
+    "ancient history",
+    "documentary",
+    "explained",
+    "did you know"
+  ],
+  "hashtags": [
+    "#Saturnalia",
+    "#AncientRome",
+    "#Christmas",
+    "#History",
+    "#HistoryFacts"
+  ],
+  "format": "investigation",
+  "narrator": "Gripping investigative storyteller, low and intense, leaning in, building suspense, quick between clues.",
+  "visuals": "pictures",
+  "short": {
+    "title": "Did Christmas Come From a Roman Party?",
+    "description": "Did ancient Rome's Saturnalia turn into Christmas? The true story of the Roman winter party, the soldier Dasius and the claim that started it all.\nSaturnalia, Christmas dates and what historians really know.",
+    "hashtags": [
+      "#Shorts",
+      "#Saturnalia",
+      "#Christmas",
+      "#History",
+      "#AncientRome"
+    ],
+    "scenes": [
+      {
+        "type": "illustration",
+        "narration": "Did Christmas come from Saturnalia, a Roman festival where masters may have served slaves dinner?",
+        "delivery": "hushed, intriguing, quick",
+        "caption": "ROME'S PARTY",
+        "icon": "🍷",
+        "era": "Rome, about 100 AD",
+        "picture": "A smiling Roman master in a plain cream tunic, middle-aged, short dark hair, carrying a steaming bowl of food to a laughing young slave in a simple brown tunic reclining on a dining couch, lamplit Roman dining room, warm glow, close shot.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "So did that party become Christmas?",
+        "delivery": "curious, a teasing pause before it",
+        "caption": "THE QUESTION",
+        "icon": "🎄",
+        "era": "Rome, about 100 AD",
+        "picture": "A puzzled Roman man in a white toga, middle-aged, short curly dark hair, holds a small green holly wreath up under a hanging oil lamp, scratching his head, stone Roman street at night behind him, big close-up.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "At Saturnalia, everyone wore a freed slave's cap, so Rome pretended to be free.",
+        "delivery": "warm, amused",
+        "caption": "FREEDOM CAP",
+        "icon": "🧢",
+        "era": "Rome, about 100 AD",
+        "picture": "Three cheerful Roman men in simple tunics wearing soft pointed red felt caps raise clay cups high and laugh, standing in a sunlit Roman street with a stone fountain behind, medium shot, large smiling faces.",
+        "camera": "flyover"
+      },
+      {
+        "type": "illustration",
+        "narration": "Romans also gambled, swapped gifts and crowned mock kings.",
+        "delivery": "lively, quickening",
+        "caption": "DICE AND GIFTS",
+        "icon": "🎲",
+        "era": "Rome, about 100 AD",
+        "picture": "A laughing Roman teenager with curly hair wears a crooked laurel crown like a mock king and sits on a wooden stool, tossing ivory dice onto a table beside small wrapped gifts, torch-lit Roman dining room, medium shot.",
+        "camera": "orbit"
+      },
+      {
+        "type": "illustration",
+        "narration": "But when it ended, slaves were still slaves.",
+        "delivery": "sobering, quiet",
+        "caption": "BACK TO NORMAL",
+        "icon": "⛓️",
+        "era": "Rome, about 100 AD",
+        "picture": "A tired Roman slave man, thin, grey short hair, plain brown tunic, sweeps the stone floor of an empty gray courtyard at dawn with a straw broom, spilled cups and food scraps around, sad face, wide shot.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "In 1900, scholar James Frazer claimed Christmas was Saturnalia in disguise.",
+        "delivery": "measured, building",
+        "caption": "FRAZER, 1900",
+        "icon": "📚",
+        "era": "Victorian Britain, 1900",
+        "picture": "A Victorian scholar, elderly man with white beard, round glasses and dark wool coat, writes with a quill at a heavy wooden desk piled with thick books, glowing gas lamp, rainy window behind, close portrait.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "His star witness, a soldier named Dasius, came from a much later martyr story set around 300.",
+        "delivery": "tense, a chill creeping in",
+        "caption": "SOLDIER DASIUS",
+        "icon": "🪖",
+        "era": "Roman army camp on the Danube, about 300 AD",
+        "picture": "A young Roman soldier with short brown hair and red cloak wears a crude gold paper crown and sits uneasily on a rough wooden throne, kneeling soldiers in a torch-lit snowy army camp behind him, worried face, close up.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "But that single late text made historians doubt Frazer.",
+        "delivery": "dry, a knowing twist",
+        "caption": "ONE WITNESS",
+        "icon": "👤",
+        "era": "Victorian Britain, 1900",
+        "picture": "A frowning Victorian scholar, elderly man with white beard, round glasses and dark wool coat, stands in a book-lined study, holding a single brown paper page up to a lamp and squinting at it, medium shot.",
+        "camera": "orbit"
+      },
+      {
+        "type": "illustration",
+        "narration": "Christmas on December 25th first appears in a 354 Roman calendar.",
+        "delivery": "measured, precise",
+        "caption": "THE YEAR 354",
+        "icon": "📖",
+        "era": "Rome, about 350 AD",
+        "picture": "Close-up of an old Roman scribe's wrinkled hands turning the thick parchment page of a large leather-bound book on a wooden table, oil lamp glowing beside it, dusty stone library, no writing visible.",
+        "camera": "dolly"
+      },
+      {
+        "type": "illustration",
+        "narration": "Maybe church leaders borrowed a sun feast's date.",
+        "delivery": "intrigued, cautious",
+        "caption": "THEORY: SUN",
+        "icon": "☀️",
+        "era": "Rome, about 300 AD",
+        "picture": "A tall stone statue of a Roman sun god with a spiky golden crown stands before a columned temple at sunrise, huge golden sun behind it, a few worshippers in white tunics raising their arms, wide shot.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "Or Christians counted nine months from March 25th.",
+        "delivery": "bright, surprised",
+        "caption": "THEORY: COUNT",
+        "icon": "🧮",
+        "era": "Rome, about 300 AD",
+        "picture": "A thoughtful early Christian scholar, young man, short brown hair, plain grey robe, counts on his fingers beside a clay cup holding a yellow spring flower on a wooden table, sunlit stone room, close portrait.",
+        "camera": "push"
+      },
+      {
+        "type": "illustration",
+        "narration": "So no: historians say Christmas grew from many winter feasts.",
+        "delivery": "clear, settled",
+        "caption": "MANY FEASTS",
+        "icon": "🌍",
+        "era": "Europe, about 400 AD",
+        "picture": "A wide snowy European hill landscape at dusk with many separate glowing bonfires on different hilltops and villagers in wool cloaks dancing around the nearest fire, orange firelight on snow, wide shot.",
+        "camera": "flyover"
+      },
+      {
+        "type": "illustration",
+        "narration": "Nobody can prove a Roman takeover.",
+        "delivery": "calm, honest, slow finish",
+        "caption": "NO PROOF",
+        "icon": "❓",
+        "era": "Rome, about 350 AD",
+        "picture": "An early Christian man, middle-aged, short dark beard, plain brown tunic, stands in a lamp-lit Roman street shrugging with open palms, blurred noisy festival crowd passing behind him, calm face, close portrait.",
+        "camera": "dolly"
+      }
+    ],
+    "art_style": "cel"
+  },
+  "art_style": "cel",
+  "approved": false
+}
