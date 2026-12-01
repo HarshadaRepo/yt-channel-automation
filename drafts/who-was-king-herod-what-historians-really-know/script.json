@@ -1,0 +1,723 @@
+{
+  "title": "Who Was King Herod? What Historians Really Know",
+  "hook": "How does a man with no royal blood become a king because strangers in Rome raise their hands?",
+  "style": "empire",
+  "era": "Judea under Roman rule, about 30 BC",
+  "thumbnail_text": "SMASHED TOMB",
+  "thumbnail_picture": "Close and big on the right: a huge reddish limestone coffin lying smashed into pieces inside a dim rock tunnel on a hillside, dust floating in torchlight. A shocked modern archaeologist in a sun hat and work shirt kneels beside it with wide eyes and open mouth. The left third stays dark and empty. No writing anywhere.",
+  "description": "Who was King Herod the Great? A fast, fact-checked explainer on the Roman-backed king of Judea, his giant building projects (the Jerusalem Temple platform, Masada, Caesarea), his famous paranoia, and what Josephus and archaeology really tell us versus what is only tradition.\n\nKing Herod history explained: how he won his crown in Rome, survived the fall of his patron Antony, turned a small old port into a giant harbour, and why his own tomb was found smashed.\n\nSources:\n- Flavius Josephus, The Jewish War and Jewish Antiquities\n- Peter Richardson, Herod: King of the Jews and Friend of the Romans\n- Ehud Netzer, The Architecture of Herod, the Great Builder\n- Hebrew University of Jerusalem excavation reports from Herodium and Masada",
+  "tags": [
+    "who was king herod",
+    "king herod history",
+    "herod the great",
+    "herod the great explained",
+    "what historians know about herod",
+    "herod and josephus",
+    "herod masada",
+    "herod temple jerusalem",
+    "caesarea maritima",
+    "herodium tomb found",
+    "herod paranoia",
+    "client king rome",
+    "judea roman empire",
+    "ancient rome history",
+    "josephus",
+    "augustus and herod",
+    "history",
+    "history facts",
+    "ancient history",
+    "documentary",
+    "explained",
+    "did you know"
+  ],
+  "hashtags": [
+    "#KingHerod",
+    "#History",
+    "#AncientRome",
+    "#HistoryFacts",
+    "#DidYouKnow"
+  ],
+  "scenes": [
+    {
+      "type": "illustration",
+      "narration": "How does a man with no royal blood become a king, just because strangers in Rome raise their hands?",
+      "delivery": "intriguing, hushed, drawing the listener in",
+      "caption": "ROME, 40 BC",
+      "icon": "👑",
+      "camera": "push",
+      "era": "Rome, 40 BC",
+      "picture": "Roman senators in white togas raising their right hands in a vote inside a grand marble hall, one lean young man with short dark hair in eastern robes standing before them, wide shot, Rome 40 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "That's exactly how Herod got his crown in 40 BC. But keeping it meant thirty-six years of walking a tightrope.",
+      "delivery": "quick, with a hint of menace",
+      "caption": "HEROD THE GREAT",
+      "icon": "🎭",
+      "camera": "push",
+      "picture": "King Herod, a lean stern man of about 45 with a short dark curly beard, purple tunic and thin gold circlet, walking carefully along a narrow stone wall top between two tall towers, arms out for balance, desert hills behind"
+    },
+    {
+      "type": "illustration",
+      "narration": "He ruled Judea, a small, restless land squeezed between desert and sea, where almost everyone had a strong opinion about him.",
+      "delivery": "measured, curious",
+      "caption": "JUDEA",
+      "icon": "🏜️",
+      "camera": "flyover",
+      "picture": "Wide view of the dry golden hills of Judea sloping to a blue sea on one side and pale sand desert on the other, small stone villages dotted between, late afternoon light, no people"
+    },
+    {
+      "type": "illustration",
+      "narration": "So was he a brilliant builder, a paranoid killer, or both? And how much of his story can we actually trust?",
+      "delivery": "tense, posing the big question",
+      "caption": "THE QUESTION",
+      "icon": "❓",
+      "camera": "dolly",
+      "picture": "King Herod, a lean stern man of about 45 with a short dark curly beard, purple tunic and thin gold circlet, standing in a stone palace hall, half his face in warm light and half in deep shadow, thoughtful"
+    },
+    {
+      "type": "illustration",
+      "narration": "His first problem was blood. His family came from Idumea, to the south, and many of his subjects looked down on them.",
+      "delivery": "matter-of-fact, then sympathetic",
+      "caption": "OUTSIDER",
+      "icon": "🚪",
+      "camera": "orbit",
+      "picture": "A richly dressed young nobleman in a embroidered tunic walking through a stone market arch in southern Judea while three townspeople in plain brown robes turn their backs and frown, ancient market stalls behind"
+    },
+    {
+      "type": "illustration",
+      "narration": "But his father, Antipater, had made himself useful to Rome. Roman generals needed local helpers, and Antipater was very good at helping.",
+      "delivery": "wry and amused",
+      "caption": "ANTIPATER",
+      "icon": "🤝",
+      "camera": "push",
+      "picture": "Close medium shot of a Roman general in a red cloak and bronze breastplate shaking hands with a calm older man in a simple tunic, army tents and dusty plain behind them"
+    },
+    {
+      "type": "illustration",
+      "narration": "Herod watched, and he learned. In a world run by Rome, friends in high places weren't a luxury. They were oxygen.",
+      "delivery": "sharp, knowing",
+      "caption": "THE LESSON",
+      "icon": "💨",
+      "camera": "push",
+      "picture": "Young Herod, a lean man of about 20 with short dark hair and no beard in a plain tunic, looking up with a calculating expression at a huge golden Roman eagle standard on a pole glowing in the sun"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then in 40 BC, enemies backed by invaders from Parthia drove him out of Jerusalem. He fled by night with his family and a small band of soldiers.",
+      "delivery": "urgent, hushed, ominous",
+      "caption": "EXILE, 40 BC",
+      "icon": "🏃",
+      "camera": "flyover",
+      "picture": "Young Herod with short dark hair leading a small group of armed soldiers and a woman with children on horses and mules along a rocky road at night, a burning city glowing red on the horizon far behind"
+    },
+    {
+      "type": "illustration",
+      "narration": "So he raced to Rome, where Mark Antony and Octavian pushed the Senate to name him king. A king of a kingdom he didn't even control yet.",
+      "delivery": "incredulous, quickening pace",
+      "caption": "KING BY VOTE",
+      "icon": "🏛️",
+      "camera": "push",
+      "era": "Rome, 40 BC",
+      "picture": "Herod in a white and purple robe on marble steps in Rome while two Roman leaders in togas gesture toward him, bright Roman sunlight, a few senators watching, Rome 40 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "It took three more years, and Roman legions, to win Jerusalem in 37 BC. But his crown came with strings attached.",
+      "delivery": "dramatic, then ominous",
+      "caption": "37 BC",
+      "icon": "⚔️",
+      "camera": "flyover",
+      "picture": "Roman legionaries with large red shields advancing in tight ranks toward the tall stone walls of Jerusalem, wooden siege ramps and drifting dust, morning light, wide view"
+    },
+    {
+      "type": "illustration",
+      "narration": "Strings meant he needed the right patron. Herod backed Antony, who ran the East, and it worked, right up to Actium in 31 BC.",
+      "delivery": "building tension",
+      "caption": "ACTIUM, 31 BC",
+      "icon": "⚓",
+      "camera": "flyover",
+      "era": "Mediterranean sea, 31 BC",
+      "picture": "Two huge fleets of Roman warships with oars and sails clashing on a bright blue sea, burning ships and thick smoke, dramatic wide view, Battle of Actium 31 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "Suddenly his protector was a loser, and the winner, Octavian, was Antony's enemy. One wrong move and Herod was finished.",
+      "delivery": "anxious, low and tight",
+      "caption": "DANGER",
+      "icon": "😰",
+      "camera": "push",
+      "picture": "King Herod, a lean stern man of about 45 with a short dark curly beard, purple tunic and thin gold circlet, alone at a palace window at dusk, clenched hands and worried sweaty face"
+    },
+    {
+      "type": "illustration",
+      "narration": "So he sailed to the island of Rhodes, took off his crown, and stood before Octavian. Josephus says he didn't grovel.",
+      "delivery": "slow, gripping, almost a whisper",
+      "caption": "RHODES, 30 BC",
+      "icon": "🏝️",
+      "camera": "dolly",
+      "era": "Greek island of Rhodes, 30 BC",
+      "picture": "King Herod, a lean man with a short dark curly beard in a plain tunic and no crown, head held high, facing seated young Octavian, a slim clean-shaven Roman man of 30 with short brown hair in a plain white toga, white columned porch above a bright harbour, Rhodes 30 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "He pitched himself as a loyal friend, and Octavian, soon called Augustus, gave him back the crown. Survival, achieved.",
+      "delivery": "relieved, with a small smile",
+      "caption": "SURVIVED",
+      "icon": "😮‍💨",
+      "camera": "push",
+      "era": "Greek island of Rhodes, 30 BC",
+      "picture": "Young Octavian, a slim clean-shaven Roman man of 30 with short brown hair in a plain white toga, placing a thin gold circlet onto the head of bowing King Herod, a lean man with a short dark curly beard, small relieved smile, columns behind, Rhodes 30 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "But survival wasn't enough. Herod wanted to make himself impossible to replace, and his plan was concrete. Literally. He would build.",
+      "delivery": "confident, a little playful",
+      "caption": "BUILD TO SURVIVE",
+      "icon": "🏗️",
+      "camera": "push",
+      "picture": "King Herod, a lean stern man of about 45 with a short dark curly beard, purple tunic and thin gold circlet, standing on a hilltop pointing outward at a wide plain filled with scaffolding, stone blocks and tiny workers starting a giant project"
+    },
+    {
+      "type": "illustration",
+      "narration": "He started with the sea. Judea had almost no good harbours, so around 22 BC he began turning a small old anchorage, Straton's Tower, into a huge harbour at Caesarea.",
+      "delivery": "energetic, admiring",
+      "caption": "CAESAREA, 22 BC",
+      "icon": "🌊",
+      "camera": "flyover",
+      "picture": "A small old stone anchorage with a few fishing boats and a tiny town on a sandy coast, builders in tunics and wooden cranes beginning to expand it into a larger harbour, early morning light, 22 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "To do it, engineers poured Roman underwater concrete into the Mediterranean to make giant breakwaters. For the time, that was cutting-edge tech.",
+      "delivery": "impressed, marvelling",
+      "caption": "UNDERWATER CONCRETE",
+      "icon": "🧱",
+      "camera": "push",
+      "picture": "Close view of workers on wooden barges lowering a huge wooden mould into the sea and pouring grey concrete into it, water splashing, sailors watching, ancient Mediterranean"
+    },
+    {
+      "type": "illustration",
+      "narration": "He named the harbour Sebastos, Greek for Augustus, and the city Caesarea. Every ship that docked was a thank-you note to Rome.",
+      "delivery": "wry, amused",
+      "caption": "A GIANT THANK-YOU",
+      "icon": "💌",
+      "camera": "dolly",
+      "picture": "A finished stone harbour with two long curved breakwaters and tall towers, dozens of merchant sailing ships entering at sunset, a white city rising behind, ancient Caesarea"
+    },
+    {
+      "type": "illustration",
+      "narration": "Inside rose a temple to Rome and Augustus, a theatre, and an aqueduct carrying fresh water. A Roman city, planted in Judea.",
+      "delivery": "vivid, building",
+      "caption": "A ROMAN CITY",
+      "icon": "🏙️",
+      "camera": "orbit",
+      "picture": "A gleaming white Roman-style city on a coast with a columned temple on a hill, a curved stone theatre beside the sea, and a long arched aqueduct marching inland across sand dunes"
+    },
+    {
+      "type": "illustration",
+      "narration": "But his biggest project wasn't for Rome. It was for his own subjects, in Jerusalem. Why?",
+      "delivery": "curious, a beat of suspense",
+      "caption": "THE BIG ONE",
+      "icon": "🕍",
+      "camera": "flyover",
+      "picture": "Dawn over the rocky hills of Jerusalem, a small group of tiny workers gathered on a stone ridge looking at old temple walls in the middle distance, quiet mood, 20 BC"
+    },
+    {
+      "type": "illustration",
+      "narration": "Around 20 BC, Herod announced he'd rebuild the Temple. Josephus says he trained a thousand priests as builders, to keep the holy parts pure.",
+      "delivery": "warm, storytelling",
+      "caption": "THE TEMPLE, 20 BC",
+      "icon": "⛏️",
+      "camera": "push",
+      "picture": "A group of priests in plain white linen robes learning to cut stone from skilled masons, chisels and mallets in hand, sunlit stone workshop yard, ancient Judea"
+    },
+    {
+      "type": "illustration",
+      "narration": "He didn't just fix it. He roughly doubled the platform it stood on, to about fourteen hectares, around twenty soccer pitches.",
+      "delivery": "awed, with rising wonder",
+      "caption": "DOUBLE THE SIZE",
+      "icon": "📏",
+      "camera": "push",
+      "picture": "A huge flat stone platform being built on top of a hill, giant retaining walls rising along its sides, a small old temple on top, thousands of tiny workers like ants, ancient Jerusalem"
+    },
+    {
+      "type": "illustration",
+      "narration": "To hold it up, workers cut and stacked giant stone blocks. Some weigh hundreds of tons, and nobody's sure exactly how they moved them.",
+      "delivery": "amazed, slow",
+      "caption": "HUNDREDS OF TONS",
+      "icon": "🪨",
+      "camera": "dolly",
+      "picture": "A gang of sweating workers with ropes, wooden rollers and levers dragging a gigantic cut limestone block up a ramp, an overseer in a tunic pointing, hot afternoon sun, ancient Jerusalem"
+    },
+    {
+      "type": "illustration",
+      "narration": "And some of that wall still stands in Jerusalem today. The lower courses of the Western Wall, part of the platform's retaining wall, are still Herod's work.",
+      "delivery": "quiet, reverent",
+      "caption": "STILL STANDING",
+      "icon": "🏛️",
+      "camera": "push",
+      "era": "today",
+      "picture": "Close view of the Western Wall in Jerusalem, huge pale carved limestone blocks in the lower courses with smaller later stones above, golden evening light, a few tiny modern visitors standing in front"
+    },
+    {
+      "type": "illustration",
+      "narration": "The work was so huge it outlived him. Historians think it ended around AD 63, just seven years before the Temple went up in flames during the Roman siege.",
+      "delivery": "solemn, then heavy",
+      "caption": "AD 63 AND AD 70",
+      "icon": "🔥",
+      "camera": "flyover",
+      "era": "Jerusalem, AD 70",
+      "picture": "The great stone Temple of Jerusalem burning at night, flames and black smoke rising above the courtyard, embers in the air, tiny figures running, Jerusalem AD 70"
+    },
+    {
+      "type": "illustration",
+      "narration": "So why spend a fortune on a Jewish Temple? Historians think part of the reason was to win over his subjects.",
+      "delivery": "thoughtful, probing",
+      "caption": "WHY?",
+      "icon": "🤔",
+      "camera": "push",
+      "picture": "King Herod, a lean stern man of about 50 with a short dark curly beard, purple tunic and thin gold circlet, watching Temple walls rise from a high balcony with pride and worry, small crowds of Judeans far below looking up"
+    },
+    {
+      "type": "illustration",
+      "narration": "And he could be generous when it counted. In a famine around 25 BC, Josephus says he melted his own gold tableware to buy grain from Egypt.",
+      "delivery": "warm, impressed",
+      "caption": "FAMINE, 25 BC",
+      "icon": "🌾",
+      "camera": "push",
+      "picture": "Servants dropping gold cups and plates into a glowing furnace while King Herod, a lean stern man with a short dark curly beard, purple tunic and thin gold circlet, looks on, sacks of grain stacked in the courtyard behind"
+    },
+    {
+      "type": "illustration",
+      "narration": "So far he sounds like a model ruler. But there's a darker side: Herod was terrified, and terror makes people dangerous.",
+      "delivery": "dropping low, ominous",
+      "caption": "THE FEAR",
+      "icon": "😨",
+      "camera": "dolly",
+      "time": "night",
+      "picture": "King Herod, a lean man with a short dark curly beard, purple tunic and thin gold circlet, in a dark palace corridor at night holding a small oil lamp, long shadows on stone walls, wide suspicious eyes glancing back"
+    },
+    {
+      "type": "illustration",
+      "narration": "His first target was the old royal family, the Hasmoneans. They had better blood than he did, and everyone knew it.",
+      "delivery": "cold, tense",
+      "caption": "RIVALS",
+      "icon": "🩸",
+      "camera": "orbit",
+      "picture": "Several nobles in rich robes and old-style royal headbands sitting stiffly at a long palace table, King Herod, a lean man with a short dark curly beard and gold circlet, watching them from the doorway with narrowed eyes"
+    },
+    {
+      "type": "illustration",
+      "narration": "So he married one of them, Mariamne, to link himself to the dynasty. Josephus says he truly loved her.",
+      "delivery": "tender, softer",
+      "caption": "MARIAMNE",
+      "icon": "💍",
+      "camera": "push",
+      "picture": "Queen Mariamne, a young woman with long dark hair in a pale blue gown, standing side by side with King Herod, a lean man with a short dark curly beard in a purple tunic, in a sunny garden courtyard, he gazes at her tenderly"
+    },
+    {
+      "type": "illustration",
+      "narration": "But around 29 BC, he had her executed on suspicion of betrayal. Josephus writes that grief then nearly broke his mind.",
+      "delivery": "sombre, heavy",
+      "caption": "29 BC",
+      "icon": "🕯️",
+      "camera": "dolly",
+      "time": "night",
+      "picture": "King Herod, a lean man with a short dark curly beard in a purple tunic, slumped alone in a dark chamber with his face in his hands beside an empty chair, a single candle burning, deep sorrow"
+    },
+    {
+      "type": "illustration",
+      "narration": "And it got worse. Years later, he turned on his own sons by Mariamne, Alexander and Aristobulus.",
+      "delivery": "grim, slow",
+      "caption": "HIS OWN SONS",
+      "icon": "👥",
+      "camera": "orbit",
+      "picture": "Two young men in fine tunics standing side by side nervously in a stone hall, while their father King Herod, a lean grey-streaked man with a dark curly beard and gold circlet, glares at them from a throne"
+    },
+    {
+      "type": "illustration",
+      "narration": "Court gossip said they were plotting. Josephus says that with Augustus's permission, a Roman governor and his council heard the case while the brothers were held nearby, and they were strangled about 7 BC.",
+      "delivery": "solemn, restrained",
+      "caption": "ABOUT 7 BC",
+      "icon": "⚖️",
+      "camera": "push",
+      "picture": "A stern Roman governor in a toga and a panel of officials sitting in judgment in a stone hall, through an open archway behind them two young men with bowed heads held by guards in a courtyard, tense atmosphere"
+    },
+    {
+      "type": "illustration",
+      "narration": "A later Roman writer, Macrobius, around AD 430, claims Augustus joked it was safer to be Herod's pig than his son. But that's about 430 years after the fact, so be careful.",
+      "delivery": "dry, cautionary",
+      "caption": "THE PIG JOKE",
+      "icon": "🐖",
+      "camera": "flyover",
+      "era": "Rome, about AD 430",
+      "picture": "An old Roman writer in a toga at a desk copying a scroll by lamplight, a small pig statuette on the desk, dusty study, Rome around AD 430"
+    },
+    {
+      "type": "illustration",
+      "narration": "Now came his second fear: enemies from outside. So Herod built escape hatches, and the wildest one sits on a cliff above the Dead Sea.",
+      "delivery": "intrigued, building",
+      "caption": "MASADA",
+      "icon": "⛰️",
+      "camera": "push",
+      "picture": "Wide view of a flat-topped desert mountain with sheer cliffs rising from the shore of a calm turquoise Dead Sea, warm light, no people"
+    },
+    {
+      "type": "illustration",
+      "narration": "Masada's rock cliff rises roughly 400 to 450 metres above the Dead Sea shore. That's taller than the Eiffel Tower, and then some.",
+      "delivery": "awed, impressed",
+      "caption": "400-450 METRES",
+      "icon": "📐",
+      "camera": "dolly",
+      "picture": "Looking straight up a sheer rock cliff to tiny fortress walls at the top, a narrow winding snake path cut into the cliff side, a few tiny people climbing, Masada"
+    },
+    {
+      "type": "illustration",
+      "narration": "Herod turned an older Hasmonean fort into a palace-fortress, with palaces on terraced cliff edges, bathhouses, and storerooms for food. Even in the desert, it was luxury.",
+      "delivery": "vivid, admiring",
+      "caption": "DESERT LUXURY",
+      "icon": "🛁",
+      "camera": "orbit",
+      "picture": "A multi-level palace with painted walls and columns built on the cliff edge of a desert fortress, a bathhouse with a small pool and storerooms, warm sunset light, Masada"
+    },
+    {
+      "type": "illustration",
+      "narration": "But a desert fortress is useless without water. So channels caught rare rain and filled huge cisterns cut into the rock, enough for years.",
+      "delivery": "clever, pleased",
+      "caption": "CISTERNS",
+      "icon": "💧",
+      "camera": "push",
+      "picture": "Muddy flood water rushing down a dry desert gully into a stone channel that pours into a dark cistern opening cut in rock, two workers watching with joy"
+    },
+    {
+      "type": "illustration",
+      "narration": "Josephus says Herod feared two things: his own people turning on him, and Cleopatra talking Antony into handing her Judea.",
+      "delivery": "worried, tense",
+      "caption": "WHY MASADA?",
+      "icon": "👸",
+      "camera": "push",
+      "picture": "King Herod, a lean man with a short dark curly beard, purple tunic and thin gold circlet, on a cliff-top fortress terrace looking out at the desert with a worried face, the faint figure of an elegant queen in a gold headdress in the sky behind him"
+    },
+    {
+      "type": "illustration",
+      "narration": "Masada became famous for the Roman siege of AD 73 or 74, nearly eighty years after Herod's death. But that's another story, and Herod was long dead.",
+      "delivery": "brisk, setting it aside",
+      "caption": "LATER FAME",
+      "icon": "⏳",
+      "camera": "flyover",
+      "era": "Masada, about AD 73",
+      "picture": "Masada fortress on its cliff at dawn with a Roman siege ramp piled against its western side and Roman soldier camps on the plain below, AD 73"
+    },
+    {
+      "type": "illustration",
+      "narration": "He built another fortress-palace, Herodium, a partly man-made, cone-shaped hill near Bethlehem, with pools, a theatre and walls that hid a palace.",
+      "delivery": "admiring, quicker",
+      "caption": "HERODIUM",
+      "icon": "🗻",
+      "camera": "orbit",
+      "picture": "A cone-shaped hill, partly natural and partly built up, with a circular fortress wall and towers on top, a palace with a green garden and a pool at its foot, bright sky, Herodium"
+    },
+    {
+      "type": "illustration",
+      "narration": "But how much of this is actually documented? Almost all of it comes through one man: Josephus.",
+      "delivery": "serious, leaning in",
+      "caption": "WHO TELLS US?",
+      "icon": "📜",
+      "camera": "push",
+      "era": "Rome, about AD 90",
+      "picture": "Josephus, a middle-aged scholar with a short grey beard in a plain cream tunic, writing intently on a scroll at a wooden desk by an oil lamp, shelves of scrolls behind him, Rome about AD 90"
+    },
+    {
+      "type": "illustration",
+      "narration": "Josephus was a Jewish historian who ended up in Rome under the patronage of its Flavian emperors. He wrote some 80 to 100 years after Herod's death.",
+      "delivery": "measured, thoughtful",
+      "caption": "JOSEPHUS",
+      "icon": "✍️",
+      "camera": "dolly",
+      "era": "Rome, about AD 90",
+      "picture": "Josephus, a middle-aged scholar with a short grey beard in a plain cream tunic, seated in a Roman villa study beside a Roman official in a toga, a bright window showing Roman rooftops behind them"
+    },
+    {
+      "type": "illustration",
+      "narration": "And his main source was Nicolaus of Damascus, Herod's friend and court historian. Let that sink in.",
+      "delivery": "pointed, wry",
+      "caption": "A FRIENDLY SOURCE",
+      "icon": "🧐",
+      "camera": "push",
+      "picture": "A refined scholar in a long robe writing at a desk in Herod's palace, King Herod, a lean man with a short dark curly beard and gold circlet, standing behind him nodding approval, gold lamps and marble floor"
+    },
+    {
+      "type": "illustration",
+      "narration": "So some of the praise probably came straight from the palace. And some of the horror stories came from his enemies.",
+      "delivery": "knowing, tipping the scale",
+      "caption": "BIASED?",
+      "icon": "⚖️",
+      "camera": "orbit",
+      "picture": "A balance scale on a table holding a pile of golden gifts on one side and a pile of black daggers on the other, a palace window behind, moody light"
+    },
+    {
+      "type": "illustration",
+      "narration": "That's why historians cross-check. Coins with his name, inscriptions, ruins in the ground and other ancient writers fill in what one writer might have bent.",
+      "delivery": "clear, reassuring",
+      "caption": "CHECKING FACTS",
+      "icon": "🔍",
+      "camera": "push",
+      "era": "today",
+      "picture": "Close-up of a gloved hand holding an ancient bronze coin with a small crown shape, an archaeologist's brush and a tray of pottery shards on the table below, bright lab light"
+    },
+    {
+      "type": "illustration",
+      "narration": "So here's what's solid. Rome made him king, he ruled Jerusalem from 37 to 4 BC, and he built on a scale Judea had never seen.",
+      "delivery": "confident, firm",
+      "caption": "THE SOLID PART",
+      "icon": "✅",
+      "camera": "flyover",
+      "picture": "Wide view of King Herod's realm: a coastal harbour city, a great temple platform in the hills, and a desert fortress, all joined by a winding road under a bright sky"
+    },
+    {
+      "type": "illustration",
+      "narration": "But here's what's shakier. Only Matthew's Gospel reports that Herod killed the baby boys in Bethlehem. Josephus, who loved listing his crimes, says nothing about it.",
+      "delivery": "hushed, careful",
+      "caption": "THE SHAKY PART",
+      "icon": "❔",
+      "camera": "dolly",
+      "picture": "A small quiet hill village of mud-brick houses at dawn with a single empty dusty road and a lone olive tree, still and mysterious, Bethlehem, ancient times"
+    },
+    {
+      "type": "illustration",
+      "narration": "Most historians doubt it happened. A few think that in a village as tiny as Bethlehem, something small could have happened and gone unrecorded.",
+      "delivery": "balanced, careful",
+      "caption": "MOSTLY DOUBTED",
+      "icon": "🤷",
+      "camera": "orbit",
+      "picture": "Two scholars in long robes at a table with open scrolls, one pointing at a scroll and the other shaking his head, an oil lamp between them, warm room"
+    },
+    {
+      "type": "illustration",
+      "narration": "His own death was grim. Josephus describes months of fever, itching and pain. Doctors today guess kidney disease, but nobody knows.",
+      "delivery": "sombre, slow",
+      "caption": "HIS LAST MONTHS",
+      "icon": "🌡️",
+      "camera": "push",
+      "picture": "Old King Herod, a thin pale elderly man with a grey beard, lying in bed with a damp cloth on his forehead, a physician in a plain robe bending over him, dim room"
+    },
+    {
+      "type": "illustration",
+      "narration": "Even then, Josephus says, Herod ordered notable men locked in a stadium, to be killed at his death so Judea would weep. His sister cancelled it.",
+      "delivery": "chilling, then relieved",
+      "caption": "THE LAST ORDER",
+      "icon": "🏟️",
+      "camera": "flyover",
+      "picture": "Worried nobles sitting on the ground inside an ancient walled arena in Jericho, guards at the gates, a woman in a veil walking in to open the gates"
+    },
+    {
+      "type": "illustration",
+      "narration": "Dating his death matters. Josephus mentions a lunar eclipse, and most scholars place it in 4 BC, though a few argue for 1 BC.",
+      "delivery": "curious, detective-like",
+      "caption": "4 BC",
+      "icon": "🌒",
+      "camera": "push",
+      "time": "night",
+      "picture": "A night sky over the palm-lined town of Jericho with a partial lunar eclipse, the moon half in shadow glowing above flat rooftops, a few watchers on a roof"
+    },
+    {
+      "type": "illustration",
+      "narration": "After he died, his will split the kingdom among three of his sons, and Augustus confirmed it with a few changes. Without Herod's touch it unravelled, and by AD 6 Rome ruled Judea directly.",
+      "delivery": "steady, with a note of irony",
+      "caption": "AFTER HEROD",
+      "icon": "✂️",
+      "camera": "push",
+      "picture": "Three young men in royal robes standing at a long table facing a Roman official in a toga, a sealed rolled scroll with red wax between them, tense faces, marble hall"
+    },
+    {
+      "type": "illustration",
+      "narration": "So who was Herod? A climber who built a Roman harbour, a Jewish Temple and a cliff fortress, because he never felt safe.",
+      "delivery": "reflective, answering the question",
+      "caption": "THE VERDICT",
+      "icon": "🎯",
+      "camera": "dolly",
+      "picture": "King Herod, a lean man with a short dark curly beard, purple tunic and thin gold circlet, standing on a high balcony at sunset, the harbour city, temple platform and desert fortress glowing faintly in the distance, wistful"
+    },
+    {
+      "type": "illustration",
+      "narration": "Josephus said he was buried at Herodium, but for two thousand years nobody could find the grave.",
+      "delivery": "mysterious, hushed",
+      "caption": "THE LOST TOMB",
+      "icon": "⚰️",
+      "camera": "flyover",
+      "era": "today",
+      "picture": "The cone-shaped hill of Herodium seen from the air at sunrise, rocky slopes and dust, small tents of an archaeological camp on one side, modern day"
+    },
+    {
+      "type": "illustration",
+      "narration": "Then in 2007, archaeologist Ehud Netzer announced he'd found it, halfway up the hillside. Many archaeologists accept that, but some, like Jodi Magness, aren't convinced.",
+      "delivery": "excited, then cautious",
+      "caption": "2007",
+      "icon": "⛏️",
+      "camera": "push",
+      "era": "today",
+      "picture": "A bearded archaeologist in a sun hat and work shirt brushing dust from a pale stone tomb wall on a steep hillside, trowel and bucket beside him, bright desert sun"
+    },
+    {
+      "type": "illustration",
+      "narration": "And here's the twist. Inside lay a reddish limestone coffin, smashed into hundreds of pieces.",
+      "delivery": "dramatic, slow reveal",
+      "caption": "SMASHED",
+      "icon": "💥",
+      "camera": "push",
+      "era": "today",
+      "picture": "Hundreds of broken pieces of a decorated reddish limestone coffin spread across a dusty tomb floor lit by a lantern, a hand reaching to lift one fragment"
+    },
+    {
+      "type": "illustration",
+      "narration": "The damage looks deliberate. Excavators think rebels did it during the revolt that began in AD 66.",
+      "delivery": "grave, quiet",
+      "caption": "WHO DID IT?",
+      "icon": "🔨",
+      "camera": "orbit",
+      "era": "Judea, AD 66",
+      "picture": "Angry rebels in plain tunics with hammers and clubs rushing up a hillside toward a stone tomb entrance at night, flaming torches, Judea AD 66"
+    },
+    {
+      "type": "illustration",
+      "narration": "The man who spent his life guarding himself against every threat couldn't even keep his own coffin in one piece.",
+      "delivery": "quiet, wry, final",
+      "caption": "THE TWIST",
+      "icon": "🪦",
+      "camera": "dolly",
+      "era": "today",
+      "picture": "A lone shattered reddish limestone coffin on the floor of a dusty rock-cut tunnel, a single ray of sunlight falling across it, silent and empty"
+    }
+  ],
+  "format": "explainer",
+  "narrator": "Smart, fast-talking explainer like a popular YouTube science channel, crisp and lively, never slow.",
+  "visuals": "pictures",
+  "short": {
+    "title": "Why King Herod Never Felt Safe",
+    "description": "King Herod of Judea was crowned by Rome in 40 BC, then spent his life building harbours, temples and fortresses because he never felt safe. The true story of Herod the Great, in under a minute.",
+    "hashtags": [
+      "#Shorts",
+      "#History",
+      "#Herod",
+      "#AncientRome",
+      "#HistoryFacts"
+    ],
+    "scenes": [
+      {
+        "type": "illustration",
+        "narration": "In 40 BC, Rome crowned Herod king of Judea, so why was he never safe?",
+        "delivery": "intriguing, hushed, hooking",
+        "caption": "ROME, 40 BC",
+        "icon": "👑",
+        "camera": "push",
+        "era": "Rome, 40 BC",
+        "picture": "A Roman senator in a white toga placing a thin gold crown on the head of Herod, a lean man in his 40s with a short dark curly beard and eastern robes, his eyes darting nervously sideways, inside a marble hall with tall columns, dramatic light"
+      },
+      {
+        "type": "illustration",
+        "narration": "Herod had no royal blood, so many of the people he ruled looked down on him.",
+        "delivery": "matter-of-fact, then sympathetic",
+        "caption": "OUTSIDER",
+        "icon": "🚪",
+        "camera": "orbit",
+        "era": "Judea, 40 BC",
+        "picture": "Herod, a lean man in his 40s with a short dark curly beard, wearing a thin gold circlet and eastern robes, walking alone through a dusty Judean market while townspeople in plain robes turn their backs and frown, ancient stone houses behind"
+      },
+      {
+        "type": "illustration",
+        "narration": "His Roman protector, Mark Antony, then lost the Battle of Actium to Octavian.",
+        "delivery": "building tension",
+        "caption": "ACTIUM, 31 BC",
+        "icon": "⚓",
+        "camera": "flyover",
+        "era": "Mediterranean sea, 31 BC",
+        "picture": "A large Roman warship with oars and sails burning at sea during a naval battle, thick smoke and orange flames, a defeated Roman general in bronze armour standing on the deck with his head bowed, other ships burning behind"
+      },
+      {
+        "type": "illustration",
+        "narration": "So Herod went to the victorious Octavian, pledged his loyalty, and kept his crown.",
+        "delivery": "slow, gripping, relieved at the end",
+        "caption": "RHODES, 30 BC",
+        "icon": "🏝️",
+        "camera": "push",
+        "era": "Greek island of Rhodes, 30 BC",
+        "picture": "Herod, a lean man in his 40s with a short dark curly beard and eastern robes, bowing his head low and pleading before a young Roman leader in a plain white toga who lifts a thin gold circlet toward him, white columns of a Greek hall behind"
+      },
+      {
+        "type": "illustration",
+        "narration": "Still afraid, Herod tried to become impossible to replace by building.",
+        "delivery": "confident, a little playful",
+        "caption": "BUILD TO SURVIVE",
+        "icon": "🏗️",
+        "camera": "push",
+        "era": "Judea, about 25 BC",
+        "picture": "Herod, a lean man in his 40s with a short dark curly beard and a purple tunic, standing large in the foreground pointing at a bare hilltop covered in wooden scaffolding, stacked stone blocks and tiny workers, Judean countryside, bright morning"
+      },
+      {
+        "type": "illustration",
+        "narration": "He built a harbour at Caesarea and a giant Temple platform in Jerusalem.",
+        "delivery": "energetic, admiring",
+        "caption": "HUGE PROJECTS",
+        "icon": "🌊",
+        "camera": "flyover",
+        "era": "Judea, about 20 BC",
+        "picture": "Ancient workers on wooden barges pouring stone and concrete into the blue sea to build a curved harbour breakwater, a gleaming white Roman-style port city with a temple rising on the shore behind, golden afternoon light"
+      },
+      {
+        "type": "illustration",
+        "narration": "But fear made him deadly: historian Josephus says Herod executed his wife.",
+        "delivery": "sombre, heavy",
+        "caption": "MARIAMNE, 29 BC",
+        "icon": "🕯️",
+        "camera": "dolly",
+        "time": "night",
+        "era": "Judea, 29 BC",
+        "picture": "Herod, a lean man in his 50s with a short dark curly beard and a purple tunic, slumped on the floor of a dark stone chamber with his face in his hands beside an empty carved chair, a single candle burning, deep grief"
+      },
+      {
+        "type": "illustration",
+        "narration": "Josephus also says Herod later had two sons strangled over rumoured plots.",
+        "delivery": "grim, slow",
+        "caption": "ABOUT 7 BC",
+        "icon": "⚖️",
+        "camera": "orbit",
+        "era": "Judea, about 7 BC",
+        "picture": "Two frightened young men in fine tunics standing close together in a stone throne hall, while their father Herod, a grey-haired man in his 60s with a short curly beard and purple robe, glares coldly from his throne, two guards with spears behind"
+      },
+      {
+        "type": "illustration",
+        "narration": "He even built Masada, a fortress on a cliff above the Dead Sea.",
+        "delivery": "intrigued, awed",
+        "caption": "MASADA",
+        "icon": "⛰️",
+        "camera": "push",
+        "era": "Judea, about 30 BC",
+        "picture": "A flat-topped desert mountain with sheer rocky cliffs and a stone palace fortress on its summit, above a calm turquoise Dead Sea and pale desert shore, warm sunset light, a thin winding path up the cliff"
+      },
+      {
+        "type": "illustration",
+        "narration": "In 2007, archaeologist Ehud Netzer said he'd found Herod's tomb, with its coffin smashed.",
+        "delivery": "excited, then dramatic",
+        "caption": "2007",
+        "icon": "⛏️",
+        "camera": "push",
+        "era": "today",
+        "picture": "A bearded archaeologist in a sun hat and khaki shirt crouching in a dusty hillside tomb, holding up a broken fragment of a reddish limestone coffin carved with flowers, many shattered pieces scattered at his feet, torchlight"
+      },
+      {
+        "type": "illustration",
+        "narration": "So why was Herod never safe? He was a climber without royal blood, building because fear never left.",
+        "delivery": "reflective, answering the question",
+        "caption": "THE VERDICT",
+        "icon": "🎯",
+        "camera": "dolly",
+        "era": "Judea, about 10 BC",
+        "picture": "Herod, an old man in his 60s with a grey short curly beard, a gold circlet and a purple robe, standing alone on a high stone balcony at sunset, gazing sadly into the distance, a glowing harbour city and a desert fortress faint on the horizon"
+      }
+    ],
+    "art_style": "cel"
+  },
+  "art_style": "cel",
+  "approved": false
+}
