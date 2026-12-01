@@ -1,0 +1,266 @@
+[
+  {
+    "claim": "Herod, a man with no royal blood, was made king in 40 BC when Rome's Senate voted for him.",
+    "verdict": "solid",
+    "note": "Josephus says Antony, backed by Octavian, got the Senate to name Herod king in late 40 BC. He was not of royal descent. The Senate did not vote by 'raising hands' as such, but the hook is figurative.",
+    "fix": ""
+  },
+  {
+    "claim": "Keeping the crown took thirty-six years of walking a tightrope.",
+    "verdict": "needs_hedge",
+    "note": "40 to 4 BC is 36 years. The narration later says he 'reigned from 37 to 4 BC', which is 33 years. Josephus himself gives 37 years from the Roman appointment and 34 from the capture of Jerusalem. The script contradicts itself.",
+    "fix": "'Keeping it took about thirty-six years' (counting from the Roman appointment), and later 'he ruled Jerusalem from 37 to 4 BC'. Or use 'three decades' in both places."
+  },
+  {
+    "claim": "Herod's family came from Idumea, to the south, and many subjects looked down on them. His father Antipater made himself useful to Rome.",
+    "verdict": "solid",
+    "note": "Idumeans had been forcibly Judaized under the Hasmoneans and were seen as half-outsiders. Antipater backed Pompey and then Caesar, and was rewarded with Roman citizenship and the post of procurator.",
+    "fix": ""
+  },
+  {
+    "claim": "In 40 BC enemies backed by Parthian invaders drove him out of Jerusalem. He fled with almost nothing.",
+    "verdict": "needs_hedge",
+    "note": "The Parthian-backed Antigonus Mattathias took Jerusalem in 40 BC, and Herod fled. 'Almost nothing' is overstated. Josephus says he left at night with his family, household and armed retainers, and stationed 800 men with his relatives at Masada.",
+    "fix": "'He fled by night with his family and a small band of soldiers.'"
+  },
+  {
+    "claim": "Mark Antony and Octavian pushed the Senate to name him king of a kingdom he didn't yet control.",
+    "verdict": "solid",
+    "note": "Josephus (Antiquities 14) gives this account. Antigonus held Jerusalem.",
+    "fix": ""
+  },
+  {
+    "claim": "It took three more years and Roman legions to win Jerusalem in 37 BC.",
+    "verdict": "solid",
+    "note": "The siege was led with Roman general Sosius, and Jerusalem fell in 37 BC. Some scholars date the fall to 36 BC.",
+    "fix": ""
+  },
+  {
+    "claim": "Herod backed Antony, who ran the East, until Antony lost at Actium in 31 BC.",
+    "verdict": "solid",
+    "note": "Actium was fought on 2 September 31 BC. Herod did not fight there because he was occupied with a war against the Nabataeans.",
+    "fix": ""
+  },
+  {
+    "claim": "'The winner, Octavian, was his rival's enemy.'",
+    "verdict": "needs_hedge",
+    "note": "The wording is muddled. Octavian was the enemy of Herod's patron Antony, not of Herod's 'rival'. A viewer will not follow it.",
+    "fix": "'The winner, Octavian, was Antony's enemy. One wrong move and Herod was finished.'"
+  },
+  {
+    "claim": "Herod sailed to Rhodes, took off his crown, and stood before Octavian. Josephus says he didn't grovel. He pitched himself as a loyal friend, and Octavian gave back the crown.",
+    "verdict": "solid",
+    "note": "This is from Josephus (Antiquities 15, War 1), whose source Nicolaus of Damascus was pro-Herod. The date is spring 30 BC, which matches the screen caption. Octavian also added territory. The script already attributes it to Josephus.",
+    "fix": ""
+  },
+  {
+    "claim": "Octavian was 'soon called Augustus'.",
+    "verdict": "solid",
+    "note": "He took the name Augustus in 27 BC, about three years after Rhodes.",
+    "fix": ""
+  },
+  {
+    "claim": "Around 22 BC Herod began building a harbour 'from scratch' at Caesarea, because Judea had almost no good harbours.",
+    "verdict": "needs_hedge",
+    "note": "Work began about 22 BC and finished about 10/9 BC. The site was an older small anchorage and town, Straton's Tower, so the city and port were not literally from nothing. The coast really lacked good natural harbours.",
+    "fix": "'He rebuilt a small old anchorage, Straton's Tower, into a huge harbour.' On screen, show a small existing port instead of 'bare sand'."
+  },
+  {
+    "claim": "Engineers poured Roman underwater concrete into the sea to make giant breakwaters, cutting-edge tech for the time.",
+    "verdict": "solid",
+    "note": "Excavations by Oleson and others found hydraulic concrete made with volcanic ash (pozzolana) imported from Italy. It was poured into wooden formwork, as Vitruvius describes.",
+    "fix": ""
+  },
+  {
+    "claim": "He named the harbour Sebastos (Greek for Augustus) and the city Caesarea. It had a temple to Rome and Augustus, a theatre and an aqueduct.",
+    "verdict": "solid",
+    "note": "Josephus describes all of these. Sebastos is the Greek form of Augustus.",
+    "fix": ""
+  },
+  {
+    "claim": "Around 20 BC Herod announced he'd rebuild the Temple, and Josephus says he trained a thousand priests as builders to keep the holy parts pure.",
+    "verdict": "solid",
+    "note": "Josephus puts the start in Herod's 18th year, about 20/19 BC. The thousand priests trained as masons and carpenters are from Antiquities 15.",
+    "fix": ""
+  },
+  {
+    "claim": "He doubled the platform to about fourteen hectares, roughly twenty football fields.",
+    "verdict": "needs_hedge",
+    "note": "The Temple Mount is about 14 to 14.4 ha, and 'roughly doubled' is the standard description. The football-field comparison depends on the pitch used: about 20 soccer pitches or about 25 American fields.",
+    "fix": "'Roughly doubled to about fourteen hectares, around twenty soccer pitches.'"
+  },
+  {
+    "claim": "Some of the stones weigh hundreds of tons, and nobody is sure exactly how they were moved.",
+    "verdict": "solid",
+    "note": "The largest Western Wall stone is estimated at about 500 to 570 tonnes. How they were moved is still debated.",
+    "fix": ""
+  },
+  {
+    "claim": "Part of that wall still stands in Jerusalem, one of the best-documented traces of Herod's work.",
+    "verdict": "needs_hedge",
+    "note": "The Western Wall is the Herodian retaining wall of the platform, not a wall of the Temple itself. Only the lower courses are Herodian, and the upper courses are later. 'Best-documented' is vague.",
+    "fix": "'The lower courses of the Western Wall, part of the platform's retaining wall, are still Herod's work.'"
+  },
+  {
+    "claim": "The Temple works ended around AD 63, seven years before Rome burned it down in AD 70.",
+    "verdict": "solid",
+    "note": "Josephus places completion under the governor Albinus, AD 62 to 64. Whether Titus ordered the burning is disputed, but 'Rome destroyed it' is safe.",
+    "fix": "Optionally 'Roman soldiers burned it down'."
+  },
+  {
+    "claim": "Herod's motive was probably 'to be loved, or at least tolerated'.",
+    "verdict": "needs_hedge",
+    "note": "This is interpretation. Historians also suggest piety, legitimacy and a legacy that outshone Solomon.",
+    "fix": "'Historians think part of the reason was to win over his subjects.'"
+  },
+  {
+    "claim": "In a famine around 25 BC Josephus says Herod melted his own gold tableware to buy grain from Egypt.",
+    "verdict": "solid",
+    "note": "Josephus (Antiquities 15.299-316) dates it to Herod's 13th year, 25/24 BC. He says Herod turned his gold and silver plate into coin and bought grain through the Roman prefect Petronius. The script attributes it correctly.",
+    "fix": ""
+  },
+  {
+    "claim": "Herod's first target was the old royal family, the Hasmoneans. He married Mariamne to link himself to the dynasty, and Josephus says he truly loved her.",
+    "verdict": "solid",
+    "note": "He killed the Hasmonean Aristobulus III (35 BC) and Hyrcanus II (30 BC). He married Mariamne in 37 BC. Josephus stresses his passion for her.",
+    "fix": ""
+  },
+  {
+    "claim": "Around 29 BC he had Mariamne executed on suspicion of betrayal, and Josephus writes that grief nearly broke his mind.",
+    "verdict": "solid",
+    "note": "Josephus says she was executed in 29 BC on charges of adultery and plotting. He describes Herod falling into a grief-stricken illness.",
+    "fix": ""
+  },
+  {
+    "claim": "With Augustus's approval, sons Alexander and Aristobulus were tried and strangled around 7 BC.",
+    "verdict": "needs_hedge",
+    "note": "Josephus agrees on the date and the strangling at Sebaste. The trial was held at Berytus before the Roman governor Saturninus and a council, with Augustus's permission. Josephus says the sons were held nearby and not brought into court. The screen picture of them standing in the courtroom is therefore wrong.",
+    "fix": "Add 'Josephus says' and show the sons held outside the court. Keep '7 BC' with 'about'."
+  },
+  {
+    "claim": "Augustus supposedly joked it was safer to be Herod's pig than his son, but the quip shows up four centuries later.",
+    "verdict": "needs_hedge",
+    "note": "The hedge is right. The source is Macrobius (Saturnalia, about AD 430), roughly 430 years later. In Macrobius the joke is tied to the Bethlehem story, which muddles it. The screen era 'about AD 400' should be about AD 430.",
+    "fix": "'A later Roman writer, Macrobius, around AD 430, claims Augustus joked…' Change the screen era to 'about AD 430'."
+  },
+  {
+    "claim": "Masada's rock rises about 450 metres, taller than the Eiffel Tower.",
+    "verdict": "needs_hedge",
+    "note": "The east cliff is usually given as about 400 to 450 m above the Dead Sea shore. It is much lower on the west side. The Eiffel Tower is about 330 m with antennas, so the comparison holds. The screen caption '450 METRES' matches the narration.",
+    "fix": "'The rock cliff rises roughly 400 to 450 metres above the Dead Sea shore.'"
+  },
+  {
+    "claim": "Herod built palaces on terraced cliff edges, bathhouses and storerooms on Masada.",
+    "verdict": "needs_hedge",
+    "note": "The Northern Palace on three terraces, the baths and the storerooms are Herodian. Masada was an older Hasmonean fortress that Herod greatly expanded, so he did not start from nothing.",
+    "fix": "'Herod turned an older Hasmonean fort into a palace-fortress…'"
+  },
+  {
+    "claim": "Channels caught rare rain and filled huge cisterns cut into the rock, enough for years.",
+    "verdict": "solid",
+    "note": "Winter flash floods were channelled into about 12 cisterns holding tens of thousands of cubic metres. 'Years' is the usual claim.",
+    "fix": ""
+  },
+  {
+    "claim": "Josephus says Herod feared his own people and Cleopatra talking Antony into handing her Judea.",
+    "verdict": "solid",
+    "note": "This is from War 7.300. Cleopatra did get some of Herod's territory from Antony.",
+    "fix": ""
+  },
+  {
+    "claim": "Masada became famous for a Jewish revolt nearly eighty years later.",
+    "verdict": "needs_hedge",
+    "note": "The Sicarii seized it in AD 66, and the Roman siege fell in AD 73 or 74, about 77 years after Herod's death. The famous mass-suicide story comes only from Josephus and is debated archaeologically. The screen era 'about AD 73' is fine.",
+    "fix": "'…famous for the Roman siege of AD 73 or 74, nearly eighty years after Herod's death.'"
+  },
+  {
+    "claim": "Herodium is a cone-shaped hill near Bethlehem with pools, a theatre, and walls that hid a palace.",
+    "verdict": "needs_hedge",
+    "note": "It is about 5 km south-east of Bethlehem. The cone is partly artificial, built up around the palace-fortress. The theatre was found by Netzer in 2007. The screen picture of a 'man-made hill' should read 'partly man-made'.",
+    "fix": "'a partly man-made, cone-shaped hill…'"
+  },
+  {
+    "claim": "Josephus was a Jewish historian who later worked for Rome's emperors, and wrote more than a century after Herod's time.",
+    "verdict": "wrong_or_myth",
+    "note": "Jewish War was written about AD 75 to 79 and Antiquities about AD 93/94. That is roughly 80 to 100 years after Herod's death in 4 BC, not 'more than a century'. Josephus was freed by Vespasian and lived in Rome under Flavian patronage. 'Worked for emperors' is loose.",
+    "fix": "'wrote some 80 to 100 years after Herod's death, under the patronage of Rome's Flavian emperors.'"
+  },
+  {
+    "claim": "His main source was Nicolaus of Damascus, Herod's friend and court historian.",
+    "verdict": "solid",
+    "note": "Scholars agree Nicolaus was the main source for much of Herod's reign. Josephus probably also used other, hostile sources, especially for the later years.",
+    "fix": "Optionally 'for much of it'."
+  },
+  {
+    "claim": "Historians cross-check using coins with his name, ruins in the ground, and Roman records.",
+    "verdict": "needs_hedge",
+    "note": "Coins ('of King Herod') and archaeology are right. 'Roman records' is vague, because there are few direct Roman records. What survives is mostly other ancient writers (Strabo, Cassius Dio) and inscriptions.",
+    "fix": "'Coins, inscriptions, ruins in the ground and other ancient writers.'"
+  },
+  {
+    "claim": "The solid part: Rome made him king, he reigned from 37 to 4 BC, and he built on a scale Judea had never seen.",
+    "verdict": "solid",
+    "note": "This is standard. The 37 to 4 BC reign contradicts the earlier 'thirty-six years'.",
+    "fix": "Make the two figures consistent."
+  },
+  {
+    "claim": "One ancient text says Herod killed all the baby boys in Bethlehem, and Josephus never mentions it. Some say Bethlehem was too small to notice, and others doubt it happened. The evidence can't settle it.",
+    "verdict": "needs_hedge",
+    "note": "Only the Gospel of Matthew reports it. A later passage in Macrobius is dependent and garbled. Most critical historians doubt it, and a minority accept a small, unrecorded killing. 'Can't settle it' undersells how widely it is doubted.",
+    "fix": "'Only Matthew's Gospel reports it. Josephus, who listed many of Herod's crimes, says nothing, and most historians doubt it happened.' Do not imply a large massacre."
+  },
+  {
+    "claim": "Herod's death: months of fever, itching and pain per Josephus; doctors today guess kidney disease; nobody knows.",
+    "verdict": "solid",
+    "note": "Josephus describes fever, itching, ulcerated bowels and gangrene. A 2002 medical conference suggested chronic kidney disease with Fournier's gangrene. The script hedges correctly.",
+    "fix": ""
+  },
+  {
+    "claim": "Josephus says Herod ordered notable men locked in a stadium to be killed at his death so Judea would weep, and his sister cancelled it.",
+    "verdict": "solid",
+    "note": "It was the Jericho hippodrome, and the sister was Salome, who released them. It is Josephus's claim, and it is attributed. Some scholars doubt it.",
+    "fix": ""
+  },
+  {
+    "claim": "Josephus mentions a lunar eclipse. Most scholars place Herod's death in 4 BC, though a few argue for 1 BC.",
+    "verdict": "solid",
+    "note": "The eclipse of 13 March 4 BC is the standard identification, though it was only partial. A minority favour the total eclipse of 10 January 1 BC. The screen shows a 'dark red' eclipse, which suits a total eclipse, not the 4 BC one.",
+    "fix": "Show a partial eclipse, or a plain dimmed moon."
+  },
+  {
+    "claim": "Augustus split the kingdom among three of his sons, and by AD 6 Rome ruled Judea directly.",
+    "verdict": "needs_hedge",
+    "note": "Herod's will divided it among Archelaus, Antipas and Philip, and Augustus confirmed it with changes (Archelaus got the lesser title ethnarch). Rome took over Judea when Archelaus was removed in AD 6. The sentence has Augustus doing the splitting. The screen picture of a Roman official cutting up a leather hide echoes the Dido legend and is unrelated.",
+    "fix": "'Augustus confirmed Herod's will, splitting the kingdom among three sons.' Replace the hide with a map or a will scroll."
+  },
+  {
+    "claim": "Josephus said Herod was buried at Herodium, but for two thousand years nobody could find the grave.",
+    "verdict": "solid",
+    "note": "Josephus (War 1.670-673) describes the funeral procession to Herodium. The tomb was not located until 2007.",
+    "fix": ""
+  },
+  {
+    "claim": "In 2007 archaeologist Ehud Netzer announced he'd found the tomb halfway up the hillside, and most researchers agree, though not all.",
+    "verdict": "needs_hedge",
+    "note": "The announcement and the location are right. The identification is contested, with doubters including Jodi Magness, Joe Zias and Gideon Foerster. 'Most researchers agree' overstates it, and 'many accept' is safer.",
+    "fix": "'Many archaeologists accept it, but some, such as Jodi Magness, are not convinced.'"
+  },
+  {
+    "claim": "A reddish limestone coffin was smashed into hundreds of pieces.",
+    "verdict": "solid",
+    "note": "A pink or reddish limestone sarcophagus with rosette decoration was found in hundreds of fragments.",
+    "fix": ""
+  },
+  {
+    "claim": "Excavators think rebels wrecked the tomb during the revolt of AD 66. Whoever did it wanted the king's grave destroyed.",
+    "verdict": "needs_hedge",
+    "note": "Netzer's team proposed that Jewish rebels who held Herodium in AD 66 to 72 did it. The motive is inference, and the damage could have other causes.",
+    "fix": "'The damage looks deliberate, and excavators think rebels did it during the revolt that began in AD 66.'"
+  },
+  {
+    "claim": "ON-SCREEN CHECK: no map coordinates are shown. Years and numbers on screen: ROME 40 BC, EXILE 40 BC, 37 BC, ACTIUM 31 BC, RHODES 30 BC, CAESAREA 22 BC, TEMPLE 20 BC, FAMINE 25 BC, 29 BC, 7 BC, 450 METRES, AD 63 and AD 70, AD 73, 2007, AD 66, 4 BC.",
+    "verdict": "needs_hedge",
+    "note": "All captions match the narration and the standard dates. The picture tags and visuals that need fixing: (1) 'Rome, about AD 400' should be about AD 430. (2) The dark-red eclipse should be partial for 4 BC. (3) The sons are shown standing in court, but Josephus says they were held outside. (4) The leather-hide image for the kingdom split is unrelated. (5) 'Bare sandy stretch' at Caesarea ignores the old anchorage. (6) The thumbnail-style 'AD 63 AND AD 70' is fine, but the Temple fire picture should avoid implying Titus ordered it.",
+    "fix": "Apply the fixes listed, and make the 36-year and 37-to-4-BC figures consistent."
+  }
+]
