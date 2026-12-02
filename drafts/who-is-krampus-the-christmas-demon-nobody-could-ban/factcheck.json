@@ -1,0 +1,182 @@
+[
+  {
+    "claim": "\"What if Santa never traveled alone? ... his partner was a horned demon\" (the opening hook)",
+    "verdict": "needs_hedge",
+    "note": "In the Alps, Krampus accompanies St Nicholas (Nikolaus), not Santa Claus. Santa descends from Sinterklaas, the Dutch version of Nicholas, but the two aren't the same figure. In Austria the Christkind brings gifts on Dec 24. Some viewers will take 'Santa' literally.",
+    "fix": "\"What if Santa's ancestor, St Nicholas, never traveled alone?\""
+  },
+  {
+    "claim": "Krampus is a horned demon carrying a sack for bad children",
+    "verdict": "solid",
+    "note": "Matches the folklore. The traditional figure is horned and furry, with a birch rod and a sack or back-basket (Kraxe) for carrying off naughty children.",
+    "fix": ""
+  },
+  {
+    "claim": "\"Every December fifth, he comes down the mountain\"",
+    "verdict": "needs_hedge",
+    "note": "Krampusnacht is Dec 5, the eve of St Nicholas Day. But many big runs are held on other dates, usually weekends in late November and early December. 'Down the mountain' is poetic: most runs happen in towns and village streets.",
+    "fix": "\"Every year around December fifth, and on weekends through early December, Krampus runs fill the streets.\""
+  },
+  {
+    "claim": "Thousands of grown men in goat fur and carved wooden masks run through the streets swinging birch switches",
+    "verdict": "needs_hedge",
+    "note": "Costumes (sheep or goat fur, carved wooden masks called Larven, birch rods) are accurate. 'Thousands' is true across the region but not for any one run. Most runners are men, but women and teenagers now take part in some groups.",
+    "fix": "\"Across the Alps, thousands of men, and some women, in fur and carved wooden masks run through the streets swinging birch switches.\""
+  },
+  {
+    "claim": "The name comes from an old German word, krampen, meaning claw",
+    "verdict": "needs_hedge",
+    "note": "This is the standard etymology (Old High German 'chramph', dialect 'Krampen' = claw or hook). In modern standard German 'Krampen' mostly means a staple or hook. The claim is widely accepted but not certain.",
+    "fix": "\"The name is usually traced to an old German word, krampen, meaning claw.\""
+  },
+  {
+    "claim": "Krampus grew out of far older pre-Christian winter spirits; \"there's no written proof... It's a theory\"",
+    "verdict": "solid",
+    "note": "The narration handles this correctly. The pagan-survival idea is popular but undocumented, and the 'son of Hel' version is a modern internet myth. The theory was pushed by early 20th-century folklorists, some of them Nazi-era. Modern scholars are skeptical, and the first firm records of Krampus-like figures with Nicholas are from the 1500s–1600s.",
+    "fix": "Optional addition: \"The idea comes mostly from 20th-century folklorists, and today's scholars are skeptical.\""
+  },
+  {
+    "claim": "On-screen: Iron Age villagers (~500 BC) in a smoky wooden longhouse, one wearing a horned skull as ritual costume; a worn stone carving of a horned figure",
+    "verdict": "needs_hedge",
+    "note": "These pictures show the unproven theory as if it were fact. Iron Age (Hallstatt-era) Alpine houses were mostly small log or timber blockhouses, not longhouses. There is no known horned-figure carving tied to Krampus.",
+    "fix": "Show a generic Alpine Iron Age hut and fire, with no horned ritual figure. Or keep it vague and mark it as imagined."
+  },
+  {
+    "claim": "Winter nights in the Alps lasted over fifteen hours",
+    "verdict": "solid",
+    "note": "At about 47°N, daylight near the solstice is roughly 8.5 hours, so the night is about 15.5 hours. On Dec 5 it is about 15 hours.",
+    "fix": ""
+  },
+  {
+    "claim": "\"Then Christianity spread through the mountains, and it brought a kind man\" (Nicholas)",
+    "verdict": "needs_hedge",
+    "note": "This compresses the timeline. Christianity reached the Alps in late antiquity and the early medieval period (8th-century Salzburg mission). Nicholas veneration came to central Europe later, mainly after about 970 and the 11th century (relics moved to Bari in 1087). The on-screen '900 AD' monk scene fits only loosely.",
+    "fix": "\"Christianity spread through the mountains, and centuries later the cult of a kind saint arrived with it.\""
+  },
+  {
+    "claim": "Saint Nicholas was a bishop of Myra, in modern Turkey, around the fourth century",
+    "verdict": "solid",
+    "note": "Correct. He lived about 270–343 and Myra is modern Demre. The on-screen 'about 330 AD' is fine.",
+    "fix": ""
+  },
+  {
+    "claim": "Stories said Nicholas secretly helped poor families",
+    "verdict": "solid",
+    "note": "The narration says 'stories said', which is right. The dowry-gold legend is hagiography, not documented history. The window picture matches the legend.",
+    "fix": ""
+  },
+  {
+    "claim": "His feast day is Dec 6, so the night before became his night, and children set out shoes for treats",
+    "verdict": "solid",
+    "note": "Correct. Dec 6 is the feast day, children put out shoes or boots on the evening of Dec 5, and treats appear in the morning.",
+    "fix": ""
+  },
+  {
+    "claim": "The saint got a sidekick; Krampus was chained and snarling and punished the bad children",
+    "verdict": "solid",
+    "note": "Matches the folklore. The chain is often read as the devil bound by the Church. In northern Germany the equivalent companion is Knecht Ruprecht.",
+    "fix": ""
+  },
+  {
+    "claim": "The pairing came together slowly over centuries across Austria, Bavaria and nearby lands",
+    "verdict": "solid",
+    "note": "This is appropriately vague. Similar figures exist in Slovenia, Croatia, Hungary, South Tyrol and the Czech lands. Krampus should not be confused with the Perchten, a separate Alpine tradition.",
+    "fix": ""
+  },
+  {
+    "claim": "In some tales, the sack was headed for hell",
+    "verdict": "solid",
+    "note": "Versions vary: children are carried off, drowned, eaten or taken to his lair, and in some tellings to hell. 'Some tales' is the right hedge.",
+    "fix": ""
+  },
+  {
+    "claim": "The mask is carved from pine; the costume is sheepskin and goat fur; cowbells hang from the belt; each carving is deliberate",
+    "verdict": "solid",
+    "note": "Matches the real craft. Masks are carved from softwood (pine, Swiss stone pine or linden), and large bells are worn on the belt.",
+    "fix": ""
+  },
+  {
+    "claim": "\"Church leaders in some places frowned on him\"",
+    "verdict": "solid",
+    "note": "The Church did discourage Krampus. Avoid the popular claim that the Church banned him in the 12th century, which is poorly sourced and probably a myth.",
+    "fix": ""
+  },
+  {
+    "claim": "Late 1800s postcards ('Greetings from Krampus') boosted Krampus; on-screen 'POSTCARDS, 1890s'",
+    "verdict": "solid",
+    "note": "Krampus postcards (Gruss vom Krampus) boomed from the 1890s to the 1910s, so the caption and years match. The 'Victorian-era family in a parlour' picture is a British label for an Austrian scene.",
+    "fix": "Picture text: 'a Habsburg-era Austrian family in a parlour', not 'Victorian'."
+  },
+  {
+    "claim": "\"Then came the 1930s. Austria's authoritarian government, closely tied to the church, banned Krampus\"",
+    "verdict": "needs_hedge",
+    "note": "The Ständestaat (1934–38, Dollfuss and Schuschnigg) was closely tied to the Catholic Church. Krampus was reportedly suppressed, partly because the tradition was associated with the Social Democrats. How widely the ban was enforced is unclear. Saying 'banned' is common, but 'discouraged or restricted' is safer.",
+    "fix": "\"From 1934, Austria's authoritarian, church-aligned government banned or restricted Krampus.\""
+  },
+  {
+    "claim": "\"After 1938, the Nazis ruled Austria, and they discouraged the custom too\"",
+    "verdict": "needs_hedge",
+    "note": "The Anschluss was in March 1938, so the year is right. The Nazi stance is often repeated but thinly documented. The regime also promoted some 'Germanic' folk customs, so the evidence is mixed.",
+    "fix": "\"After 1938, under Nazi rule, the custom was reportedly discouraged or restricted.\""
+  },
+  {
+    "claim": "\"Why would rulers fear a man in a fur suit? Maybe because a night of masked men running wild is a night nobody controls\"",
+    "verdict": "needs_hedge",
+    "note": "The narration marks this as speculation with 'maybe'. The better-documented reason for the 1934 ban is the link to the Social Democrats. Mentioning that would strengthen the point.",
+    "fix": "Add: \"One documented reason: Krampus was tied to the political left.\""
+  },
+  {
+    "claim": "Franz's father hid the family mask in a hayloft; owning a mask 'could get you in trouble'",
+    "verdict": "needs_hedge",
+    "note": "This is part of the fictional Almdorf story, which was flagged as a stand-in. But the claim that owning a mask could get you in trouble is unproven. The bans targeted public runs and festivities.",
+    "fix": "\"...stories of a time when running as Krampus could get you in trouble.\""
+  },
+  {
+    "claim": "\"The monster almost didn't make it to this night\" / the ban might have killed the tradition",
+    "verdict": "needs_hedge",
+    "note": "This overstates the danger. The suppression lasted about 4 to 11 years at most (1934–45), and the custom was widespread and survived in the home and the countryside. The counterfactual is dramatised.",
+    "fix": "\"For a while, the monster was pushed out of public life.\""
+  },
+  {
+    "claim": "After the war, villages simply started running again; young men formed groups called Passen",
+    "verdict": "solid",
+    "note": "The postwar revival is accurate, and 'Krampuspassen' (singular Pass) is the right term. 'Copied old masks hidden in barns' is plausible but unsourced.",
+    "fix": "Add 'some' or 'often' before 'copied' if you want to be careful."
+  },
+  {
+    "claim": "Today towns like Salzburg and Schladming host giant runs and visitors fly in from around the world",
+    "verdict": "solid",
+    "note": "Both host well-known large runs (Schladming is among the biggest) and draw international tourists. Dates are usually early December and not always Dec 5.",
+    "fix": ""
+  },
+  {
+    "claim": "Runners learn the rule: scare, don't hurt",
+    "verdict": "needs_hedge",
+    "note": "Many groups have conduct rules, but spectators do get hit with switches, and some runs have been criticised for rough behaviour. It isn't a universal rule.",
+    "fix": "\"Many groups teach the rule: scare, don't hurt.\""
+  },
+  {
+    "claim": "\"Winter has always needed both a comfort and a fear\"",
+    "verdict": "needs_hedge",
+    "note": "This is a rhetorical generalisation, not a documented fact.",
+    "fix": "\"Many winter customs pair a comfort with a fear.\""
+  },
+  {
+    "claim": "The opening says Krampus survives \"in a holy season\", and the closing says the difference was \"people who refused to let it go\"",
+    "verdict": "solid",
+    "note": "These are interpretive framing, and they are fair. Advent is the holy season and the revival was grassroots.",
+    "fix": ""
+  },
+  {
+    "claim": "On-screen years and map data",
+    "verdict": "solid",
+    "note": "No map coordinates appear. Years and eras match the narration: 1890s postcards, 1934 ban, 1938 Anschluss, about 330 AD for Nicholas, and about 1950–55 for the revival. Minor mismatches: the 'WHY FEAR HIM?' scene is dated 1934 while the narration is about the Nazi era after 1938; the 'tears of pride' picture detail isn't in the narration; the Nicholas-in-Myra picture uses plain robes while the later scenes use red, which is fine as a convention.",
+    "fix": "Tag the 'WHY FEAR HIM?' scene as 'Austria, 1934–38' or add a 1938 era."
+  },
+  {
+    "claim": "On-screen: 'Medieval alpine village, ~1200 AD' with villagers cowering from a masked neighbour in goat hide",
+    "verdict": "needs_hedge",
+    "note": "There is no evidence that this scene happened. Costumed Krampus figures with Nicholas are documented only from about the 1500s–1600s. It is an imagined illustration of the 'fear with a face' idea.",
+    "fix": "Narrate it as 'people may have' (as the script already does) and avoid dating it at 1200."
+  }
+]
