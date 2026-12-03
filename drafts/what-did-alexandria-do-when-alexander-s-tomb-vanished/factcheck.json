@@ -1,0 +1,248 @@
+[
+  {
+    "claim": "Alexander's body lay on display for centuries and Roman emperors travelled to see it.",
+    "verdict": "solid",
+    "note": "Attested visits include Augustus (30 BC), Septimius Severus (about AD 199-200) and Caracalla (about AD 215). Julius Caesar and others are claimed but less secure. About 480 years from the move to Alexandria to the sealing.",
+    "fix": "No change. If you want precision, say 'several Roman emperors'."
+  },
+  {
+    "claim": "Nobody wrote down the day it vanished; nobody can say where he is.",
+    "verdict": "solid",
+    "note": "No source records a removal or destruction. The tomb's location is unknown.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Alexander died in Babylon in June 323 BC after a sudden fever, aged 32.",
+    "verdict": "needs_hedge",
+    "note": "Date (10/11 June 323 BC) and place are solid. He was a month short of 33, so 32 is right. The fever lasted about 10-12 days, and the cause is debated (malaria, typhoid, poisoning, alcohol and others).",
+    "fix": "'After about twelve days of fever, the cause still debated, Alexander dies in Babylon in June 323 BC, aged 32.'"
+  },
+  {
+    "claim": "He hadn't named an heir, so his generals circled his empire like wolves.",
+    "verdict": "needs_hedge",
+    "note": "Ancient accounts say he answered 'to the strongest' and handed his ring to Perdiccas. Roxane was pregnant. The generals settled on Philip Arrhidaeus and the later Alexander IV as joint kings.",
+    "fix": "'He left no clear successor, only a reported 'to the strongest', so his generals began fighting over the empire.'"
+  },
+  {
+    "claim": "Many historians think the body became the prize, because burying Alexander could confer legitimacy.",
+    "verdict": "solid",
+    "note": "Properly hedged. It is a common scholarly reading of Ptolemy's seizure.",
+    "fix": "No change."
+  },
+  {
+    "claim": "The funeral carriage took about two years to build.",
+    "verdict": "solid",
+    "note": "Diodorus (18.26-28) says Arrhidaeus spent two years preparing it.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Diodorus, writing about three centuries later, describes a golden chamber on wheels, gold-roofed and ringed with columns.",
+    "verdict": "solid",
+    "note": "Diodorus wrote around 60-30 BC, so 'nearly three centuries'. He describes a gilded vaulted roof and an Ionic colonnade. The gold anthropoid coffin inside is also in Diodorus.",
+    "fix": "Optionally 'nearly three centuries later'. He is probably drawing on the eyewitness Hieronymus of Cardia, so you could add that."
+  },
+  {
+    "claim": "Sixty-four mules pulled it, each with a golden crown and bells.",
+    "verdict": "solid",
+    "note": "Diodorus gives 64 mules in teams of four, each with a gold crown and a gold bell at each jaw. Matches the '64 MULES' caption.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Villagers poured out to watch and the bells rang all down the road.",
+    "verdict": "needs_hedge",
+    "note": "Diodorus says crowds gathered from the towns it passed, and mentions the spectacle. The bells ringing along the whole road is an embellishment.",
+    "fix": "'Crowds came out to watch it pass, bells jingling.'"
+  },
+  {
+    "claim": "Destination: Macedonia says some sources, Siwa say others.",
+    "verdict": "solid",
+    "note": "Fair. The ancient sources split between Aegae in Macedonia and the oracle of Ammon at Siwa, which Diodorus presents as his own wish.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Ptolemy rode out to meet the carriage in Syria, seized the body and sent it south to Egypt.",
+    "verdict": "solid",
+    "note": "Diodorus 18.28 places the meeting in Syria, around 321 BC. Pausanias adds that he took it to Memphis.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Perdiccas marched on Egypt but couldn't cross the Nile and was murdered by his own officers.",
+    "verdict": "solid",
+    "note": "About 320 BC. His army failed at the crossing near Memphis and his officers, including Seleucus and Peithon, killed him. The on-screen 'Egypt, 321 BC' is a year early for this scene.",
+    "fix": "Change the era to 'Egypt, 320 BC'."
+  },
+  {
+    "claim": "First the body rested in Memphis, then probably under Ptolemy's son it moved to Alexandria.",
+    "verdict": "solid",
+    "note": "Pausanias says Ptolemy I took it to Memphis and Ptolemy II moved it. The hedge is appropriate. Nothing says the golden carriage went too, so the 'carriage rolls through the harbour gate' picture is invented.",
+    "fix": "Change the picture to a funeral convoy or a coffin carried into the city."
+  },
+  {
+    "claim": "The keeper wipes a golden coffin about 100 BC, with pilgrims arriving and a day of incense and polishing.",
+    "verdict": "needs_hedge",
+    "note": "The golden coffin and visitors fit the period. The single 'keeper' is a dramatisation. Ptolemaic Egypt had a priest of Alexander, and later Roman officials oversaw the tomb. Nothing records a lone keeper or his daily routine. The same keeper also appears at about AD 273, 300, 420 and 440, which would make him 300+ years old.",
+    "fix": "Say once that 'you' are an imagined composite, 'a line of keepers over the centuries'. Show different keepers across the eras."
+  },
+  {
+    "claim": "Strabo writes that one king melted down the golden coffin to pay his troops.",
+    "verdict": "needs_hedge",
+    "note": "Strabo (17.1.8) says Ptolemy 'Kokkes and Pareisaktos' took the gold sarcophagus, replaced it with a glass one and was soon driven out. The king's identity is debated (Ptolemy IX or X, about 107-88 BC). Strabo's wording is about needing money or coinage. 'Pay his troops' is not in Strabo.",
+    "fix": "'Strabo says one late Ptolemy seized the golden coffin, apparently to raise money, and replaced it with one of glass.'"
+  },
+  {
+    "claim": "The replacement coffin was see-through, maybe glass, maybe alabaster.",
+    "verdict": "solid",
+    "note": "Strabo says glass (hyalinē). The 'maybe alabaster' hedge is reasonable.",
+    "fix": "No change."
+  },
+  {
+    "claim": "The Alexandrians were furious and reportedly drove that king out.",
+    "verdict": "needs_hedge",
+    "note": "Strabo says the king was soon expelled and gained nothing from it. Other sources, such as Justin, give other reasons for his expulsion. A causal link to the coffin is the script's inference.",
+    "fix": "'He was soon driven out of Egypt, though not necessarily because of the coffin.'"
+  },
+  {
+    "claim": "In 30 BC Octavian conquered Egypt and asked to see the body.",
+    "verdict": "solid",
+    "note": "Suetonius (Aug. 18) and Cassius Dio (51.16). On screen, 'Roman warships with red sails glide into the harbour' is doubtful: Octavian came overland from Pelusium, and nothing supports the red sails. The 'AUGUSTUS' caption is an anachronism, since the title came in 27 BC (the narration is correct to say 'future Augustus').",
+    "fix": "Change the picture to Roman troops entering the city gate. Change the caption to 'OCTAVIAN'."
+  },
+  {
+    "claim": "He placed a golden crown on the body and scattered flowers.",
+    "verdict": "solid",
+    "note": "Suetonius, Augustus 18.",
+    "fix": "No change."
+  },
+  {
+    "claim": "He touched the face so hard that a piece of the nose broke off.",
+    "verdict": "needs_hedge",
+    "note": "Suetonius says only that he touched it and, it is said, part of the nose broke off. 'So hard' is not in the source. Dio says he kissed the body.",
+    "fix": "'One ancient story says that when he touched the face, a piece of the nose broke off.'"
+  },
+  {
+    "claim": "He refused to see the Ptolemy tombs, saying he wished to see a king, not corpses.",
+    "verdict": "solid",
+    "note": "Suetonius, Augustus 18, and Dio.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Caligula reportedly lifted Alexander's breastplate out of the tomb to wear.",
+    "verdict": "needs_hedge",
+    "note": "Suetonius (Caligula 52) says he took Alexander's breastplate from the tomb and wore it. Caligula never visited Egypt, so 'lifts out of the tomb' in person is wrong, and the picture of him in the tomb with the keeper is impossible.",
+    "fix": "'Caligula reportedly had Alexander's breastplate taken from the tomb so he could wear it.' Change the picture to a courier delivering the breastplate to Rome, or an emperor wearing it."
+  },
+  {
+    "claim": "Around AD 199 Septimius Severus sealed the tomb so nobody else could see inside (Cassius Dio).",
+    "verdict": "solid",
+    "note": "Dio 76.13: on his Egyptian tour (199-200) Severus removed the secret books and shut the tomb. The picture of workers bricking it up adds a detail Dio does not give.",
+    "fix": "Optionally 'about AD 199-200'."
+  },
+  {
+    "claim": "'Your pay stops' and you guard an empty street.",
+    "verdict": "needs_hedge",
+    "note": "Invented dramatisation. No record exists of the keeper's pay or the street.",
+    "fix": "Flag as imagined: 'Picture your visitors dwindling.'"
+  },
+  {
+    "claim": "In AD 215 Caracalla got in and left his purple cloak and rings on the body.",
+    "verdict": "needs_hedge",
+    "note": "Dio and Herodian say he laid his cloak, rings, belts and jewels on the tomb or sarcophagus. The visit is dated 215 or 216.",
+    "fix": "'In AD 215 or 216 Caracalla visited and left his purple cloak and rings at the tomb.'"
+  },
+  {
+    "claim": "On that same visit he sent soldiers to massacre the city's people.",
+    "verdict": "solid",
+    "note": "Dio (78.22-23) and Herodian (4.9) describe the massacre during his stay. The dating wobble is the same 215/216.",
+    "fix": "No change beyond the date hedge above."
+  },
+  {
+    "claim": "In about AD 272 Aurelian fought for Alexandria and the palace quarter, where the tomb stood, was wrecked.",
+    "verdict": "needs_hedge",
+    "note": "Ammianus (22.16.15) says the Brucheion was destroyed in the civil wars under Aurelian. The 'historians think' hedge is fair. The tomb's exact location in the district is unknown. 'Half the streets are gone' is dramatic licence.",
+    "fix": "'The palace quarter, the Brucheion, was devastated, and that is probably where the tomb stood.'"
+  },
+  {
+    "claim": "In AD 365 a giant earthquake wave hit Alexandria and Ammianus says ships were flung onto rooftops.",
+    "verdict": "solid",
+    "note": "The tsunami of 21 July 365 followed the Crete earthquake. Ammianus (26.10.15-19) describes ships on rooftops at Alexandria and thousands dead. 'Nobody has the heart to ask about a tomb' is rhetoric.",
+    "fix": "No change."
+  },
+  {
+    "claim": "In AD 391 a Christian emperor banned the old religion and mobs smashed the Serapeum.",
+    "verdict": "needs_hedge",
+    "note": "Theodosius I banned pagan sacrifice and temple worship in 391-392. Christianity had been the state religion since 380. The Serapeum was destroyed around 391 (some scholars say 392) by a Christian mob led by Bishop Theophilus. 'Banned the old religion' oversimplifies.",
+    "fix": "'Theodosius bans pagan sacrifice and temple worship, and Christian mobs destroy the Serapeum.'"
+  },
+  {
+    "claim": "Around AD 400 John Chrysostom asked his congregation 'where is Alexander's tomb? Show me.'",
+    "verdict": "needs_hedge",
+    "note": "The line is in his homily on 2 Corinthians (Hom. 26): 'Tell me, where is Alexander's tomb? Show me, and tell me the day he died.' The homily's date and place are uncertain, roughly AD 390-400. He left Antioch in 397 and was bishop of Constantinople from 398. So the on-screen 'Antioch, about AD 400' is at best inconsistent. His point was about fame fading, not about a lost tomb.",
+    "fix": "'In the 390s or about 400, Chrysostom asks: where is Alexander's tomb? He is making a point about fame.' Change the era to 'about AD 390-400' and drop 'Antioch', or use 'Constantinople'."
+  },
+  {
+    "claim": "After that the sources go quiet, with no record of the tomb at all.",
+    "verdict": "needs_hedge",
+    "note": "Overstated. There is no reliable eyewitness account after the late 4th century. But Libanius (Chrysostom's contemporary), and medieval Arab and later travellers, mention an Alexander tomb at Alexandria, though their reports are not trusted.",
+    "fix": "'After that, there is no reliable eyewitness account of the tomb.'"
+  },
+  {
+    "claim": "Modern Alexandria sits on the ancient city, with high groundwater and crowded streets that block digging.",
+    "verdict": "solid",
+    "note": "Well documented. Excavation is limited to small plots, and groundwater floods trenches.",
+    "fix": "No change."
+  },
+  {
+    "claim": "Parts of the royal district slid into the sea, and divers found sunken palace floors, statues and sphinxes.",
+    "verdict": "solid",
+    "note": "Earthquakes, tsunamis and subsidence submerged the royal quarter. Franck Goddio and Jean-Yves Empereur found pavements, statues and sphinxes in the harbour.",
+    "fix": "No change."
+  },
+  {
+    "claim": "'Alexander's Sarcophagus' in Istanbul isn't his; most scholars think it was made for a king of Sidon who served under Alexander.",
+    "verdict": "needs_hedge",
+    "note": "Myth correctly flagged. It was found at Sidon in 1887 and is usually attributed to Abdalonymus, installed by Alexander. Some scholars argue for Mazaios, a Persian satrap. It dates to about 325-311 BC.",
+    "fix": "'Usually attributed to Abdalonymus, a king of Sidon installed by Alexander, though a few scholars argue for someone else.'"
+  },
+  {
+    "claim": "In the 1990s a Greek archaeologist said she found him at Siwa and Egyptian authorities rejected it.",
+    "verdict": "solid",
+    "note": "Liana Souvaltzi announced it in 1995 and the Egyptian authorities rejected the claim.",
+    "fix": "No change."
+  },
+  {
+    "claim": "A mosque cellar in Alexandria and a church in Venice each have believers, and most experts doubt every one.",
+    "verdict": "solid",
+    "note": "The Nabi Daniel mosque claim is local tradition. The Venice claim (St Mark's relics, argued by Andrew Chugg) is fringe.",
+    "fix": "No change."
+  },
+  {
+    "claim": "A newer claim has made headlines and is disputed.",
+    "verdict": "needs_hedge",
+    "note": "Unverifiable as written, because no claim is named. A vague gesture at an unnamed claim weakens a fact-check video.",
+    "fix": "Name the claim, with date and who made it, or cut the line."
+  },
+  {
+    "claim": "Best guess: somewhere under Alexandria near the old royal quarter.",
+    "verdict": "needs_hedge",
+    "note": "Consensus guess, but the tomb's exact location within the city is unknown. It might also have been moved.",
+    "fix": "'Most scholars think it is still somewhere beneath Alexandria, probably near the old royal quarter.'"
+  },
+  {
+    "claim": "Not one of those steps was meant to hide him; nobody buried Alexander on purpose; he was simply left behind.",
+    "verdict": "needs_hedge",
+    "note": "This is the script's thesis, not a fact, and it contradicts the narration itself, since Severus sealed the tomb so that no one could see inside. Nobody knows how the tomb or body actually ended up lost, and a deliberate removal or hiding cannot be ruled out.",
+    "fix": "'As far as we can tell, no single step was meant to hide him. Most likely he was lost through neglect, but nobody knows.' Soften Severus: 'Only one step, the sealing, was deliberate.'"
+  },
+  {
+    "claim": "Visual check: Ptolemy shown 'bearded' with a 'short beard' ('A CLEVER MOVE' and 'PTOLEMY' scenes).",
+    "verdict": "wrong_or_myth",
+    "note": "Alexander's Macedonians were usually clean-shaven, and Ptolemy I's coin portraits are beardless. Ptolemy being 'in his forties' in 321 BC is right (born about 367 BC).",
+    "fix": "Change to 'clean-shaven' in both picture prompts, including the 'bearded Macedonian general'."
+  },
+  {
+    "claim": "Visual check: caption years and numbers ('323 BC', '2 YEARS', '64 MULES', '30 BC', 'AD 199', 'AD 215', 'AD 272', 'AD 365', 'AD 391') and coordinates.",
+    "verdict": "solid",
+    "note": "No map coordinates appear on screen. All numbers and years match the facts, with the small caveats above: 215/216, 199/200, 320 not 321 BC for Perdiccas, and the Chrysostom place and date. 'ALEXANDRIA, AD 100' is a generic era, which is fine.",
+    "fix": "Apply the era and caption fixes listed above."
+  }
+]
