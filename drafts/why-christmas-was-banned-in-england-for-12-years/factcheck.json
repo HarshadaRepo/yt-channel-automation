@@ -1,0 +1,218 @@
+[
+  {
+    "claim": "Parliament banned Christmas (the 'England's own Parliament' framing, 1647).",
+    "verdict": "solid",
+    "note": "The ordinance of 8 June 1647 abolished the feasts of Christmas, Easter and Whitsun. It followed earlier curbs: the 1644 fast and the 1645 Directory for Public Worship.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "Christmas was a twelve-day feast; neighbours swapped gifts; halls were hung with holly and ivy.",
+    "verdict": "solid",
+    "note": "The Twelve Days and evergreen decoration are well attested for pre-war England. Gift-giving was more common at New Year than on Christmas Day.",
+    "fix": "Optional: 'neighbours swapped gifts, often at New Year'."
+  },
+  {
+    "claim": "Puritans gained power in Parliament after fighting a civil war against the king.",
+    "verdict": "needs_hedge",
+    "note": "The First Civil War ran 1642–46. Parliament's side was not all Puritan; Presbyterians dominated in 1647 and Independents were rising.",
+    "fix": "'A new, strictly Protestant faction, the Puritans, was gaining power in Parliament.'"
+  },
+  {
+    "claim": "Puritans said Christmas isn't in the Bible and nobody knows Jesus's real birthday.",
+    "verdict": "solid",
+    "note": "Both were standard Puritan arguments, and the birth date is unknown. Their other complaint was that the day brought drunkenness and excess.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "1644: Parliament turned Christmas Day into a fast.",
+    "verdict": "needs_hedge",
+    "note": "Dec 25, 1644 fell on the monthly fast day. Parliament ordered that it be kept as a fast, more solemnly than Christmas would have been. It was not a standalone Christmas fast law.",
+    "fix": "'In 1644, Christmas Day landed on Parliament's monthly fast day, and Parliament ordered it kept as a fast.'"
+  },
+  {
+    "claim": "1647: Parliament cancels Christmas completely, along with Easter and Whitsun.",
+    "verdict": "solid",
+    "note": "Correct. The ordinance was passed in June 1647, so the Christmas Day 1647 opening scene is a flashback to it, not a response to it.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "The consolation prize was one holiday a month, only for schoolboys and apprentices.",
+    "verdict": "needs_hedge",
+    "note": "The second Tuesday of each month was set aside for scholars, apprentices 'and other servants', so it covered more than schoolboys and apprentices.",
+    "fix": "'One holiday a month, the second Tuesday, for schoolboys, apprentices and servants.'"
+  },
+  {
+    "claim": "A town crier reads the order aloud and nobody cheers.",
+    "verdict": "needs_hedge",
+    "note": "Ordinances were proclaimed publicly, but no source records this scene. It is dramatisation.",
+    "fix": "Keep it as an illustration, or say 'The order was proclaimed in the streets.'"
+  },
+  {
+    "claim": "Soldiers entered homes and shops, tore down holly, and sniffed out Christmas pies as 'evidence' of superstition.",
+    "verdict": "needs_hedge",
+    "note": "Constables and soldiers did enforce the ban. Royalist newspapers report holly torn down and Christmas food seized. There is no evidence of systematic searches for pies. 'Cromwell banned mince pies' is a popular myth, and the 'idolatry in crust' quote is a later invention. Puritans objected to the feast, not to pies as such.",
+    "fix": "'Constables and soldiers pulled down decorations and, by some reports, seized Christmas dinners.' Drop 'Puritans sneered at rich Christmas pies as superstition', or label the scene fictional."
+  },
+  {
+    "claim": "Pie ingredients: cinnamon, suet and cloves.",
+    "verdict": "solid",
+    "note": "Period mince pies held minced meat, suet, dried fruit and warm spices.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "Shops were ordered to stay open on Christmas Day; you lift your shutters and nobody comes.",
+    "verdict": "needs_hedge",
+    "note": "The ordinance ordered markets and shops to stay open. Many shopkeepers simply kept their shutters closed, so 'nobody comes' is not the usual picture.",
+    "fix": "'Shops were ordered to open. Many stayed shut.'"
+  },
+  {
+    "claim": "Canterbury is sixty miles from London.",
+    "verdict": "needs_hedge",
+    "note": "It is about 55 miles by road and about 50 in a straight line.",
+    "fix": "'About fifty-five miles away in Canterbury'."
+  },
+  {
+    "claim": "The Canterbury mayor tried to enforce the ban, the crowd hung holly on every door, he was knocked down, and rioters held the town for days.",
+    "verdict": "needs_hedge",
+    "note": "The Canterbury Christmas riot of Dec 1647 is real. The mayor was attacked and the city was out of authority for several days. Sources differ on the details, and 'every door' and the exact sequence are embellished.",
+    "fix": "'In Canterbury, the mayor tried to make shops open. Crowds hung holly, attacked him, and rioters controlled the city for days.'"
+  },
+  {
+    "claim": "Historians think the Christmas riots helped light the fuse of the 1648 civil war.",
+    "verdict": "needs_hedge",
+    "note": "The Kent unrest of 1647–48 fed into the Second Civil War. That war's main causes were the army, the king's Engagement with the Scots, and religion, so Christmas was a contributing grievance at most.",
+    "fix": "'The anger spilled into Kent's royalist revolt of 1648, one strand of the Second Civil War.'"
+  },
+  {
+    "claim": "Soldiers patrol and constables knock on doors asking what's cooking.",
+    "verdict": "needs_hedge",
+    "note": "Enforcement was patchy and varied by place and year. There are scattered reports, no citywide food inspection.",
+    "fix": "'In some places, soldiers and constables checked up on households.'"
+  },
+  {
+    "claim": "1657: John Evelyn at a Christmas service when soldiers burst in; muskets pointed at kneeling worshippers; questioned for hours, then let go.",
+    "verdict": "needs_hedge",
+    "note": "Evelyn's diary for 25 Dec 1657 describes the Exeter Chapel service (Strand, London) during Communion. Soldiers surrounded the chapel and held muskets at the worshippers. They were examined and Evelyn was later released. He was a worshipper who was held; the diary says soldiers 'surrounded' the chapel, not 'burst in'. This raid happened under Cromwell's Protectorate, not Parliament.",
+    "fix": "'In 1657, John Evelyn was at a Communion service when soldiers surrounded the chapel, pointed muskets at the worshippers, and questioned them before letting most go.'"
+  },
+  {
+    "claim": "Preachers who held Christmas services risked fines and worse; people paid anyway.",
+    "verdict": "needs_hedge",
+    "note": "Using the Prayer Book was fined and punished, and clergy were ejected or arrested. The wording is vague.",
+    "fix": "'Clergy who held Christmas services risked fines, loss of their posts and prison. Many kept holding them.'"
+  },
+  {
+    "claim": "The ban never really worked; people kept Christmas year after year.",
+    "verdict": "needs_hedge",
+    "note": "Defiance was widespread, but enforcement varied. Some towns and Puritan households complied, and the ban did change public worship.",
+    "fix": "'The ban was widely ignored.'"
+  },
+  {
+    "claim": "A 1652 pamphlet imagined Old Father Christmas pleading for his life.",
+    "verdict": "needs_hedge",
+    "note": "'The Vindication of Christmas' (1652) has Father Christmas defending the old customs. The pamphlets that put Christmas on trial and in prison are 1646 ('The Arraignment, Conviction and Imprisoning of Christmas' and 'The Complaint of Christmas'). 'For his life' fits those better.",
+    "fix": "'A 1652 pamphlet, The Vindication of Christmas, has Old Father Christmas defending his old customs.'"
+  },
+  {
+    "claim": "Cromwell gets the blame, but Parliament wrote these laws before he ruled alone.",
+    "verdict": "needs_hedge",
+    "note": "The 1644 and 1647 measures came from the Long Parliament. Cromwell became Lord Protector in Dec 1653, and his regime kept the ban and enforced it harder, for example through the Major-Generals in 1655–57. He never repealed it. Blaming him alone is a simplification, not entirely a myth.",
+    "fix": "'Cromwell gets the blame, but Parliament passed these laws before he ruled. His regime then kept and enforced them.'"
+  },
+  {
+    "claim": "1658: Cromwell dies; his son couldn't keep the army and Parliament together.",
+    "verdict": "solid",
+    "note": "Cromwell died 3 Sept 1658. Richard Cromwell resigned in May 1659 under army pressure.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "May 1660: a ship carries Charles II home from exile; crowds line the roads throwing flowers.",
+    "verdict": "solid",
+    "note": "Charles landed at Dover on 25 May 1660 and entered London on 29 May. Evelyn's diary records streets strewn with flowers.",
+    "fix": "Optional: add 'landing at Dover'."
+  },
+  {
+    "claim": "The Puritan laws simply faded away; by December it's as if the ban never happened.",
+    "verdict": "needs_hedge",
+    "note": "Christmas was celebrated again in 1660. Legally, the Interregnum ordinances were declared void because they lacked royal assent, and the Prayer Book and church calendar were formally restored in 1662. 'Simply faded' and 'never happened' overstate it.",
+    "fix": "'The Puritan ordinances lapsed, and by December 1660 Christmas was openly celebrated again.'"
+  },
+  {
+    "claim": "Church bells ring again 'after years of silence'.",
+    "verdict": "needs_hedge",
+    "note": "Bells were not silenced for years. Christmas ringing and services were suppressed or discouraged, and the Prayer Book services were banned.",
+    "fix": "'The Christmas services and bell-ringing returned.'"
+  },
+  {
+    "claim": "At court, the king feasts for twelve days, exactly as England used to.",
+    "verdict": "needs_hedge",
+    "note": "Charles II's court kept Christmas, and the Twelve Days were a court tradition. The specific 1660 twelve-day feast is not well documented.",
+    "fix": "'At court, Christmas was celebrated again with traditional festivities.'"
+  },
+  {
+    "claim": "Christmas stayed quieter and smaller for a long time after the Restoration.",
+    "verdict": "needs_hedge",
+    "note": "Historians such as Ronald Hutton find Christmas remained widely kept in the 1700s. The 'dead Christmas revived by Dickens' story is partly a Victorian narrative. Some customs faded, especially in towns.",
+    "fix": "'Christmas carried on through the 1700s, though some old customs faded, especially in growing towns.'"
+  },
+  {
+    "claim": "Nearly two hundred years later, factories choke London's skies and many workers get no Christmas off.",
+    "verdict": "needs_hedge",
+    "note": "1660 to 1843 is about 183 years, so 'nearly two hundred' is fine. Victorian London was more workshops, docks and coal smoke than big mills. Christmas Day was not a statutory holiday until the 1871 Bank Holidays Act, so many workers had it unevenly.",
+    "fix": "'Coal smoke hangs over London, and many workers get little or no Christmas off.'"
+  },
+  {
+    "claim": "Dickens, a 'young writer', walks London at night, furious at how poor children live.",
+    "verdict": "needs_hedge",
+    "note": "Dickens was 31 and already famous. He was a famous night walker. The 1842 Children's Employment Commission report moved him, and he first thought of a pamphlet before writing the Carol.",
+    "fix": "'Charles Dickens, 31 and already famous, walks London at night, angry about child poverty.'"
+  },
+  {
+    "claim": "In 1843 Dickens writes A Christmas Carol in about six weeks.",
+    "verdict": "solid",
+    "note": "Standard account: written Oct–Nov 1843 and published 19 Dec 1843.",
+    "fix": "Optional: 'in roughly six weeks'."
+  },
+  {
+    "claim": "The first printing sells out within days.",
+    "verdict": "solid",
+    "note": "6,000 copies went on sale on 19 Dec 1843 and sold out by Christmas Eve. Dickens made less profit than hoped because of the costly binding.",
+    "fix": "Optional: 'sells out in about five days'."
+  },
+  {
+    "claim": "Dickens didn't invent Christmas but reminded people why they loved it; 'suddenly' Christmas means kindness.",
+    "verdict": "needs_hedge",
+    "note": "The 'Dickens invented Christmas' myth is correctly avoided. 'Suddenly' oversells it, since the Victorian revival also included Prince Albert's tree, Christmas cards (1843) and crackers.",
+    "fix": "'Dickens didn't invent Christmas, but his story helped fuel its Victorian revival.'"
+  },
+  {
+    "claim": "On-screen caption/era data: LONDON 1647, 1644 fast, 1647 cancelled, 1657 raid, 1652 plea, 1658 Cromwell dies, 1659, 1660 king returns, 1840s/1843. No coordinates or numbers appear on screen.",
+    "verdict": "solid",
+    "note": "All years match the narration and the facts. 'A PLEA, 1652' fits the Vindication of Christmas, not the 'pleading for his life' wording. The 'THE RISK' picture is tagged London 1650s but shows a barn, and 'TOWN SEIZED' is tagged 'Kent 1647' for a Canterbury scene.",
+    "fix": "Retag 'TOWN SEIZED' as Canterbury, England, 1647. Retitle or reshoot 'THE RISK' as a hidden room or house, not a barn."
+  },
+  {
+    "claim": "On-screen picture 1647 CANCELLED: Parliament members around a long oak table, one banging a gavel.",
+    "verdict": "wrong_or_myth",
+    "note": "The gavel is anachronistic. In the 1640s the Commons sat in St Stephen's Chapel on facing benches and the Speaker presided from a chair, with no gavel. There was no long table meeting.",
+    "fix": "Picture: 'MPs in black coats on facing wooden benches in St Stephen's Chapel, the Speaker in his chair, a clerk reading an ordinance.'"
+  },
+  {
+    "claim": "On-screen THE PURITANS picture: stern men in plain black coats, white collars, tall black hats.",
+    "verdict": "needs_hedge",
+    "note": "Puritans were not always in black. 'All-black Puritans' is partly myth; many wore browns, greys and other colours, and black was also worn by the wealthy. Steeple hats were fashionable in the period. Avoid buckles, which belong to the later 'Pilgrim' stereotype.",
+    "fix": "Picture: 'three sober men in dark and muted wool coats, white collars, steeple hats, no buckles.'"
+  },
+  {
+    "claim": "On-screen BLAME CROMWELL picture: dark armour and white collar, heavy face and wart.",
+    "verdict": "solid",
+    "note": "Matches Cromwell's portraits and his 'warts and all' reputation.",
+    "fix": "No change needed."
+  },
+  {
+    "claim": "On-screen A PLEA 1652 picture: Father Christmas in a green fur-trimmed coat and holly crown pleading with a Puritan before a crowd.",
+    "verdict": "needs_hedge",
+    "note": "A 1650s Father Christmas was an old man in a long gown and hat, with evergreen. The green fur coat and crown are later iconography, and the street confrontation is invented.",
+    "fix": "Picture: 'an old bearded man in a long robe and hat with a sprig of holly, arguing with a Puritan in a street.'"
+  }
+]
