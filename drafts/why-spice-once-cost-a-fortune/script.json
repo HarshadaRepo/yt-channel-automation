@@ -1,0 +1,731 @@
+{
+  "title": "Why Spice Once Cost a Fortune",
+  "hook": "In 408 AD, a warlord surrounded Rome and demanded three thousand pounds of pepper as ransom.",
+  "style": "empire",
+  "era": "Medieval Venice, about 1400 AD",
+  "thumbnail_text": "ONE TINY SEED",
+  "thumbnail_picture": "Huge close-up on the right of a single glowing brown nutmeg split open in a gloved hand, surrounded by piles of gold coins, while a 1600s Dutch sailor in a wide hat on the right stares at it with wide-eyed shock, dark stormy harbour behind, left third empty dark.",
+  "scenes": [
+    {
+      "type": "illustration",
+      "era": "Rome under siege, 408 AD",
+      "narration": "In the year 408, a warlord surrounded Rome, and the ransom he demanded included three thousand pounds of pepper.",
+      "delivery": "hushed, tense, a sudden shock on the word pepper",
+      "caption": "ROME, 408 AD",
+      "icon": "🏛️",
+      "camera": "push",
+      "picture": "A fierce Gothic warlord with a braided beard, iron helmet and fur cloak on a rearing horse, in front of the tall stone walls of ancient Rome at dawn, Roman soldiers tense on the ramparts above."
+    },
+    {
+      "type": "illustration",
+      "era": "Rome under siege, 408 AD",
+      "narration": "Five thousand pounds of gold. Thirty thousand of silver. Silk, scarlet leather, and, yes, that pepper.",
+      "delivery": "slow, incredulous, building",
+      "caption": "THE RANSOM",
+      "icon": "💰",
+      "camera": "dolly",
+      "picture": "Close-up of open wooden chests heaped with gold bars and silver coins, beside folded blue silk, red leather hides and a small leather sack of black peppercorns spilling onto a stone floor, torchlight."
+    },
+    {
+      "type": "illustration",
+      "era": "Rome under siege, 408 AD",
+      "narration": "Why would a man with an army at the gates ask for a kitchen spice? The answer starts with one sack.",
+      "delivery": "curious, leaning in, intriguing",
+      "caption": "WHY PEPPER?",
+      "icon": "❓",
+      "camera": "push",
+      "picture": "A bewildered middle-aged Roman senator in a white toga, grey hair, holding one black peppercorn between finger and thumb and staring at it, inside a marble hall with tall columns."
+    },
+    {
+      "type": "illustration",
+      "era": "Arabian desert, about 1300 AD",
+      "narration": "To find out, jump nine hundred years ahead, to around 1300 AD, and follow one sack of pepper across monsoon seas and deserts, all the way to Europe.",
+      "delivery": "mysterious, quickening pace",
+      "caption": "ABOUT 1300 AD",
+      "icon": "🔍",
+      "camera": "flyover",
+      "picture": "A lone hooded merchant in a dark cloak leading one camel along a moonlit desert ridge, a small sack tied to the saddle, long shadows on pale sand, mysterious mood."
+    },
+    {
+      "type": "illustration",
+      "era": "Malabar coast of India, about 1300 AD",
+      "narration": "Our sack starts where pepper starts. Not in Europe, not in Arabia, but on a wet green coast in southwest India.",
+      "delivery": "warm, storytelling, unhurried",
+      "caption": "MALABAR COAST",
+      "icon": "🌴",
+      "camera": "flyover",
+      "picture": "Wide view of lush green hills on the southwest coast of India under heavy grey monsoon clouds, coconut palms along the shore, pepper vines climbing tall trees, a river winding to the sea."
+    },
+    {
+      "type": "illustration",
+      "era": "Malabar coast of India, about 1300 AD",
+      "narration": "So pickers climb the trees to pull clusters of green berries from the vines winding up the trunks.",
+      "delivery": "gentle, vivid",
+      "caption": "HAND PICKED",
+      "icon": "🫒",
+      "camera": "push",
+      "picture": "A thin Indian farmer in a plain white loincloth stands on a bamboo ladder against a tall tree, picking clusters of green pepper berries from a vine around the trunk, sunlight through leaves."
+    },
+    {
+      "type": "illustration",
+      "era": "Malabar coast of India, about 1300 AD",
+      "narration": "The sun dries the berries, and they blacken. That's it. That's a peppercorn.",
+      "delivery": "light, wry",
+      "caption": "PEPPER, DRIED",
+      "icon": "⚫",
+      "camera": "dolly",
+      "picture": "Close-up of wrinkled black peppercorns drying on a woven straw mat in bright sun, a brown hand with a wooden rake spreading them out."
+    },
+    {
+      "type": "illustration",
+      "era": "Calicut harbour, India, about 1300 AD",
+      "narration": "Then the sack is sold to an Arab merchant, who ties it shut and heads for the harbor.",
+      "delivery": "brisk, moving the story on",
+      "caption": "THE SACK",
+      "icon": "👝",
+      "camera": "push",
+      "picture": "A middle-aged Arab merchant with a white turban, short black beard and long tan robe tying a rope around a burlap sack on a busy wooden dock, wooden dhows with triangular sails behind."
+    },
+    {
+      "type": "illustration",
+      "era": "Arabian Sea, about 1300 AD",
+      "narration": "But the sea is a problem, and sailors had cracked it: the monsoon wind reverses every year. Ride it out, then ride it home.",
+      "delivery": "excited, impressed",
+      "caption": "MONSOON WINDS",
+      "icon": "🌬️",
+      "camera": "flyover",
+      "picture": "A wooden dhow with a big triangular sail leaning in a strong wind across a deep blue sea, dark rain clouds on the horizon, two sailors hauling a rope on deck."
+    },
+    {
+      "type": "illustration",
+      "era": "Roman Egypt, about 50 AD",
+      "narration": "Romans learned the trick too. A Roman writer named Pliny griped that India was draining Rome of millions in coins every year.",
+      "delivery": "wry and amused",
+      "caption": "ROME'S SPICE BILL",
+      "icon": "🪙",
+      "camera": "dolly",
+      "picture": "A Roman merchant ship with a square sail unloading sacks at a sunny Red Sea harbor, dockworkers carrying crates, a stern Roman man in a toga pouring gold coins from a pouch into his hand."
+    },
+    {
+      "type": "illustration",
+      "era": "Rome under siege, 408 AD",
+      "narration": "So Rome was already hooked. Pepper wasn't priced like gold, but a ransom list like that probably read like a roll call of luxuries. Back to our sack, in the 1300s.",
+      "delivery": "thoughtful, then shifting forward",
+      "caption": "NOT ENOUGH",
+      "icon": "🤔",
+      "camera": "push",
+      "picture": "Close-up of a Roman noble's hand dropping a black peppercorn onto a silver dish of roast meat on a banquet table, oil lamp light, rich silver cups around, marble hall in the background."
+    },
+    {
+      "type": "illustration",
+      "era": "Red Sea port, about 1350 AD",
+      "narration": "Our sack leaves the ship at a Red Sea port, where the camels are already waiting.",
+      "delivery": "brisk, atmospheric",
+      "caption": "RED SEA PORT",
+      "icon": "🐪",
+      "camera": "flyover",
+      "picture": "A Red Sea beach port at sunrise, burlap sacks being unloaded from a dhow onto kneeling camels, two Arab traders in turbans gesturing as they argue over the load."
+    },
+    {
+      "type": "illustration",
+      "era": "Egyptian desert, about 1350 AD",
+      "narration": "Weeks of sand and thirst follow, as the caravan creeps across the desert toward the Nile.",
+      "delivery": "slow, heavy, weary",
+      "caption": "ACROSS THE SAND",
+      "icon": "🏜️",
+      "camera": "flyover",
+      "picture": "Wide view of a long camel caravan crossing huge orange sand dunes under a blazing white sun, tiny figures wrapped in cloth against the heat, heat haze on the horizon."
+    },
+    {
+      "type": "illustration",
+      "era": "Egyptian desert, about 1350 AD",
+      "narration": "But every stop costs it. At every stage, merchants, rulers and tax collectors took a cut.",
+      "delivery": "dry, a little indignant",
+      "caption": "MIDDLEMEN",
+      "icon": "🤝",
+      "camera": "push",
+      "picture": "A tax collector in a turban and striped robe holding out an open palm to a weary Arab merchant with a short black beard beside a loaded camel at a stone desert gate, one sack on the ground between them."
+    },
+    {
+      "type": "illustration",
+      "era": "Alexandria, Egypt, about 1350 AD",
+      "narration": "At last, the sack reaches Alexandria, where Venetian ships wait, holds full of timber, metal, cloth and silver to trade for spice.",
+      "delivery": "relieved, then bustling",
+      "caption": "ALEXANDRIA",
+      "icon": "⚓",
+      "camera": "dolly",
+      "picture": "Busy harbor of medieval Alexandria, a ruined broken lighthouse tower on the point, Venetian galleys with plain sails docked, crates of timber and rolled cloth on the stone quay, merchants in long robes."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Venice, about 1350 AD",
+      "narration": "Then comes Venice, a city of canals that grew rich as Europe's middleman, and spice was among its most profitable goods.",
+      "delivery": "rich, admiring",
+      "caption": "VENICE",
+      "icon": "🛶",
+      "camera": "flyover",
+      "picture": "Medieval Venice at golden hour, seen from a canal, brick warehouses with arched doors, wooden galleys moored, gondolas gliding, porters carrying sacks along the waterside."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Venice, about 1350 AD",
+      "narration": "So by the time our sack arrives, historians estimate its price rose several-fold, and most of that went to middlemen.",
+      "delivery": "pointed, mock-shocked",
+      "caption": "PRICE JUMP",
+      "icon": "📈",
+      "camera": "push",
+      "picture": "A Venetian merchant with a round face, short brown beard, red robe and red cap smiling smugly as he stacks gold coins on a wooden table beside a burlap sack, candlelit warehouse interior."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Europe, about 1350 AD",
+      "narration": "It got so valuable that in parts of medieval Europe, pepper served almost like currency. It shows up in rents, dowries and taxes.",
+      "delivery": "amazed, matter-of-fact",
+      "caption": "PEPPER AS MONEY",
+      "icon": "💍",
+      "camera": "dolly",
+      "picture": "Close-up of a medieval landlord's hand taking a small cloth pouch of peppercorns from a poor tenant's hand, at a wooden cottage doorway, earthy tones."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval England, about 1350 AD",
+      "narration": "But why did people want it so badly? The myth everyone repeats is that spice hid the taste of rotten meat.",
+      "delivery": "playful, setting up a twist",
+      "caption": "MYTH ONE",
+      "icon": "🥩",
+      "camera": "push",
+      "picture": "A medieval cook in a stained apron holding his nose over a pot of grey meat, flies buzzing around, one hand sprinkling dark powder into it, stone kitchen with a hearth."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval England, about 1350 AD",
+      "narration": "But that falls apart. Anyone rich enough to buy pepper was rich enough to buy fresh meat.",
+      "delivery": "triumphant, crisp",
+      "caption": "MYTH BUSTED",
+      "icon": "❌",
+      "camera": "dolly",
+      "picture": "A rich medieval lord's feast table with a fresh whole roasted boar, apples and grapes, two nobles in fine velvet smiling, a servant carrying a silver dish, hall with torches."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Italy, about 1400 AD",
+      "narration": "So maybe it was medicine. Doctors believed spices balanced the body and even warded off plague.",
+      "delivery": "curious, tentative",
+      "caption": "THEORY TWO",
+      "icon": "⚕️",
+      "camera": "push",
+      "picture": "A medieval apothecary in a soft cap grinding spices in a stone mortar, shelves of clay jars and dried herbs behind, a pale patient waiting on a bench."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Italy, about 1400 AD",
+      "narration": "That's partly true. But medicine doesn't explain why a Gothic warlord would pick pepper over a chest of grain.",
+      "delivery": "puzzled, then pointed",
+      "caption": "STILL MISSING",
+      "icon": "🧩",
+      "camera": "dolly",
+      "picture": "A puzzled medieval physician in a long blue gown scratching his head over a table with small piles of different spices in dishes, candlelight, dark study room."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Italy, about 1400 AD",
+      "narration": "A big part of the answer is simpler, and a little sad. Spiced food signalled wealth, and a connection to faraway places.",
+      "delivery": "soft, knowing",
+      "caption": "STATUS",
+      "icon": "👑",
+      "camera": "push",
+      "picture": "A proud noble couple in velvet and jewels seated at a candlelit banquet, a servant offering a golden dish dusted with dark spice, guests with envious faces blurred behind."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Italy, about 1400 AD",
+      "narration": "If your food tasted of faraway places, everyone knew you could afford the world.",
+      "delivery": "quiet, wry",
+      "caption": "FLEXING",
+      "icon": "✨",
+      "camera": "orbit",
+      "picture": "Close-up of a silver spoon lifting steaming spiced stew from a bowl, warm candlelight, hungry guests' faces softly blurred in the background."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Europe, about 1350 AD",
+      "narration": "But a deeper mystery was hiding in the supply line. Most Europeans had only a vague idea where spice actually grew.",
+      "delivery": "hushed, ominous",
+      "caption": "THE SECRET",
+      "icon": "🕵️",
+      "camera": "push",
+      "picture": "A European scholar in a dark robe, thin face, sitting at a desk by one candle, staring at a blank blue-grey wall, shadows closing in, a sack of spice on the desk."
+    },
+    {
+      "type": "illustration",
+      "era": "Arab trade tales, ancient and medieval",
+      "narration": "So tall tales filled the gap, like cinnamon gathered from giant birds' nests. Herodotus wrote that down over two thousand years ago, saying Arab traders told it.",
+      "delivery": "amused, storybook",
+      "caption": "TALL TALES",
+      "icon": "🦅",
+      "camera": "dolly",
+      "picture": "A giant eagle with huge spread wings perched at a cliff nest filled with cinnamon sticks, tiny men with long ladders far below, fantasy storybook style, warm sky."
+    },
+    {
+      "type": "illustration",
+      "era": "Maluku Islands, Indonesia, about 1400 AD",
+      "narration": "The truth was stranger. Cloves came from a few tiny volcanic islands, thousands of miles beyond India.",
+      "delivery": "awed, building",
+      "caption": "CLOVE ISLANDS",
+      "icon": "🌋",
+      "camera": "flyover",
+      "picture": "Small green volcanic islands in a turquoise tropical sea, clove trees with pink buds on the slopes, a smoking cone in the background, wooden outrigger boats near the shore."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, Indonesia, about 1500 AD",
+      "narration": "And nutmeg grew almost nowhere else but the Banda Islands, a speck of land you could walk across in a day.",
+      "delivery": "amazed, slower",
+      "caption": "BANDA ISLANDS",
+      "icon": "🥜",
+      "camera": "push",
+      "picture": "A nutmeg tree branch with split yellow fruit showing a dark seed wrapped in red, a tropical island beach and calm sea behind, bright morning."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Venice, about 1400 AD",
+      "narration": "By the time those cloves and nutmegs reached Europe, they were worth a fortune per pound, though still far less than gold, weight for weight.",
+      "delivery": "measured, impressed",
+      "caption": "WORTH A FORTUNE",
+      "icon": "⚖️",
+      "camera": "dolly",
+      "picture": "A Venetian shop counter with a large heap of dark cloves and nutmegs beside a single small gold coin, a shopkeeper in a brown tunic watching with anxious eyes."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Europe, about 1450 AD",
+      "narration": "Then, in 1453, the Ottomans took Constantinople. The old story says that cut Europe off from spice.",
+      "delivery": "dramatic, tense",
+      "caption": "1453",
+      "icon": "🏰",
+      "camera": "push",
+      "picture": "Ottoman soldiers and big bronze cannons attacking the huge stone walls of Constantinople at dusk, smoke and fire in a dramatic orange sky."
+    },
+    {
+      "type": "illustration",
+      "era": "Medieval Europe, about 1480 AD",
+      "narration": "But historians now doubt that. The spice kept flowing. Europe's kings just hated paying Venice for it.",
+      "delivery": "wry, conspiratorial",
+      "caption": "THE REAL ANGER",
+      "icon": "😠",
+      "camera": "dolly",
+      "picture": "A furious king in a gold crown and fur cloak slamming his fist on a wooden table beside a sack of spice, two courtiers shrinking back, stone hall with torches."
+    },
+    {
+      "type": "illustration",
+      "era": "Portugal, about 1490 AD",
+      "narration": "So tiny Portugal, on the Atlantic edge, had a wild idea: sail around Africa to reach spice directly, and maybe find African gold and Christian allies too.",
+      "delivery": "bold, adventurous",
+      "caption": "PORTUGAL'S BET",
+      "icon": "⛵",
+      "camera": "flyover",
+      "picture": "A Portuguese caravel with a red cross on its white sail leaving a stone harbor at dawn, townspeople on the quay waving, calm Atlantic sea, gulls in the sky."
+    },
+    {
+      "type": "illustration",
+      "era": "Southern Africa coast, 1497 AD",
+      "narration": "Ships vanished. Crews starved. Bartolomeu Dias reached the Cape in 1488, and in 1497 Vasco da Gama rounded it and kept going, all the way to India.",
+      "delivery": "grim, then rising triumph",
+      "caption": "DA GAMA",
+      "icon": "🧭",
+      "camera": "dolly",
+      "picture": "A Portuguese sailing ship battling huge waves under dark storm clouds off a rocky cape, sailors clinging to ropes, an explorer in a red cap gripping the rail at the bow."
+    },
+    {
+      "type": "illustration",
+      "era": "Calicut, India, 1498 AD",
+      "narration": "About ten and a half months after leaving Lisbon, he reached Calicut in May 1498, right at the source of the pepper.",
+      "delivery": "awestruck, slow",
+      "caption": "CALICUT, 1498",
+      "icon": "🏝️",
+      "camera": "push",
+      "picture": "Portuguese sailors in armor and plumed hats stepping off a rowboat onto a palm-lined Indian beach, Indian merchants in white cloth watching curiously, tall ships anchored behind."
+    },
+    {
+      "type": "illustration",
+      "era": "Calicut, India, 1498 AD",
+      "narration": "But the local ruler, the Zamorin, received him and was unimpressed. Da Gama's gifts looked cheap next to what Indian merchants dealt in.",
+      "delivery": "amused, a bit deflating",
+      "caption": "AWKWARD",
+      "icon": "😬",
+      "camera": "dolly",
+      "picture": "An Indian ruler on a cushioned throne in a pillared hall glancing unimpressed at a Portuguese captain in a red doublet holding out a plain basket of gifts, courtiers hiding smiles."
+    },
+    {
+      "type": "illustration",
+      "era": "Lisbon, Portugal, 1499 AD",
+      "narration": "Still, he sailed home with pepper and cinnamon, and the cargo sold at a large profit, though the voyage cost two of his four ships and many lives.",
+      "delivery": "bittersweet",
+      "caption": "A COSTLY WIN",
+      "icon": "🎉",
+      "camera": "push",
+      "picture": "Portuguese dockworkers hauling heavy sacks off a battered ship in Lisbon harbor, a captain in a red doublet raising his arms beside a thin, weary crew, golden afternoon light."
+    },
+    {
+      "type": "illustration",
+      "era": "Malacca, 1511 AD",
+      "narration": "After that, Portugal got ruthless. Cannon-armed ships seized ports like Malacca, the great meeting point of Asian trade.",
+      "delivery": "cold, forceful",
+      "caption": "MALACCA, 1511",
+      "icon": "💣",
+      "camera": "dolly",
+      "picture": "Portuguese warships firing cannons at a tropical harbor fort, smoke rolling over the water, stilt houses burning on the shore, dramatic sky."
+    },
+    {
+      "type": "illustration",
+      "era": "Caribbean, 1492 AD",
+      "narration": "Spain tried the opposite direction. Back in 1492, Columbus was looking for a western route to Asia, and found a fiery red pod instead.",
+      "delivery": "playful, a twist",
+      "caption": "COLUMBUS, 1492",
+      "icon": "🌶️",
+      "camera": "push",
+      "picture": "A Spanish explorer in a feathered cap and leather jerkin on a Caribbean beach holding a bright red chili pepper up in front of his face, puzzled, ships anchored behind, palms."
+    },
+    {
+      "type": "illustration",
+      "era": "Caribbean, 1492 AD",
+      "narration": "Because it burned like pepper, he called it pepper. That's why we still say chili pepper today.",
+      "delivery": "light and amused",
+      "caption": "WRONG PEPPER",
+      "icon": "😄",
+      "camera": "dolly",
+      "picture": "Close-up of red and green chili peppers piled in a woven basket on sand, a sailor's hand picking one up, tropical sunlight."
+    },
+    {
+      "type": "illustration",
+      "era": "Pacific Ocean, 1520 AD",
+      "narration": "In 1519, Magellan set out with five ships and about two hundred and fifty men, hunting the clove islands.",
+      "delivery": "hopeful, epic",
+      "caption": "MAGELLAN",
+      "icon": "🚢",
+      "camera": "flyover",
+      "picture": "Five Spanish sailing ships with full sails crossing a vast empty ocean at sunrise, one ship large in the foreground, gulls overhead."
+    },
+    {
+      "type": "illustration",
+      "era": "Pacific Ocean, 1521 AD",
+      "narration": "But it went terribly wrong: mutiny, hunger, and storms. Magellan himself died on the way, killed in a fight in the Philippines.",
+      "delivery": "grim, heavy",
+      "caption": "DISASTER",
+      "icon": "☠️",
+      "camera": "push",
+      "picture": "A gaunt, starving sailor with cracked lips slumped on the deck of a weathered sailing ship at sea, ragged sail and empty barrels behind him, grey stormy sky."
+    },
+    {
+      "type": "illustration",
+      "era": "Spain, 1522 AD",
+      "narration": "Only one ship, the Victoria, completed the circle. It limped home in 1522 with eighteen men and a hold full of cloves.",
+      "delivery": "solemn, then quietly triumphant",
+      "caption": "ONE SHIP LEFT",
+      "icon": "🥀",
+      "camera": "dolly",
+      "picture": "A battered Spanish ship with patched sails arriving at a Spanish harbor at dawn, a few gaunt sailors on deck, townspeople running along the shore to meet it."
+    },
+    {
+      "type": "illustration",
+      "era": "Spain, 1522 AD",
+      "narration": "And the sale of those cloves, historians say, covered the cost of the whole disastrous voyage, with a little left over.",
+      "delivery": "stunned, wry",
+      "caption": "WORTH IT?",
+      "icon": "🌟",
+      "camera": "push",
+      "picture": "Open sacks of dark brown cloves piled in a ship's hold, a thin sailor with tears on his cheeks scooping a handful of cloves, lantern light."
+    },
+    {
+      "type": "illustration",
+      "era": "Dutch Republic, 1602 AD",
+      "narration": "Then the Dutch arrived, with a company, a fleet, and a plan: own the spice itself.",
+      "delivery": "cold, determined",
+      "caption": "DUTCH COMPANY",
+      "icon": "🇳🇱",
+      "camera": "dolly",
+      "picture": "Four Dutch merchants in black coats and white collars around a table in a wood-paneled Amsterdam room, a model ship in the middle, grim determined faces, candlelight."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, 1621 AD",
+      "narration": "So in 1621, Dutch soldiers invaded the Banda Islands. Thousands of islanders were killed, enslaved, or driven away.",
+      "delivery": "solemn, somber",
+      "caption": "BANDA, 1621",
+      "icon": "🕯️",
+      "camera": "push",
+      "picture": "Dutch soldiers in helmets and breastplates carrying muskets marching up a tropical beach toward a burning village of wooden huts, smoke rising, somber evening light."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, about 1630 AD",
+      "narration": "Then they ran the nutmeg groves with enslaved labor, and burned trees on other islands to keep prices high.",
+      "delivery": "stern, heavy",
+      "caption": "CONTROL",
+      "icon": "🔥",
+      "camera": "flyover",
+      "picture": "Dutch overseers in black hats watching island laborers pick nutmeg in a grove, clove trees burning on a distant hillside, thick smoke, tropical heat."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, about 1630 AD",
+      "narration": "Nutmegs were reportedly coated in lime, too, which also helped stop smugglers from planting them.",
+      "delivery": "matter-of-fact, curious",
+      "caption": "SEED LOCK",
+      "icon": "🔒",
+      "camera": "push",
+      "picture": "Close-up of hands dipping a nutmeg seed into a wooden bucket of white lime paste, other nutmegs drying on a tray, lantern light."
+    },
+    {
+      "type": "illustration",
+      "era": "Atlantic and Indian Ocean, 1667 AD",
+      "narration": "In 1667, a deal showed how much all this mattered. The Treaty of Breda confirmed Dutch control of a tiny nutmeg island called Run.",
+      "delivery": "building, setting up a twist",
+      "caption": "TREATY, 1667",
+      "icon": "📜",
+      "camera": "dolly",
+      "picture": "A small green tropical island with nutmeg trees and a stone Dutch fort on the shore, a Dutch sailing ship at anchor, golden evening sea."
+    },
+    {
+      "type": "illustration",
+      "era": "New York, 1667 AD",
+      "narration": "England, meanwhile, kept a muddy trading town it had seized in 1664: New Amsterdam, on the island of Manhattan. They renamed it New York.",
+      "delivery": "amused, a surprising reveal",
+      "caption": "NEW YORK, 1667",
+      "icon": "🗽",
+      "camera": "flyover",
+      "picture": "A muddy 1660s trading town on a bay, wooden houses with steep roofs, a windmill, a small fort, ships at a wooden pier, farmers with a cart on a dirt road in the foreground."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, about 1650 AD",
+      "narration": "That's the real spice must flow: one tiny place, one precious crop, and an empire guarding the supply.",
+      "delivery": "dramatic, reflective",
+      "caption": "SPICE MUST FLOW",
+      "icon": "🏜️",
+      "camera": "push",
+      "picture": "A giant Dutch sailing ship leaving a tropical nutmeg island loaded with sacks, armed guards with muskets on a cliff watching, a dramatic red sunset."
+    },
+    {
+      "type": "illustration",
+      "era": "Mauritius, 1770 AD",
+      "narration": "But every monopoly has a weak spot. This one was broken by a Frenchman whose name literally means pepper: Pierre Poivre.",
+      "delivery": "playful, conspiratorial",
+      "caption": "PIERRE POIVRE",
+      "icon": "🕵️",
+      "camera": "push",
+      "picture": "A French colonial administrator with a powdered white wig and green coat, middle-aged, on a tropical hillside, holding a tiny seedling in a clay pot, ocean behind, determined look."
+    },
+    {
+      "type": "illustration",
+      "era": "Maluku Islands, 1770 AD",
+      "narration": "So he sent crews to sneak clove and nutmeg seedlings off the islands, right under Dutch noses.",
+      "delivery": "hushed, tense, thrilling",
+      "caption": "THE SMUGGLE",
+      "icon": "🌱",
+      "camera": "dolly",
+      "picture": "Two French sailors in dark clothes crouched in a jungle at night digging up tiny clove seedlings with their hands, a lantern hidden under a cloak, a distant guard's torch far away."
+    },
+    {
+      "type": "illustration",
+      "era": "Zanzibar, about 1850 AD",
+      "narration": "French and British transplants then spread cloves and nutmeg to Mauritius, Zanzibar, Penang, Grenada, and beyond.",
+      "delivery": "quickening, satisfied",
+      "caption": "IT SPREADS",
+      "icon": "🌍",
+      "camera": "flyover",
+      "picture": "Rows of young clove trees on a green island plantation by a turquoise sea, workers in cotton clothes tending them, a dhow in the bay."
+    },
+    {
+      "type": "illustration",
+      "era": "Europe, about 1850 AD",
+      "narration": "Over the following decades, the monopoly broke and prices fell. Spice stopped being a treasure and became something on every table.",
+      "delivery": "warm, quietly wry",
+      "caption": "PRICES FALL",
+      "icon": "📉",
+      "camera": "dolly",
+      "picture": "A humble Victorian family's wooden kitchen table with a small pepper pot and bowls of steaming stew, a mother and child seated, warm lamplight."
+    },
+    {
+      "type": "illustration",
+      "era": "today",
+      "narration": "So why was spice so valuable? Distance, danger and middlemen made it costly. And for nutmeg and cloves, one tiny home made a monopoly possible.",
+      "delivery": "clear, satisfying, resolving",
+      "caption": "THE ANSWER",
+      "icon": "✅",
+      "camera": "push",
+      "picture": "A modern kitchen counter with a glass jar of black peppercorns glowing in morning light beside a single gold coin, calm mood."
+    },
+    {
+      "type": "illustration",
+      "era": "Banda Islands, about 1650 AD",
+      "narration": "That empire never stood on the spice. It stood on keeping one small seed in one small place. And seeds travel.",
+      "delivery": "quiet, reflective, final",
+      "caption": "ONE SEED",
+      "icon": "🌰",
+      "camera": "push",
+      "picture": "Extreme close-up of a single nutmeg seed resting in a cupped open palm, a tropical sunrise glowing behind, a tiny green sprout beginning to show."
+    }
+  ],
+  "description": "Why was spice once worth a fortune? Follow one sack of pepper from India across desert and sea to Venice, and see how Europe's hunger for pepper, cloves and nutmeg sent sailors around the world, redrew the map, and ended with a seed.\n\nThe real \"spice must flow\" story: Alaric's ransom of Rome, the Indian Ocean spice trade, Vasco da Gama, Magellan, the Dutch and the Banda Islands, and Pierre Poivre's smuggled seedlings.\n\nSources to explore: Zosimus, New History (on Alaric's ransom of Rome, 408 AD); Giles Milton, Nathaniel's Nutmeg; Jack Turner, Spice: The History of a Temptation; The Periplus of the Erythraean Sea (Roman trade with India).",
+  "tags": [
+    "why was spice so valuable",
+    "spice trade history",
+    "history of the spice trade",
+    "pepper worth more than gold",
+    "spice must flow real history",
+    "dune spice real life",
+    "nutmeg and manhattan",
+    "banda islands massacre",
+    "vasco da gama calicut",
+    "magellan cloves",
+    "pierre poivre",
+    "venice spice trade",
+    "dutch east india company",
+    "alaric ransom pepper",
+    "cinnamon cloves nutmeg history",
+    "age of exploration",
+    "history",
+    "history facts",
+    "geography",
+    "ancient history",
+    "documentary",
+    "explained",
+    "did you know"
+  ],
+  "hashtags": [
+    "#SpiceTrade",
+    "#History",
+    "#HistoryFacts",
+    "#Dune",
+    "#DidYouKnow"
+  ],
+  "format": "investigation",
+  "narrator": "Gripping investigative storyteller, low and intense, leaning in, building suspense, quick between clues.",
+  "visuals": "pictures",
+  "short": {
+    "title": "Why Spice Once Cost a Fortune",
+    "description": "In 408 AD, a warlord demanded pepper as ransom for Rome. Here's the true story of why spice was once worth a fortune.\nSources: Peter Frankopan, The Silk Roads; Giles Milton, Nathaniel's Nutmeg; Sanjay Subrahmanyam, The Career and Legend of Vasco da Gama.",
+    "hashtags": [
+      "#Shorts",
+      "#History",
+      "#HistoryFacts",
+      "#DidYouKnow"
+    ],
+    "scenes": [
+      {
+        "type": "illustration",
+        "era": "Rome under siege, 408 AD",
+        "narration": "In 408 AD, a warlord besieged Rome and demanded pepper, so why was spice worth so much?",
+        "delivery": "hushed, tense, a shock on the word pepper",
+        "caption": "ROME, 408 AD",
+        "icon": "🏛️",
+        "camera": "push",
+        "picture": "Fierce Gothic warlord, middle-aged, heavy build, iron armor and crested helmet, sitting on a brown horse and holding out a small leather sack of black peppercorns, in front of the tall stone walls of ancient Rome at dawn, a few worried senators in white togas on the ramparts."
+      },
+      {
+        "type": "illustration",
+        "era": "Malabar coast of India, about 1300 AD",
+        "narration": "Pepper grew in India, far from Europe's kitchens.",
+        "delivery": "warm, curious",
+        "caption": "INDIA",
+        "icon": "🌴",
+        "camera": "flyover",
+        "picture": "Thick green pepper vines climbing tall trees on a lush hillside in southwest India under heavy monsoon clouds, a thin Indian farmer in a white cloth wrap standing on a wooden ladder, picking clusters of green berries."
+      },
+      {
+        "type": "illustration",
+        "era": "Egyptian desert, about 1350 AD",
+        "narration": "But merchants, rulers and tax collectors each took a cut.",
+        "delivery": "dry, a little indignant",
+        "caption": "MIDDLEMEN",
+        "icon": "🤝",
+        "camera": "push",
+        "picture": "Turbaned tax collector, stout, in a long striped robe, holding out his open palm to a weary merchant in a dusty tunic, a loaded camel beside them at a stone desert gate, a heavy sack on the ground between them."
+      },
+      {
+        "type": "illustration",
+        "era": "Medieval Venice, about 1350 AD",
+        "narration": "So by Venice, pepper cost several times more.",
+        "delivery": "pointed, mock-shocked",
+        "caption": "PRICE JUMP",
+        "icon": "📈",
+        "camera": "dolly",
+        "picture": "Smug Venetian merchant, middle-aged, round face, red robe and red felt hat, counting a pile of gold coins at a wooden table beside a sack of black pepper, a canal with wooden galleys behind him, medieval Venice."
+      },
+      {
+        "type": "illustration",
+        "era": "Maluku Islands, Indonesia, about 1400 AD",
+        "narration": "Cloves and nutmeg, two other spices, came from tiny Indonesian islands.",
+        "delivery": "awed, building",
+        "caption": "TINY ISLANDS",
+        "icon": "🌋",
+        "camera": "flyover",
+        "picture": "Clove tree branch with pink flower buds in the foreground, small green volcanic islands in a turquoise sea behind, one smoking volcano cone, wooden outrigger boats sailing near the shore, bright tropical day."
+      },
+      {
+        "type": "illustration",
+        "era": "Calicut, India, 1498 AD",
+        "narration": "Kings hated paying Venice, so in 1498 Portuguese explorer Vasco da Gama sailed to India.",
+        "delivery": "bold, adventurous",
+        "caption": "DA GAMA, 1498",
+        "icon": "⛵",
+        "camera": "push",
+        "picture": "Vasco da Gama, tall man with a dark pointed beard, steel breastplate and plumed hat, stepping off a small rowboat onto a palm-lined Indian beach, tall wooden sailing ships anchored behind, Indian merchants in white cloth watching."
+      },
+      {
+        "type": "illustration",
+        "era": "Banda Islands, 1621 AD",
+        "narration": "The Dutch wanted to own spice, so in 1621 they invaded Indonesia's Banda Islands.",
+        "delivery": "cold, determined",
+        "caption": "BANDA, 1621",
+        "icon": "⚔️",
+        "camera": "push",
+        "picture": "Dutch soldiers in steel helmets and breastplates carrying long muskets, marching up a tropical beach toward a nutmeg grove, gun smoke rising among the palms, somber evening light, wooden warships offshore."
+      },
+      {
+        "type": "illustration",
+        "era": "Banda Islands, 1621 AD",
+        "narration": "Thousands of Banda islanders were killed, enslaved or driven away.",
+        "delivery": "solemn, somber",
+        "caption": "THE COST",
+        "icon": "🕯️",
+        "camera": "dolly",
+        "picture": "Grieving islander family, a mother, a father and a child with dark skin and simple cloth wraps, looking back from a small wooden boat at their burning village on a tropical shore, smoke across a dark orange sky."
+      },
+      {
+        "type": "illustration",
+        "era": "Mauritius, 1770 AD",
+        "narration": "But Frenchman Pierre Poivre had crews sneak clove and nutmeg seedlings past the Dutch.",
+        "delivery": "hushed, tense, thrilling",
+        "caption": "PIERRE POIVRE",
+        "icon": "🌱",
+        "camera": "dolly",
+        "picture": "Two French sailors in 1700s blue coats and tricorn hats, crouched in a dark jungle at night, digging up tiny clove seedlings with their hands, a lantern half hidden under a cloak, tense faces."
+      },
+      {
+        "type": "illustration",
+        "era": "Zanzibar, about 1850 AD",
+        "narration": "Seedlings spread worldwide, the monopoly broke, and prices fell.",
+        "delivery": "quickening, satisfied",
+        "caption": "IT SPREADS",
+        "icon": "🌍",
+        "camera": "flyover",
+        "picture": "Rows of young clove trees on a green island plantation beside a turquoise sea, two workers in light cotton clothes tending the trees in the foreground, a wooden dhow with a triangular sail in the bay."
+      },
+      {
+        "type": "illustration",
+        "era": "today",
+        "narration": "So spice cost a fortune thanks to distance, middlemen, and one tiny home allowing a monopoly.",
+        "delivery": "clear, satisfying, resolving",
+        "caption": "THE ANSWER",
+        "icon": "✅",
+        "camera": "push",
+        "picture": "Glass jar of black peppercorns on a modern kitchen counter in warm morning light, a single gold coin resting beside it, soft window glow, calm mood, simple background."
+      }
+    ],
+    "art_style": "cel"
+  },
+  "art_style": "cel",
+  "approved": false
+}

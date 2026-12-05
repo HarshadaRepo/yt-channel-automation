@@ -1,0 +1,290 @@
+[
+  {
+    "claim": "In 408 a warlord (Alaric) surrounded Rome and demanded a ransom including 3,000 lb of pepper, plus 5,000 lb gold and 30,000 lb silver. \"The list is real.\"",
+    "verdict": "solid",
+    "note": "Zosimus (drawing on Olympiodorus) records these figures. The list also included 4,000 silk tunics and 3,000 scarlet-dyed hides. It's a single late source, and the figures were the opening demand in a negotiation. Alaric was blockading Rome, and the sack came later, in 410.",
+    "fix": "\"In 408 the Gothic leader Alaric blockaded Rome. According to the historian Zosimus, his demands included 5,000 pounds of gold, 30,000 of silver, and 3,000 of pepper.\""
+  },
+  {
+    "claim": "Pepper comes from a wet green coast in southwest India (Malabar), not Europe or Arabia.",
+    "verdict": "solid",
+    "note": "Piper nigrum is native to the Western Ghats/Malabar. By the medieval period it was also grown in Sumatra and Java, which matters for the 'one secret place' conclusion.",
+    "fix": "\"Pepper originally comes from the Malabar coast of southwest India.\""
+  },
+  {
+    "claim": "Farmers climb the trees by hand and pick clusters of tiny green berries, then dry them in the sun until they shrivel and turn black.",
+    "verdict": "needs_hedge",
+    "note": "The vines climb the trees, and pickers climb to reach the spikes. The basic process is right. Berries are usually picked just before ripening and often scalded or blanched, which speeds the blackening, before sun-drying.",
+    "fix": "\"Pickers climb to harvest clusters of green berries from vines that grow up trees. The berries are then dried in the sun and blacken.\""
+  },
+  {
+    "claim": "The monsoon wind reverses every year, so sailors could ride it out one way and home the other way.",
+    "verdict": "solid",
+    "note": "Southwest monsoon in summer, northeast in winter. Arab, Indian and Southeast Asian sailors used it long before the Romans.",
+    "fix": "Optional: add \"Indian Ocean sailors had known this for centuries before Romans learned it.\""
+  },
+  {
+    "claim": "Pliny griped that India was draining Rome of millions in coins every year.",
+    "verdict": "solid",
+    "note": "Natural History 6.101 and 12.84 give about 50 million sesterces a year to India (about 100 million counting China and Arabia). These are rhetorical, unverified estimates. Pliny also wondered why anyone liked pepper, since it had no appeal but its pungency.",
+    "fix": "\"Pliny complained that India drained Rome of some 50 million sesterces a year.\""
+  },
+  {
+    "claim": "Screen: 'Roman Egypt, about 50 AD', Roman ship unloading at a Red Sea harbor.",
+    "verdict": "solid",
+    "note": "Plausible: Berenike and Myos Hormos were the Roman Red Sea ports. Pliny wrote in the 70s AD, so the date is close enough.",
+    "fix": "None needed. Could label it \"about 70 AD\"."
+  },
+  {
+    "claim": "Structure: the narration implies the medieval pepper route (Red Sea, Alexandria, Venetian ships) explains the pepper in Alaric's 408 ransom.",
+    "verdict": "wrong_or_myth",
+    "note": "This is an anachronism. The route shown (Calicut, Aydhab/Qus, Alexandria, Venice) is a 13th–15th century picture, and Venice barely existed in 408. In Roman times pepper came by the Red Sea ports and Alexandria, and was a luxury but not gold-priced. Pliny gives about 4 denarii per pound. The pepper in the ransom was probably a symbolic list of luxuries, along with silk and scarlet leather, not evidence of a medieval-style monopoly.",
+    "fix": "Add a transition such as \"Fast-forward 900 years to see how the trade peaked in the Middle Ages,\" and drop the implication that medieval scarcity explains 408."
+  },
+  {
+    "claim": "Screen eras: 408 AD is followed by Arabian desert and Malabar 'about 1300 AD' with no signal of the 900-year jump.",
+    "verdict": "needs_hedge",
+    "note": "The on-screen dates are plausible, but the narration doesn't announce the jump, so viewers will assume the sack of pepper is heading to Alaric.",
+    "fix": "Add a spoken or caption cue: \"About 1300 AD.\""
+  },
+  {
+    "claim": "A sack of pepper is sold to an Arab merchant at the harbor (Calicut).",
+    "verdict": "solid",
+    "note": "Arab, Persian and Jewish merchants (and local Muslim Mappila traders) dominated Calicut's pepper trade in the 1300s.",
+    "fix": "\"Sold to a Muslim merchant\" is slightly broader if you want to be careful."
+  },
+  {
+    "claim": "Camels carry the sack from a Red Sea port across weeks of desert toward the Nile.",
+    "verdict": "solid",
+    "note": "The route ran from Aydhab or Quseir to Qus or Qift on the Nile, then downriver to Cairo and Alexandria. This was the main route when the Persian Gulf and Syria routes were disrupted.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "At every stop a new middleman, new tax, new price.",
+    "verdict": "needs_hedge",
+    "note": "Broadly true: Mamluk customs duties and the Karimi merchants took large cuts. But the 'every stop' picture is a generalisation.",
+    "fix": "\"At every stage, merchants, rulers and tax collectors took a cut.\""
+  },
+  {
+    "claim": "The sack reaches Alexandria, where Venetian ships wait with empty holds.",
+    "verdict": "wrong_or_myth",
+    "note": "Venetian ships did not arrive empty. They brought timber, metals, cloth and wool, and also silver and gold coin, because Europe had few goods Asia wanted. Some spice also reached Venice through Syria and Beirut.",
+    "fix": "\"Venetian ships waited, their holds full of timber, metal, cloth and silver to trade for spice.\""
+  },
+  {
+    "claim": "Screen: Alexandria c. 1350, with a 'lighthouse ruin' and Venetian galleys with red-striped sails.",
+    "verdict": "needs_hedge",
+    "note": "The Pharos was damaged by earthquakes in 1303 and 1323, so a ruin in 1350 is right. The red-striped sails are an invention with no clear evidence.",
+    "fix": "Use plain sails or generic galleys, and the Venetian flag (winged lion) if you want identification."
+  },
+  {
+    "claim": "Venice grew rich on one trick: buying spice in the east and selling it dear in the west.",
+    "verdict": "needs_hedge",
+    "note": "Spice was central, but Venice's wealth also came from salt, glass, textiles, shipping, grain, slaves in earlier centuries, and banking.",
+    "fix": "\"Venice grew rich as Europe's middleman, and spice was among its most profitable goods.\""
+  },
+  {
+    "claim": "By the time the sack reaches Venice its price has multiplied many times over, and the Indian farmer saw almost none of it.",
+    "verdict": "needs_hedge",
+    "note": "Markups were large, but estimates vary by period and spice. Farmers' share isn't well documented.",
+    "fix": "\"Historians estimate the price rose several-fold, and most of that went to middlemen.\""
+  },
+  {
+    "claim": "Peppercorns were counted one by one; rent and dowries were paid in them.",
+    "verdict": "needs_hedge",
+    "note": "Pepper was used as payment in rents, dowries and taxes in medieval Europe. The 'counted one by one' detail is anecdotal. The modern 'peppercorn rent' (a token payment) is a later, symbolic development.",
+    "fix": "\"In parts of medieval Europe pepper served almost like currency: it appears in rents, dowries and taxes.\""
+  },
+  {
+    "claim": "Screen caption 'BLACK GOLD?'",
+    "verdict": "needs_hedge",
+    "note": "'Black gold' for pepper is a modern nickname. Pepper was valuable, but not gold-priced.",
+    "fix": "Use \"PEPPER, DRIED\" or keep the question mark and add \"nickname\" in voice-over."
+  },
+  {
+    "claim": "Theory one: spice was used to hide the taste of rotten meat. It falls apart because anyone rich enough to buy pepper could buy fresh meat.",
+    "verdict": "solid",
+    "note": "Correctly debunks a popular myth. Medieval towns also regulated the sale of spoiled meat, and medieval recipes using spice were mostly for elite tables.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Theory two: doctors believed spices balanced the body and warded off plague.",
+    "verdict": "solid",
+    "note": "Humoral theory classified pepper as hot and dry. Spices appear in plague remedies and fumigation. Apothecaries also sold spice.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "The real reason spice was valued was showing off.",
+    "verdict": "needs_hedge",
+    "note": "Status display is a leading view (e.g. Paul Freedman), but flavor, medicine, and religious and ritual use (incense, embalming) also mattered.",
+    "fix": "\"A big part of the answer was status: spiced food signalled wealth and connection to faraway places.\""
+  },
+  {
+    "claim": "Nobody in Europe knew where spice actually grew; traders spread tales of cinnamon gathered from the nests of giant birds.",
+    "verdict": "needs_hedge",
+    "note": "The cinnamon-bird story comes from Herodotus (5th c. BC), who says Arabian traders told it. It was ancient, not just medieval, and Pliny doubted it. Europeans had a vague idea (Marco Polo, Niccolò de' Conti) that spices came from India and the Indies, and the Portuguese went looking for Calicut by name.",
+    "fix": "\"Most Europeans had only vague ideas of where spice grew, and old tall tales like cinnamon-bird nests, first recorded by Herodotus, kept the mystery alive.\""
+  },
+  {
+    "claim": "Cloves came from a few tiny volcanic islands thousands of miles beyond India.",
+    "verdict": "solid",
+    "note": "Northern Maluku (Ternate, Tidore, Makian, Moti, Bacan) are volcanic, about 3,000+ miles from India.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Nutmeg grew almost nowhere but the Banda Islands, a speck you could walk across in a day.",
+    "verdict": "solid",
+    "note": "Nutmeg and mace were effectively confined to the Bandas (native, small groves elsewhere). Banda Neira is a few km long, and Run is about 3 km, so a day is generous.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Weight for weight, cloves and nutmeg could rival gold in Europe. Screen: scale with cloves on one pan, a gold coin on the other.",
+    "verdict": "wrong_or_myth",
+    "note": "They were very expensive, but gold was worth many times more per gram. 'Worth more than gold' is a popular exaggeration, and the balance-scale image implies parity.",
+    "fix": "\"Worth a fortune per pound, among the most valuable goods you could carry, though still far less than gold per weight.\" Change the image to a large pile of cloves against a small coin."
+  },
+  {
+    "claim": "In 1453 the Ottomans took Constantinople; the old story says that cut Europe off from spice, but historians now doubt that.",
+    "verdict": "solid",
+    "note": "Correct. Spice reached Europe mainly via Mamluk Egypt and Alexandria, and Venice kept trading with the Ottomans. The Ottomans conquered Egypt only in 1517. Date: 29 May 1453.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Europe's kings just hated paying Venice, so Portugal tried to skip the middlemen by sailing around Africa.",
+    "verdict": "needs_hedge",
+    "note": "Cutting out middlemen was a major motive, but Portuguese expansion was also driven by African gold, the legend of Prester John, crusading aims, and competition with Castile.",
+    "fix": "\"Portugal wanted a direct route to spice, along with African gold and Christian allies.\""
+  },
+  {
+    "claim": "In 1497 Vasco da Gama rounded the southern tip of Africa and kept going.",
+    "verdict": "needs_hedge",
+    "note": "True, but Bartolomeu Dias had first rounded the Cape in 1488. Da Gama was the first European to reach India by sea. He rounded the Cape in November 1497.",
+    "fix": "\"Dias reached the Cape in 1488, and in 1497 da Gama rounded it and kept going all the way to India.\""
+  },
+  {
+    "claim": "In May 1498 he reached Calicut after ten months at sea.",
+    "verdict": "needs_hedge",
+    "note": "He left Lisbon on 8 July 1497 and anchored off Calicut on 20 May 1498, about 10.5 months, including stops at Mozambique, Mombasa and Malindi. He first landed near Kappad.",
+    "fix": "\"About ten and a half months after leaving Lisbon, he reached Calicut in May 1498.\""
+  },
+  {
+    "claim": "The local ruler barely noticed; da Gama's gifts looked cheap.",
+    "verdict": "needs_hedge",
+    "note": "The Zamorin did grant an audience. The gifts (cloth, hats, coral, basins, sugar, honey) were mocked by his court and by Muslim merchants. He was unimpressed rather than oblivious.",
+    "fix": "\"The Zamorin received him but was unimpressed; the gifts looked cheap next to what Indian merchants dealt in.\""
+  },
+  {
+    "claim": "He sailed home with pepper and cinnamon, and the sales paid for the trip many times over.",
+    "verdict": "needs_hedge",
+    "note": "Often quoted as about 60 times the cost, but the figure is disputed. The voyage also cost two of four ships and well over half the men.",
+    "fix": "\"The cargo sold at a large profit, though the voyage cost two of four ships and many lives.\""
+  },
+  {
+    "claim": "Portugal seized ports like Malacca, the great meeting point of Asian trade, with cannon-armed ships (1511).",
+    "verdict": "solid",
+    "note": "Albuquerque took Malacca in August 1511 (after Goa in 1510). The assault combined ships and a land attack.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Columbus sailed west for spice in 1492 and found a fiery red pod; he called it pepper, which is why we say 'chili pepper'.",
+    "verdict": "needs_hedge",
+    "note": "Columbus sought a westward route to Asia, with spices and gold as aims. He found chilies (Taíno 'ají') and called them 'pimienta' because they were pungent and he was looking for pepper. 'Because pepper was the dream' is a tidy but unverified motive. Also out of chronological order: 1492 is placed after 1511.",
+    "fix": "\"Columbus was looking for a western route to Asia. He found chilies, and because they burned like pepper, he called them 'pepper'.\" Add a signal that the story steps back to 1492."
+  },
+  {
+    "claim": "In 1519 Magellan set out with five ships and about 270 men.",
+    "verdict": "needs_hedge",
+    "note": "Five ships is right. Crew estimates range from about 237 to 270.",
+    "fix": "\"Five ships and roughly 240–270 men.\""
+  },
+  {
+    "claim": "Mutiny, hunger and storms; Magellan died in a fight in the Philippines.",
+    "verdict": "solid",
+    "note": "Mutiny at San Julián in 1520, starvation on the Pacific crossing, Magellan killed at Mactan on 27 April 1521.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "One ship limped home in 1522 with eighteen survivors, hold packed with cloves, and the cloves paid for the whole voyage.",
+    "verdict": "needs_hedge",
+    "note": "The Victoria (Elcano) reached Sanlúcar on 6 September 1522 with 18 men on board and about 26 tons of cloves. The sale covered the costs and a small profit. But another ship (San Antonio) had deserted and returned in 1521, and a few other survivors returned later.",
+    "fix": "\"Only one ship, the Victoria, completed the circle, arriving in 1522 with 18 men and a hold full of cloves.\""
+  },
+  {
+    "claim": "The Dutch East India Company (1602) and the 1621 invasion of Banda killed, enslaved or drove away thousands of islanders.",
+    "verdict": "solid",
+    "note": "Under Jan Pieterszoon Coen, the native Bandanese population fell from about 15,000 to about 1,000 on the islands. Others were enslaved or fled, and 44 elders were executed.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "The Dutch ran nutmeg groves with enslaved labor and burned trees on other islands to keep prices high.",
+    "verdict": "solid",
+    "note": "Plantations (perken) used enslaved labor. The VOC's 'extirpation' campaigns destroyed clove and nutmeg trees outside its controlled islands.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "The Dutch dipped nutmegs in lime so nobody could smuggle a seed that would sprout.",
+    "verdict": "needs_hedge",
+    "note": "Widely repeated. Lime was also a preservative against insects, so the anti-sprouting motive is not firmly documented. Nutmeg also spread by fruit pigeons.",
+    "fix": "\"Nutmegs were reportedly coated in lime, which also helped stop smugglers from planting them.\""
+  },
+  {
+    "claim": "In 1667 England gave up Run, and in exchange the Dutch gave up New Amsterdam (Manhattan).",
+    "verdict": "needs_hedge",
+    "note": "Oversimplified. The Treaty of Breda (July 1667) let each side keep what it held. England had held New Amsterdam since 1664, when it became New York, and the Dutch kept Run. The Dutch briefly retook New York in 1673–74. Run-for-Manhattan is a popular framing, not a literal swap.",
+    "fix": "\"In 1667 the Treaty of Breda confirmed Dutch control of Run while England kept New Amsterdam, which it had seized in 1664 and renamed New York.\""
+  },
+  {
+    "claim": "Screen: 'New Amsterdam, 1667' showing a Dutch trading town with a windmill.",
+    "verdict": "wrong_or_myth",
+    "note": "By 1667 the town had been English New York for three years.",
+    "fix": "Caption it \"New Amsterdam, 1664\" or \"New York, 1667\" with an English flag."
+  },
+  {
+    "claim": "Pierre Poivre, a Frenchman whose name means pepper, sent crews to smuggle clove and nutmeg seedlings off the islands under Dutch noses.",
+    "verdict": "solid",
+    "note": "Poivre was intendant of Isle de France (Mauritius) from 1767 to 1772. His expeditions (1769–70) got clove and nutmeg plants out of the Moluccas. Early survival was patchy, and French efforts also reached Réunion, the Seychelles and Cayenne.",
+    "fix": "Optional: \"His agents slipped seedlings out in 1770.\""
+  },
+  {
+    "claim": "The seedlings took root in Mauritius, then spread to Zanzibar, Grenada and beyond.",
+    "verdict": "needs_hedge",
+    "note": "Cloves reached Zanzibar in the early 19th century, via Réunion/Mauritius stock, and boomed under Sultan Said by the 1840s. Grenada's nutmeg came in 1843 on British ships from the East, not via Poivre. The British occupation of the Bandas (1796–1817) also moved plants to Penang, Sri Lanka and elsewhere.",
+    "fix": "\"French and British transplants spread cloves and nutmeg to Mauritius, Zanzibar, Penang, Grenada and elsewhere.\""
+  },
+  {
+    "claim": "The monopoly cracked and prices collapsed; spice became something on every table.",
+    "verdict": "needs_hedge",
+    "note": "The decline was gradual, over decades, and tied to the VOC's collapse (1799) and British occupation, not a sudden crash. Pepper's price had already fallen after 1500, since it was grown widely and never part of the nutmeg and clove monopoly.",
+    "fix": "\"Over the following decades the monopoly broke and prices fell.\""
+  },
+  {
+    "claim": "Conclusion: spice was worth more than gold because it came from one secret place.",
+    "verdict": "wrong_or_myth",
+    "note": "Spice was valuable, but not generally worth more than gold per weight. Distance, risk and middlemen drove prices. 'One secret place' applies to nutmeg and mace, and to cloves in part, but not to pepper (India and Sumatra), the spice the video opens with.",
+    "fix": "\"Why was spice so valuable? Distance, danger and middlemen made it costly, and for nutmeg and cloves, one tiny home made monopoly possible.\""
+  },
+  {
+    "claim": "Screen: Magellan 'Pacific Ocean, 1520' with five ships, and 'Pacific Ocean, 1521' starvation.",
+    "verdict": "solid",
+    "note": "The fleet entered the Pacific in November 1520. The starvation and scurvy crossing ran into early 1521.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Screen: 'Calicut 1498' and 'Lisbon 1499' dates, and 'Southern Africa coast, 1497'.",
+    "verdict": "solid",
+    "note": "Matches: Cape rounded November 1497, Calicut 20 May 1498, return to Lisbon July–September 1499. The caravel in the Portugal 1490 image is generic. Da Gama's main ships were naus.",
+    "fix": "Optional: show a nau (carrack) for da Gama."
+  },
+  {
+    "claim": "Screen: 'Banda 1621', 'Malacca 1511', and 'Dutch Republic 1602' dates.",
+    "verdict": "solid",
+    "note": "All consistent with the historical record.",
+    "fix": "None needed."
+  },
+  {
+    "claim": "Screen: gothic king in 'fur and iron armor' in 408 AD.",
+    "verdict": "needs_hedge",
+    "note": "Stereotyped. Alaric, a Roman-army-trained Gothic commander, would have worn Roman-style gear, and he was not widely styled king of the Visigoths until later.",
+    "fix": "Depict a Gothic commander in Roman-influenced armor, and say \"Gothic leader\" instead of king."
+  }
+]
